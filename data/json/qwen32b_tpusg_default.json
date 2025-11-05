@@ -1,0 +1,338 @@
+[
+  {
+    "timestamp": "2025-08-04 16:41:45,933",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|b036_tpusg: \ud83d\ude80 Remote execution started for script_9594f45e_1754314903<<cleanup-process>><<cleanup-result-0>>2025-08-04 16:42:36,139 INFO qwen2.5-coder:32b_17ec_tpusg_batch|b036_tpusg: Successfully generated and validated Python sketch.2025-08-04 16:42:42,301 INFO qwen2.5-coder:32b_17ec_tpusg_batch|8cc2_tpusg: Starting TPUSketchGenerator run...2025-08-04 16:42:42,302 INFO qwen2.5-coder:32b_17ec_tpusg_batch|8cc2_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|8cc2_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_2569e68d_1754314984.py\", line 66, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|8cc2_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|8cc2_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_2569e68d_1754314984.py\", line 66, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 16:43:11,730 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|8cc2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 16:43:12,853 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|8cc2_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 16:43:44,386",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|8cc2_tpusg: \ud83d\ude80 Remote execution started for script_a7a99542_1754315022<<cleanup-process>><<cleanup-result-0>>2025-08-04 16:44:34,729 INFO qwen2.5-coder:32b_17ec_tpusg_batch|8cc2_tpusg: Successfully generated and validated Python sketch.2025-08-04 16:44:40,816 INFO qwen2.5-coder:32b_17ec_tpusg_batch|6b1e_tpusg: Starting TPUSketchGenerator run...2025-08-04 16:44:40,817 INFO qwen2.5-coder:32b_17ec_tpusg_batch|6b1e_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|6b1e_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_d8ad2447_1754315107.py\", line 42, in <module>', '    height = int(cap.get(cv2.CAP_PROP_HEIGHT))', \"AttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\"]\nERROR: 32b_17ec_tpusg_batch|6b1e_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|6b1e_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_d8ad2447_1754315107.py\", line 42, in <module>\n    height = int(cap.get(cv2.CAP_PROP_HEIGHT))\nAttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\n2025-08-04 16:45:13,726 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|6b1e_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 16:45:14,851 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|6b1e_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 16:45:48,045",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|6b1e_tpusg: \ud83d\ude80 Remote execution started for script_d56f024e_1754315145<<cleanup-process>><<cleanup-result-0>>2025-08-04 16:46:38,336 INFO qwen2.5-coder:32b_17ec_tpusg_batch|6b1e_tpusg: Successfully generated and validated Python sketch.2025-08-04 16:46:44,373 INFO qwen2.5-coder:32b_17ec_tpusg_batch|d788_tpusg: Starting TPUSketchGenerator run...2025-08-04 16:46:44,374 INFO qwen2.5-coder:32b_17ec_tpusg_batch|d788_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|d788_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_ce519070_1754315229.py\", line 76, in <module>', '    for i in range(len(scores)):', \"TypeError: object of type 'numpy.float32' has no len()\"]\nERROR: 32b_17ec_tpusg_batch|d788_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|d788_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_ce519070_1754315229.py\", line 76, in <module>\n    for i in range(len(scores)):\nTypeError: object of type 'numpy.float32' has no len()\n2025-08-04 16:47:16,377 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|d788_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 16:47:17,492 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|d788_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 16:49:11,509",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|74bb_tpusg: \ud83d\ude80 Remote execution started for script_6272a85b_1754315349<<cleanup-process>><<cleanup-result-0>>2025-08-04 16:50:01,416 INFO qwen2.5-coder:32b_17ec_tpusg_batch|74bb_tpusg: Successfully generated and validated Python sketch.2025-08-04 16:50:07,480 INFO qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg: Starting TPUSketchGenerator run...2025-08-04 16:50:07,481 INFO qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|0d3b_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_052c5064_1754315431.py\", line 59, in <module>', \"    num_detections = int(interpreter.get_tensor(output_details[2]['index']))\", 'TypeError: only size-1 arrays can be converted to Python scalars']\nERROR: 32b_17ec_tpusg_batch|0d3b_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|0d3b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_052c5064_1754315431.py\", line 59, in <module>\n    num_detections = int(interpreter.get_tensor(output_details[2]['index']))\nTypeError: only size-1 arrays can be converted to Python scalars\n2025-08-04 16:50:38,296 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 16:50:39,412 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 16:50:39,413",
+    "attempt": 2,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|0d3b_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_a4eb063c_1754315469.py\", line 61, in <module>', '    num_detections = len(scores)  # Number of detections is the length of scores array', \"TypeError: object of type 'numpy.float32' has no len()\"]\nERROR: 32b_17ec_tpusg_batch|0d3b_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|0d3b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_a4eb063c_1754315469.py\", line 61, in <module>\n    num_detections = len(scores)  # Number of detections is the length of scores array\nTypeError: object of type 'numpy.float32' has no len()\n2025-08-04 16:51:16,700 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 16:51:17,816 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg: Attempt 2 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 16:53:14,712",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|f67c_tpusg: \ud83d\ude80 Remote execution started for script_d9d081fd_1754315592<<cleanup-process>><<cleanup-result-0>>2025-08-04 16:54:04,924 INFO qwen2.5-coder:32b_17ec_tpusg_batch|f67c_tpusg: Successfully generated and validated Python sketch.2025-08-04 16:54:11,041 INFO qwen2.5-coder:32b_17ec_tpusg_batch|efe7_tpusg: Starting TPUSketchGenerator run...2025-08-04 16:54:11,042 INFO qwen2.5-coder:32b_17ec_tpusg_batch|efe7_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|efe7_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_425bc289_1754315674.py\", line 36, in <module>', \"    height, width, _ = input_details[0]['shape']\", 'ValueError: too many values to unpack (expected 3)']\nERROR: 32b_17ec_tpusg_batch|efe7_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|efe7_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_425bc289_1754315674.py\", line 36, in <module>\n    height, width, _ = input_details[0]['shape']\nValueError: too many values to unpack (expected 3)\n2025-08-04 16:54:41,292 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|efe7_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 16:54:42,414 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|efe7_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 16:58:01,519",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|a16a_tpusg: \ud83d\ude80 Remote execution started for script_b1eeeb4e_1754315879<<cleanup-process>><<cleanup-result-0>>2025-08-04 16:58:51,607 INFO qwen2.5-coder:32b_17ec_tpusg_batch|a16a_tpusg: Successfully generated and validated Python sketch.2025-08-04 16:58:58,174 INFO qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg: Starting TPUSketchGenerator run...2025-08-04 16:58:58,175 INFO qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|50fe_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_50c25775_1754315963.py\", line 60, in <module>', \"    num_detections = int(interpreter.get_tensor(output_details[2]['index']))\", 'TypeError: only size-1 arrays can be converted to Python scalars']\nERROR: 32b_17ec_tpusg_batch|50fe_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|50fe_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_50c25775_1754315963.py\", line 60, in <module>\n    num_detections = int(interpreter.get_tensor(output_details[2]['index']))\nTypeError: only size-1 arrays can be converted to Python scalars\n2025-08-04 16:59:30,147 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 16:59:31,289 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 16:59:31,289",
+    "attempt": 2,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|50fe_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_078d6473_1754316001.py\", line 60, in <module>', \"    num_detections = int(interpreter.get_tensor(output_details[2]['index'])[0])  # Access the first element of the array\", 'TypeError: only size-1 arrays can be converted to Python scalars']\nERROR: 32b_17ec_tpusg_batch|50fe_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|50fe_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_078d6473_1754316001.py\", line 60, in <module>\n    num_detections = int(interpreter.get_tensor(output_details[2]['index'])[0])  # Access the first element of the array\nTypeError: only size-1 arrays can be converted to Python scalars\n2025-08-04 17:00:08,429 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:00:09,545 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg: Attempt 2 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:00:40,269",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg: \ud83d\ude80 Remote execution started for script_1acc0a20_1754316038<<cleanup-process>><<cleanup-result-0>>2025-08-04 17:01:30,369 INFO qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg: Successfully generated and validated Python sketch.2025-08-04 17:01:36,770 INFO qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: Starting TPUSketchGenerator run...2025-08-04 17:01:36,771 INFO qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|3a62_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_84a0edf6_1754316119.py\", line 69, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|3a62_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|3a62_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_84a0edf6_1754316119.py\", line 69, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 17:02:06,681 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:02:07,800 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:02:07,800",
+    "attempt": 2,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|3a62_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_f977f246_1754316155.py\", line 69, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|3a62_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|3a62_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_f977f246_1754316155.py\", line 69, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 17:02:42,415 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:02:43,744 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: Attempt 2 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:02:43,744",
+    "attempt": 3,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|3a62_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_07f5502e_1754316193.py\", line 67, in <module>', '    if output_data[i, 4] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|3a62_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|3a62_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_07f5502e_1754316193.py\", line 67, in <module>\n    if output_data[i, 4] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 17:03:20,794 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:03:21,931 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: Attempt 3 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:03:21,931",
+    "attempt": 4,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|3a62_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_364b957a_1754316232.py\", line 68, in <module>', '    if confidence > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|3a62_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|3a62_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_364b957a_1754316232.py\", line 68, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 17:03:59,567 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:04:00,699 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: Attempt 4 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:04:33,701",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: \ud83d\ude80 Remote execution started for script_cfd866e1_1754316271<<cleanup-process>><<cleanup-result-0>>2025-08-04 17:05:23,917 INFO qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg: Successfully generated and validated Python sketch.2025-08-04 17:05:30,397 INFO qwen2.5-coder:32b_17ec_tpusg_batch|a42e_tpusg: Starting TPUSketchGenerator run...2025-08-04 17:05:30,398 INFO qwen2.5-coder:32b_17ec_tpusg_batch|a42e_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|a42e_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_f7b02f27_1754316355.py\", line 68, in <module>', '    for i in range(num_detections[0]):', \"TypeError: 'numpy.float32' object cannot be interpreted as an integer\"]\nERROR: 32b_17ec_tpusg_batch|a42e_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|a42e_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_f7b02f27_1754316355.py\", line 68, in <module>\n    for i in range(num_detections[0]):\nTypeError: 'numpy.float32' object cannot be interpreted as an integer\n2025-08-04 17:06:02,454 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|a42e_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:06:03,587 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|a42e_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:07:52,876",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|ea1c_tpusg: \ud83d\ude80 Remote execution started for script_3bdf3949_1754316470<<cleanup-process>><<cleanup-result-0>>2025-08-04 17:08:43,095 INFO qwen2.5-coder:32b_17ec_tpusg_batch|ea1c_tpusg: Successfully generated and validated Python sketch.2025-08-04 17:08:49,374 INFO qwen2.5-coder:32b_17ec_tpusg_batch|011b_tpusg: Starting TPUSketchGenerator run...2025-08-04 17:08:49,375 INFO qwen2.5-coder:32b_17ec_tpusg_batch|011b_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|011b_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_4ffe0141_1754316556.py\", line 69, in <module>', '    ymin = int(max(1, (output_data[0, i, 4] * frame_height)))', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 32b_17ec_tpusg_batch|011b_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|011b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_4ffe0141_1754316556.py\", line 69, in <module>\n    ymin = int(max(1, (output_data[0, i, 4] * frame_height)))\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-04 17:09:23,881 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|011b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:09:25,001 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|011b_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:11:24,982",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|37bd_tpusg: \ud83d\ude80 Remote execution started for script_05349c10_1754316682<<cleanup-process>><<cleanup-result-0>>2025-08-04 17:12:15,080 INFO qwen2.5-coder:32b_17ec_tpusg_batch|37bd_tpusg: Successfully generated and validated Python sketch.2025-08-04 17:12:21,548 INFO qwen2.5-coder:32b_17ec_tpusg_batch|8705_tpusg: Starting TPUSketchGenerator run...2025-08-04 17:12:21,549 INFO qwen2.5-coder:32b_17ec_tpusg_batch|8705_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|8705_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_d28df942_1754316765.py\", line 34, in <module>', \"    height, width, _ = input_details[0]['shape']\", 'ValueError: too many values to unpack (expected 3)']\nERROR: 32b_17ec_tpusg_batch|8705_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|8705_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_d28df942_1754316765.py\", line 34, in <module>\n    height, width, _ = input_details[0]['shape']\nValueError: too many values to unpack (expected 3)\n2025-08-04 17:12:49,199 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|8705_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:12:50,365 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|8705_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:15:29,848",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|26d4_tpusg: [STDOUT] ['Processed 166 frames and saved to /home/mendel/tinyml_autopilot/results/sheeps_detections.mp4']<<cleanup-process>><<cleanup-result-0>>2025-08-04 17:15:31,035 INFO qwen2.5-coder:32b_17ec_tpusg_batch|26d4_tpusg: Successfully generated and validated Python sketch.2025-08-04 17:15:36,943 INFO qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg: Starting TPUSketchGenerator run...2025-08-04 17:15:36,944 INFO qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|e38f_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_6d4aa102_1754316962.py\", line 73, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|e38f_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|e38f_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_6d4aa102_1754316962.py\", line 73, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 17:16:08,993 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:16:10,126 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:16:10,126",
+    "attempt": 2,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|e38f_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_4cc04f04_1754317003.py\", line 73, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|e38f_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|e38f_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_4cc04f04_1754317003.py\", line 73, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 17:16:50,152 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:16:51,496 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg: Attempt 2 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:18:14,532",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg: [STDOUT] ['Video processing complete.']<<cleanup-process>><<cleanup-result-0>>2025-08-04 17:18:15,702 INFO qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg: Successfully generated and validated Python sketch.2025-08-04 17:18:21,523 INFO qwen2.5-coder:32b_17ec_tpusg_batch|8fa5_tpusg: Starting TPUSketchGenerator run...2025-08-04 17:18:21,524 INFO qwen2.5-coder:32b_17ec_tpusg_batch|8fa5_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|8fa5_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_6d64b7d7_1754317124.py\", line 36, in <module>', '    height = int(cap.get(cv2.CAP_PROP_HEIGHT))', \"AttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\"]\nERROR: 32b_17ec_tpusg_batch|8fa5_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|8fa5_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_6d64b7d7_1754317124.py\", line 36, in <module>\n    height = int(cap.get(cv2.CAP_PROP_HEIGHT))\nAttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\n2025-08-04 17:18:51,059 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|8fa5_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:18:52,181 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|8fa5_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:22:13,966",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|989e_tpusg: \ud83d\ude80 Remote execution started for script_a83964f5_1754317331<<cleanup-process>><<cleanup-result-0>>2025-08-04 17:23:04,171 INFO qwen2.5-coder:32b_17ec_tpusg_batch|989e_tpusg: Successfully generated and validated Python sketch.2025-08-04 17:23:10,547 INFO qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg: Starting TPUSketchGenerator run...2025-08-04 17:23:10,548 INFO qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|ed97_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_5bd5c101_1754317414.py\", line 64, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|ed97_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|ed97_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_5bd5c101_1754317414.py\", line 64, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 17:23:41,016 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:23:42,145 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:23:42,145",
+    "attempt": 2,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|ed97_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_f38f2552_1754317452.py\", line 64, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|ed97_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|ed97_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_f38f2552_1754317452.py\", line 64, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 17:24:19,070 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:24:20,200 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg: Attempt 2 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 17:24:20,200",
+    "attempt": 3,
+    "trace": "qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_17ec_tpusg_batch|ed97_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_614bc499_1754317490.py\", line 64, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_17ec_tpusg_batch|ed97_tpusg: Python traceback detected in remote execution\nERROR: 32b_17ec_tpusg_batch|ed97_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_614bc499_1754317490.py\", line 64, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 17:24:57,940 ERROR qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 17:24:59,082 WARNING qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg: Attempt 3 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:21:51,178",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|eb6a_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:21:51,179 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|eb6a_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|eb6a_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_2c8b421e_1754263334.py\", line 70, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_5f8b_tpusg_batch|eb6a_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|eb6a_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_2c8b421e_1754263334.py\", line 70, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 02:22:21,960 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|eb6a_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:22:23,086 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|eb6a_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:22:55,715",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|eb6a_tpusg: \ud83d\ude80 Remote execution started for script_6e9ee4cb_1754263373<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:23:45,876 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|eb6a_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:23:52,037 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:23:52,037 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|b307_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_f1733ecf_1754263458.py\", line 61, in <module>', \"    num_detections = int(interpreter.get_tensor(output_details[1]['index']))\", 'TypeError: only size-1 arrays can be converted to Python scalars']\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_f1733ecf_1754263458.py\", line 61, in <module>\n    num_detections = int(interpreter.get_tensor(output_details[1]['index']))\nTypeError: only size-1 arrays can be converted to Python scalars\n2025-08-04 02:24:24,956 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:24:26,074 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:24:26,075",
+    "attempt": 2,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|b307_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_3e6abf64_1754263497.py\", line 61, in <module>', \"    num_detections = int(interpreter.get_tensor(output_details[1]['index']).item())  # Use .item() to get a scalar\", 'ValueError: can only convert an array of size 1 to a Python scalar']\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_3e6abf64_1754263497.py\", line 61, in <module>\n    num_detections = int(interpreter.get_tensor(output_details[1]['index']).item())  # Use .item() to get a scalar\nValueError: can only convert an array of size 1 to a Python scalar\n2025-08-04 02:25:04,222 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:25:05,346 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: Attempt 2 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:25:05,347",
+    "attempt": 3,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|b307_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_4c771c53_1754263535.py\", line 61, in <module>', \"    num_detections = int(interpreter.get_tensor(output_details[1]['index'])[0])  # Access the first element\", 'TypeError: only size-1 arrays can be converted to Python scalars']\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_4c771c53_1754263535.py\", line 61, in <module>\n    num_detections = int(interpreter.get_tensor(output_details[1]['index'])[0])  # Access the first element\nTypeError: only size-1 arrays can be converted to Python scalars\n2025-08-04 02:25:42,593 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:25:43,719 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: Attempt 3 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:25:43,719",
+    "attempt": 4,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|b307_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_abef1e96_1754263576.py\", line 61, in <module>', \"    num_detections = int(interpreter.get_tensor(output_details[1]['index']))  # No indexing, as it's a scalar\", 'TypeError: only size-1 arrays can be converted to Python scalars']\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_abef1e96_1754263576.py\", line 61, in <module>\n    num_detections = int(interpreter.get_tensor(output_details[1]['index']))  # No indexing, as it's a scalar\nTypeError: only size-1 arrays can be converted to Python scalars\n2025-08-04 02:26:23,250 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:26:24,384 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: Attempt 4 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:26:24,385",
+    "attempt": 5,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|b307_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_11a6b92d_1754263618.py\", line 61, in <module>', \"    num_detections = int(interpreter.get_tensor(output_details[1]['index']))  # Shape: [1], should be a scalar\", 'TypeError: only size-1 arrays can be converted to Python scalars']\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|b307_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_11a6b92d_1754263618.py\", line 61, in <module>\n    num_detections = int(interpreter.get_tensor(output_details[1]['index']))  # Shape: [1], should be a scalar\nTypeError: only size-1 arrays can be converted to Python scalars\n2025-08-04 02:27:05,014 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:27:06,136 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: Attempt 5 failed validation as reported above.\n2025-08-04 02:27:06,136 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 02:27:06,136 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: Failed to generate valid Python sketch. Last error: File \"script_11a6b92d_1754263618.py\", line 61, in <module>\n    num_detections = int(interpreter.get_tensor(output_details[1]['index']))  # Shape: [1], should be a scalar\nTypeError: only size-1 arrays can be converted to Python scalars\n2025-08-04 02:27:06,137 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg: TPUSketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-04 02:27:36,517",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|261f_tpusg: \ud83d\ude80 Remote execution started for script_af0fee07_1754263654<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:28:26,444 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|261f_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:28:32,157 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|174b_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:28:32,158 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|174b_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|174b_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_587b084e_1754263734.py\", line 38, in <module>', '    height = int(cap.get(cv2.CAP_PROP_HEIGHT))', \"AttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\"]\nERROR: 32b_5f8b_tpusg_batch|174b_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|174b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_587b084e_1754263734.py\", line 38, in <module>\n    height = int(cap.get(cv2.CAP_PROP_HEIGHT))\nAttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\n2025-08-04 02:29:01,284 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|174b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:29:02,423 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|174b_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:29:30,876",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|174b_tpusg: \ud83d\ude80 Remote execution started for script_6641ef7e_1754263768<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:30:20,911 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|174b_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:30:26,682 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|b80d_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:30:26,682 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|b80d_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|b80d_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_75beade4_1754263850.py\", line 34, in <module>', \"    height, width, _ = input_details[0]['shape']\", 'ValueError: too many values to unpack (expected 3)']\nERROR: 32b_5f8b_tpusg_batch|b80d_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|b80d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_75beade4_1754263850.py\", line 34, in <module>\n    height, width, _ = input_details[0]['shape']\nValueError: too many values to unpack (expected 3)\n2025-08-04 02:30:53,317 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b80d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:30:54,454 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|b80d_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:31:25,059",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|b80d_tpusg: \ud83d\ude80 Remote execution started for script_2c4b6fc2_1754263883<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:32:15,642 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|b80d_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:32:21,243 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|abc6_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:32:21,243 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|abc6_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|abc6_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_d77a2841_1754263966.py\", line 62, in <module>', '    class_ids = output_data[:, 5].astype(int)  # Class index of detected objects', 'IndexError: index 5 is out of bounds for axis 1 with size 4']\nERROR: 32b_5f8b_tpusg_batch|abc6_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|abc6_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_d77a2841_1754263966.py\", line 62, in <module>\n    class_ids = output_data[:, 5].astype(int)  # Class index of detected objects\nIndexError: index 5 is out of bounds for axis 1 with size 4\n2025-08-04 02:32:53,747 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|abc6_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:32:54,891 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|abc6_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:34:53,325",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|ffd6_tpusg: \ud83d\ude80 Remote execution started for script_a904c8f2_1754264091<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:35:43,584 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|ffd6_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:35:49,635 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|fbb0_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:35:49,636 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|fbb0_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|fbb0_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_de487a3f_1754264172.py\", line 65, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_5f8b_tpusg_batch|fbb0_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|fbb0_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_de487a3f_1754264172.py\", line 65, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 02:36:19,909 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|fbb0_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:36:21,043 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|fbb0_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:38:15,878",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|d3e2_tpusg: \ud83d\ude80 Remote execution started for script_d043c683_1754264293<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:39:06,014 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|d3e2_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:39:12,926 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:39:12,926 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|26f3_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_99caee5e_1754264376.py\", line 73, in <module>', '    score = float(output_data[i][15])', 'IndexError: index 15 is out of bounds for axis 0 with size 4']\nERROR: 32b_5f8b_tpusg_batch|26f3_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|26f3_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_99caee5e_1754264376.py\", line 73, in <module>\n    score = float(output_data[i][15])\nIndexError: index 15 is out of bounds for axis 0 with size 4\n2025-08-04 02:39:43,836 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:39:44,956 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:39:44,956",
+    "attempt": 2,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|26f3_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_84553980_1754264419.py\", line 72, in <module>', '    score = float(output_data[i][5])  # Assuming score is at index 5', 'IndexError: index 5 is out of bounds for axis 0 with size 4']\nERROR: 32b_5f8b_tpusg_batch|26f3_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|26f3_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_84553980_1754264419.py\", line 72, in <module>\n    score = float(output_data[i][5])  # Assuming score is at index 5\nIndexError: index 5 is out of bounds for axis 0 with size 4\n2025-08-04 02:40:26,932 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:40:28,077 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg: Attempt 2 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:43:53,134",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|bcd7_tpusg: \ud83d\ude80 Remote execution started for script_1e4591be_1754264631<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:44:43,196 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|bcd7_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:44:49,276 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|09da_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:44:49,277 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|09da_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|09da_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_b2b1a0fc_1754264714.py\", line 66, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_5f8b_tpusg_batch|09da_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|09da_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_b2b1a0fc_1754264714.py\", line 66, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 02:45:21,707 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|09da_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:45:22,826 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|09da_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:47:21,431",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|058c_tpusg: \ud83d\ude80 Remote execution started for script_a576fb6a_1754264839<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:48:11,652 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|058c_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:48:18,764 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|632e_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:48:18,765 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|632e_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|632e_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_20cf2b72_1754264924.py\", line 44, in <module>', '    frame_height = int(cap.get(cv2.CAP_PROP_HEIGHT))', \"AttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\"]\nERROR: 32b_5f8b_tpusg_batch|632e_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|632e_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_20cf2b72_1754264924.py\", line 44, in <module>\n    frame_height = int(cap.get(cv2.CAP_PROP_HEIGHT))\nAttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\n2025-08-04 02:48:50,869 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|632e_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:48:52,240 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|632e_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:53:33,115",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|f325_tpusg: \ud83d\ude80 Remote execution started for script_2e942d2d_1754265211<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:54:23,444 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|f325_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:54:29,498 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|38f5_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:54:29,499 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|38f5_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|38f5_tpusg: [STDERR] ['  File \"script_61ccf03f_1754265294.py\", line 6', '    except ImportError:', '         ^', 'SyntaxError: invalid syntax']\nERROR: 32b_5f8b_tpusg_batch|38f5_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\nWARNING: 32b_5f8b_tpusg_batch|38f5_tpusg: Attempt 1 failed validation as reported above.",
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-04 02:55:30,335",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|38f5_tpusg: \ud83d\ude80 Remote execution started for script_84afd095_1754265328<<cleanup-process>><<cleanup-result-0>>2025-08-04 02:56:20,889 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|38f5_tpusg: Successfully generated and validated Python sketch.2025-08-04 02:56:27,152 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|2047_tpusg: Starting TPUSketchGenerator run...2025-08-04 02:56:27,152 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|2047_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|2047_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_41ec94ab_1754265412.py\", line 47, in <module>', '    frame_height = int(cap.get(cv2.CAP_PROP_HEIGHT))', \"AttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\"]\nERROR: 32b_5f8b_tpusg_batch|2047_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|2047_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_41ec94ab_1754265412.py\", line 47, in <module>\n    frame_height = int(cap.get(cv2.CAP_PROP_HEIGHT))\nAttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\n2025-08-04 02:56:58,986 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|2047_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:57:00,127 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|2047_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 02:57:00,127",
+    "attempt": 2,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|2047_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|dbbd_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_5305c722_1754265492.py\", line 34, in <module>', \"    height, width, _ = input_details[0]['shape']\", 'ValueError: too many values to unpack (expected 3)']\nERROR: 32b_5f8b_tpusg_batch|dbbd_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|dbbd_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_5305c722_1754265492.py\", line 34, in <module>\n    height, width, _ = input_details[0]['shape']\nValueError: too many values to unpack (expected 3)\n2025-08-04 02:58:18,712 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|dbbd_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 02:58:19,853 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|dbbd_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 03:04:19,522",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|0611_tpusg: \ud83d\ude80 Remote execution started for script_adacafac_1754265857<<cleanup-process>><<cleanup-result-0>>2025-08-04 03:05:09,544 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|0611_tpusg: Successfully generated and validated Python sketch.2025-08-04 03:05:17,174 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg: Starting TPUSketchGenerator run...2025-08-04 03:05:17,176 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|4bf7_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_cce76df1_1754265940.py\", line 65, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_5f8b_tpusg_batch|4bf7_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|4bf7_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_cce76df1_1754265940.py\", line 65, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 03:05:47,295 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 03:05:48,427 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg: Attempt 1 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 03:05:48,427",
+    "attempt": 2,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|4bf7_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_2fa3b283_1754265980.py\", line 65, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_5f8b_tpusg_batch|4bf7_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|4bf7_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_2fa3b283_1754265980.py\", line 65, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 03:06:27,035 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 03:06:28,171 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg: Attempt 2 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 03:06:28,171",
+    "attempt": 3,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|4bf7_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_06f1a665_1754266017.py\", line 65, in <module>', '    if scores[i] > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 32b_5f8b_tpusg_batch|4bf7_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|4bf7_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_06f1a665_1754266017.py\", line 65, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 03:07:04,660 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 03:07:05,787 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg: Attempt 3 failed validation as reported above."
+  },
+  {
+    "timestamp": "2025-08-04 03:09:08,344",
+    "attempt": 1,
+    "trace": "qwen2.5-coder:32b_5f8b_tpusg_batch|6dc8_tpusg: \ud83d\ude80 Remote execution started for script_eca5d8bc_1754266146<<cleanup-process>><<cleanup-result-0>>2025-08-04 03:09:58,487 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|6dc8_tpusg: Successfully generated and validated Python sketch.2025-08-04 03:10:04,869 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|b306_tpusg: Starting TPUSketchGenerator run...2025-08-04 03:10:04,870 INFO qwen2.5-coder:32b_5f8b_tpusg_batch|b306_tpusg",
+    "attempt_total": 5,
+    "message": "ERROR: 32b_5f8b_tpusg_batch|b306_tpusg: [STDERR] ['Traceback (most recent call last):', '  File \"script_a00c0a11_1754266228.py\", line 35, in <module>', '    height = int(cap.get(cv2.CAP_PROP_HEIGHT))', \"AttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\"]\nERROR: 32b_5f8b_tpusg_batch|b306_tpusg: Python traceback detected in remote execution\nERROR: 32b_5f8b_tpusg_batch|b306_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "traceback": "File \"script_a00c0a11_1754266228.py\", line 35, in <module>\n    height = int(cap.get(cv2.CAP_PROP_HEIGHT))\nAttributeError: module 'cv2' has no attribute 'CAP_PROP_HEIGHT'\n2025-08-04 03:10:34,892 ERROR qwen2.5-coder:32b_5f8b_tpusg_batch|b306_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-04 03:10:36,045 WARNING qwen2.5-coder:32b_5f8b_tpusg_batch|b306_tpusg: Attempt 1 failed validation as reported above."
+  }
+]

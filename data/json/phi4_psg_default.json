@@ -1,0 +1,762 @@
+[
+  {
+    "timestamp": "2025-07-30 17:31:56,606",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|c459_psg: Starting PySketchGenerator run...2025-07-30 17:31:56,606 INFO phi4_85a9_psg_batch|c459_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173214_psg_phi4:latest/tmp_20250730173214_psg_phi4:latest.py\", line 51, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:32:15,092",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|c459_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173234_psg_phi4:latest/tmp_20250730173234_psg_phi4:latest.py\", line 10, in <module>\n    interpreter = Interpreter(model_path='path_to_model.tflite')\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 464, in __init__\n    self._interpreter = _interpreter_wrapper.CreateWrapperFromFile(\nValueError: Could not open 'path_to_model.tflite'."
+  },
+  {
+    "timestamp": "2025-07-30 17:32:34,606",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|c459_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173252_psg_phi4:latest/tmp_20250730173252_psg_phi4:latest.py\", line 50, in <module>\n    if output_data[i][4] > 0.5:  # Threshold for detection confidence\nIndexError: index 4 is out of bounds for axis 0 with size 4"
+  },
+  {
+    "timestamp": "2025-07-30 17:33:51,131",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|5956_psg: Starting PySketchGenerator run...2025-07-30 17:33:51,132 INFO phi4_85a9_psg_batch|5956_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173407_psg_phi4:latest/tmp_20250730173407_psg_phi4:latest.py\", line 50, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:34:07,605",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|5956_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173431_psg_phi4:latest/tmp_20250730173431_psg_phi4:latest.py\", line 43, in <module>\n    input_data = np.expand_dims(processed_frame, axis=0)\nNameError: name 'np' is not defined"
+  },
+  {
+    "timestamp": "2025-07-30 17:37:42,206",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|1c24_psg: Starting PySketchGenerator run...2025-07-30 17:37:42,207 INFO phi4_85a9_psg_batch|1c24_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "cv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\nThe above exception was the direct cause of the following exception:\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173757_psg_phi4:latest/tmp_20250730173757_psg_phi4:latest.py\", line 38, in <module>\n    interpreter = Interpreter(model_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173757_psg_phi4:latest/tmp_20250730173757_psg_phi4:latest.py\", line 14, in __init__\n    self.interpreter = cv2.dnn_DetectionModel(model_path)\nSystemError: <class 'cv2.dnn.DetectionModel'> returned a result with an exception set"
+  },
+  {
+    "timestamp": "2025-07-30 17:37:57,476",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|1c24_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173813_psg_phi4:latest/tmp_20250730173813_psg_phi4:latest.py\", line 22, in <module>\n    _, height, width, _ = input_details[0]['shape']\nTypeError: string indices must be integers"
+  },
+  {
+    "timestamp": "2025-07-30 17:38:37,703",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|8b65_psg: Starting PySketchGenerator run...2025-07-30 17:38:37,703 INFO phi4_85a9_psg_batch|8b65_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173854_psg_phi4:latest/tmp_20250730173854_psg_phi4:latest.py\", line 23, in <module>\n    interpreter = cv2.dnn.blobFromImage(model_path)\ncv2.error: OpenCV(4.10.0) :-1: error: (-5:Bad argument) in function 'blobFromImage'\n> Overload resolution failed:\n>  - image is not a numpy array, neither a scalar\n>  - Expected Ptr<cv::UMat> for argument 'image'"
+  },
+  {
+    "timestamp": "2025-07-30 17:38:54,816",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|8b65_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173914_psg_phi4:latest/tmp_20250730173914_psg_phi4:latest.py\", line 50, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:39:14,252",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|8b65_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173929_psg_phi4:latest/tmp_20250730173929_psg_phi4:latest.py\", line 35, in <module>\n    preprocessed_image = load_and_preprocess_image(input_image_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173929_psg_phi4:latest/tmp_20250730173929_psg_phi4:latest.py\", line 12, in load_and_preprocess_image\n    with Image.open(image_path) as img:\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/PIL/Image.py\", line 3536, in open\n    raise UnidentifiedImageError(msg)\nPIL.UnidentifiedImageError: cannot identify image file '/home/wuguangh/Projects/tinyml-autopilot/data/object_detection/sheeps.mp4'"
+  },
+  {
+    "timestamp": "2025-07-30 17:39:29,755",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|8b65_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730173946_psg_phi4:latest/tmp_20250730173946_psg_phi4:latest.py\", line 16, in <module>\n    interpreter = cv2.dnn.readNetFromTensorflow(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tensorflow/tf_importer.cpp:3044: error: (-215:Assertion failed) netBinSize || netTxtSize in function 'populateNet'"
+  },
+  {
+    "timestamp": "2025-07-30 17:39:46,596",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|8b65_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174002_psg_phi4:latest/tmp_20250730174002_psg_phi4:latest.py\", line 20, in <module>\n    input_shape = input_details[0]['shape']\nTypeError: string indices must be integers\n2025-07-30 17:40:02,651 ERROR phi4_85a9_psg_batch|8b65_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 17:40:02,651 ERROR phi4_85a9_psg_batch|8b65_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174002_psg_phi4:latest/tmp_20250730174002_psg_phi4:latest.py\", line 20, in <module>\n    input_shape = input_details[0]['shape']\nTypeError: string indices must be integers\n2025-07-30 17:40:02,651 ERROR phi4_85a9_psg_batch|8b65_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 17:40:09,221",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|1212_psg: Starting PySketchGenerator run...2025-07-30 17:40:09,222 INFO phi4_85a9_psg_batch|1212_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174024_psg_phi4:latest/tmp_20250730174024_psg_phi4:latest.py\", line 42, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_frame)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT64 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:40:24,740",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|1212_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n[ WARN:0@0.014] global cap_v4l.cpp:999 open VIDEOIO(V4L2:/dev/video0): can't open camera by index\n[ERROR:0@0.014] global obsensor_uvc_stream_channel.cpp:158 getStreamChannelGroup Camera index out of range\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174043_psg_phi4:latest/tmp_20250730174043_psg_phi4:latest.py\", line 26, in <module>\n    raise ValueError(\"Error opening video stream or file\")\nValueError: Error opening video stream or file"
+  },
+  {
+    "timestamp": "2025-07-30 17:40:43,649",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|1212_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174103_psg_phi4:latest/tmp_20250730174103_psg_phi4:latest.py\", line 26, in <module>\n    _, input_height, input_width, _ = input_details[0]['shape']\nTypeError: string indices must be integers"
+  },
+  {
+    "timestamp": "2025-07-30 17:41:04,118",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|1212_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174118_psg_phi4:latest/tmp_20250730174118_psg_phi4:latest.py\", line 11, in <module>\n    labels = load_labels('path_to_labelmap.txt')\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174118_psg_phi4:latest/tmp_20250730174118_psg_phi4:latest.py\", line 8, in load_labels\n    with open(label_path, 'r') as file:\nFileNotFoundError: [Errno 2] No such file or directory: 'path_to_labelmap.txt'"
+  },
+  {
+    "timestamp": "2025-07-30 17:41:18,444",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|1212_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-07-30 17:41:34,129 ERROR phi4_85a9_psg_batch|1212_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 17:41:34,129 ERROR phi4_85a9_psg_batch|1212_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-07-30 17:41:34,129 ERROR phi4_85a9_psg_batch|1212_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 17:41:39,737",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|5074_psg: Starting PySketchGenerator run...2025-07-30 17:41:39,738 INFO phi4_85a9_psg_batch|5074_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174152_psg_phi4:latest/tmp_20250730174152_psg_phi4:latest.py\", line 25, in <module>\n    interpreter = cv2.dnn.readNetFromTf(model_path)\nAttributeError: module 'cv2.dnn' has no attribute 'readNetFromTf'. Did you mean: 'readNetFromCaffe'?"
+  },
+  {
+    "timestamp": "2025-07-30 17:41:52,462",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|5074_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174207_psg_phi4:latest/tmp_20250730174207_psg_phi4:latest.py\", line 28, in <module>\n    raise ValueError(\"Could not read the image from path provided.\")\nValueError: Could not read the image from path provided."
+  },
+  {
+    "timestamp": "2025-07-30 17:42:07,936",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|5074_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174224_psg_phi4:latest/tmp_20250730174224_psg_phi4:latest.py\", line 57, in <module>\n    cv2.putText(frame, f'Detected: {detected_class_label}, Confidence: {confidence:.2f}',\nTypeError: unsupported format string passed to numpy.ndarray.__format__"
+  },
+  {
+    "timestamp": "2025-07-30 17:42:25,172",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|5074_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174244_psg_phi4:latest/tmp_20250730174244_psg_phi4:latest.py\", line 11\n    \"person\", \"bicycle\", \"car\", \"motorcycle\",\nIndentationError: unexpected indent"
+  },
+  {
+    "timestamp": "2025-07-30 17:43:03,257",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|151c_psg: Starting PySketchGenerator run...2025-07-30 17:43:03,257 INFO phi4_85a9_psg_batch|151c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174321_psg_phi4:latest/tmp_20250730174321_psg_phi4:latest.py\", line 49, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:43:21,750",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|151c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n[ WARN:0@0.014] global cap_v4l.cpp:999 open VIDEOIO(V4L2:/dev/video0): can't open camera by index\n[ERROR:0@0.014] global obsensor_uvc_stream_channel.cpp:158 getStreamChannelGroup Camera index out of range"
+  },
+  {
+    "timestamp": "2025-07-30 17:43:37,216",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|151c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174353_psg_phi4:latest/tmp_20250730174353_psg_phi4:latest.py\", line 42, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:43:53,466",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|151c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174412_psg_phi4:latest/tmp_20250730174412_psg_phi4:latest.py\", line 14, in <module>\n    labels = load_labels(LABELS_FILE)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174412_psg_phi4:latest/tmp_20250730174412_psg_phi4:latest.py\", line 10, in load_labels\n    with open(label_file, 'r') as file:\nFileNotFoundError: [Errno 2] No such file or directory: 'labelmap.txt'"
+  },
+  {
+    "timestamp": "2025-07-30 17:44:12,985",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|151c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174429_psg_phi4:latest/tmp_20250730174429_psg_phi4:latest.py\", line 53, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 17:44:29,280 ERROR phi4_85a9_psg_batch|151c_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 17:44:29,280 ERROR phi4_85a9_psg_batch|151c_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174429_psg_phi4:latest/tmp_20250730174429_psg_phi4:latest.py\", line 53, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 17:44:29,280 ERROR phi4_85a9_psg_batch|151c_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 17:44:35,783",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|f72b_psg: Starting PySketchGenerator run...2025-07-30 17:44:35,783 INFO phi4_85a9_psg_batch|f72b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "cv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\nThe above exception was the direct cause of the following exception:\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174448_psg_phi4:latest/tmp_20250730174448_psg_phi4:latest.py\", line 25, in <module>\n    interpreter = cv2.dnn_DetectionModel(model_path)\nSystemError: <class 'cv2.dnn.DetectionModel'> returned a result with an exception set"
+  },
+  {
+    "timestamp": "2025-07-30 17:44:48,910",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|f72b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174508_psg_phi4:latest/tmp_20250730174508_psg_phi4:latest.py\", line 71, in <module>\n    main()\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174508_psg_phi4:latest/tmp_20250730174508_psg_phi4:latest.py\", line 33, in main\n    interpreter, input_details, output_details = setup_interpreter(model_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174508_psg_phi4:latest/tmp_20250730174508_psg_phi4:latest.py\", line 12, in setup_interpreter\n    interpreter = Interpreter(model_path=model_path)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 464, in __init__\n    self._interpreter = _interpreter_wrapper.CreateWrapperFromFile(\nValueError: Could not open 'path_to_your_model.tflite'."
+  },
+  {
+    "timestamp": "2025-07-30 17:45:08,682",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|f72b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174525_psg_phi4:latest/tmp_20250730174525_psg_phi4:latest.py\", line 41, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Dimension mismatch. Got 640 but expected 300 for dimension 1 of input 175."
+  },
+  {
+    "timestamp": "2025-07-30 17:46:14,360",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|0f23_psg: Starting PySketchGenerator run...2025-07-30 17:46:14,361 INFO phi4_85a9_psg_batch|0f23_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174633_psg_phi4:latest/tmp_20250730174633_psg_phi4:latest.py\", line 37, in <module>\n    interpreter = Interpreter(model_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174633_psg_phi4:latest/tmp_20250730174633_psg_phi4:latest.py\", line 15, in __init__\n    self.interpreter = cv2.dnn.readNetFromTensorflow(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tensorflow/tf_importer.cpp:3044: error: (-215:Assertion failed) netBinSize || netTxtSize in function 'populateNet'"
+  },
+  {
+    "timestamp": "2025-07-30 17:46:33,713",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|0f23_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174651_psg_phi4:latest/tmp_20250730174651_psg_phi4:latest.py\", line 4\n    model = tf.keras.models.load_model('model.h5')\nIndentationError: unexpected indent"
+  },
+  {
+    "timestamp": "2025-07-30 17:46:51,406",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|0f23_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174708_psg_phi4:latest/tmp_20250730174708_psg_phi4:latest.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:47:08,791",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|0f23_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174724_psg_phi4:latest/tmp_20250730174724_psg_phi4:latest.py\", line 56, in <module>\n    output_data = run_inference(input_image_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174724_psg_phi4:latest/tmp_20250730174724_psg_phi4:latest.py\", line 42, in run_inference\n    input_data = load_image(image_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174724_psg_phi4:latest/tmp_20250730174724_psg_phi4:latest.py\", line 32, in load_image\n    img = cv2.resize(img, (input_shape[1], input_shape[2]))  # Width x Height\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
+  },
+  {
+    "timestamp": "2025-07-30 17:47:49,957",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|e043_psg: Starting PySketchGenerator run...2025-07-30 17:47:49,958 INFO phi4_85a9_psg_batch|e043_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "2025-07-30 17:48:09.491138: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-07-30 17:48:12.232262: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-07-30 17:48:12.666075: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-07-30 17:48:13.026637: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-07-30 17:48:13.222767: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-07-30 17:48:14.377989: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-07-30 17:48:20.994653: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174806_psg_phi4:latest/tmp_20250730174806_psg_phi4:latest.py\", line 58, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174806_psg_phi4:latest/tmp_20250730174806_psg_phi4:latest.py\", line 25, in set_tensor\n    self.interpreter.set_tensor(index, value)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tensorflow/lite/python/interpreter.py\", line 732, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:48:30,142",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|e043_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174846_psg_phi4:latest/tmp_20250730174846_psg_phi4:latest.py\", line 22, in <module>\n    input_shape = input_details[0]['shape']\nTypeError: string indices must be integers"
+  },
+  {
+    "timestamp": "2025-07-30 17:48:46,407",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|e043_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n[ WARN:0@0.011] global cap_v4l.cpp:999 open VIDEOIO(V4L2:/dev/video0): can't open camera by index\n[ERROR:0@0.011] global obsensor_uvc_stream_channel.cpp:158 getStreamChannelGroup Camera index out of range"
+  },
+  {
+    "timestamp": "2025-07-30 17:49:02,618",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|e043_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730174926_psg_phi4:latest/tmp_20250730174926_psg_phi4:latest.py\", line 44, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_frame)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:49:52,531",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|93c4_psg: Starting PySketchGenerator run...2025-07-30 17:49:52,532 INFO phi4_85a9_psg_batch|93c4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175009_psg_phi4:latest/tmp_20250730175009_psg_phi4:latest.py\", line 60, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_frame)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175009_psg_phi4:latest/tmp_20250730175009_psg_phi4:latest.py\", line 26, in set_tensor\n    self.interpreter.set_tensor(index, value)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:50:09,275",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|93c4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175027_psg_phi4:latest/tmp_20250730175027_psg_phi4:latest.py\", line 14, in <module>\n    with open(labelmap_path, 'r') as file:\nFileNotFoundError: [Errno 2] No such file or directory: 'models/yolo-coco-labels.txt'"
+  },
+  {
+    "timestamp": "2025-07-30 17:50:27,172",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|93c4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175045_psg_phi4:latest/tmp_20250730175045_psg_phi4:latest.py\", line 46, in <module>\n    input_data = preprocess_image(input_image_path, input_shape)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175045_psg_phi4:latest/tmp_20250730175045_psg_phi4:latest.py\", line 35, in preprocess_image\n    img_resized = cv2.resize(img, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
+  },
+  {
+    "timestamp": "2025-07-30 17:50:45,185",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|93c4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175102_psg_phi4:latest/tmp_20250730175102_psg_phi4:latest.py\", line 50, in <module>\n    result_frame = cv2.addWeighted(frame, 0.6, colored_mask, 0.4, 0)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/core/src/arithm.cpp:658: error: (-209:Sizes of input arguments do not match) The operation is neither 'array op array' (where arrays have the same size and the same number of channels), nor 'array op scalar', nor 'scalar op array' in function 'arithm_op'"
+  },
+  {
+    "timestamp": "2025-07-30 17:51:02,532",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|93c4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175116_psg_phi4:latest/tmp_20250730175116_psg_phi4:latest.py\", line 19, in <module>\n    input_shape = input_details[0]['shape']\nTypeError: string indices must be integers\n2025-07-30 17:51:16,942 ERROR phi4_85a9_psg_batch|93c4_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 17:51:16,942 ERROR phi4_85a9_psg_batch|93c4_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175116_psg_phi4:latest/tmp_20250730175116_psg_phi4:latest.py\", line 19, in <module>\n    input_shape = input_details[0]['shape']\nTypeError: string indices must be integers\n2025-07-30 17:51:16,942 ERROR phi4_85a9_psg_batch|93c4_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 17:51:23,139",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|f27c_psg: Starting PySketchGenerator run...2025-07-30 17:51:23,140 INFO phi4_85a9_psg_batch|f27c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175137_psg_phi4:latest/tmp_20250730175137_psg_phi4:latest.py\", line 44, in <module>\n    interpreter.set_tensor(interpreter.input_details[0]['index'], input_data.astype(np.float32))\nAttributeError: 'Interpreter' object has no attribute 'set_tensor'"
+  },
+  {
+    "timestamp": "2025-07-30 17:51:37,224",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|f27c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175156_psg_phi4:latest/tmp_20250730175156_psg_phi4:latest.py\", line 36, in <module>\n    input_data = input_data[np.newaxis, ...]\nNameError: name 'np' is not defined"
+  },
+  {
+    "timestamp": "2025-07-30 17:52:19,642",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|a0cf_psg: Starting PySketchGenerator run...2025-07-30 17:52:19,643 INFO phi4_85a9_psg_batch|a0cf_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "cv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\nThe above exception was the direct cause of the following exception:\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175235_psg_phi4:latest/tmp_20250730175235_psg_phi4:latest.py\", line 32, in <module>\n    interpreter = Interpreter(model_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175235_psg_phi4:latest/tmp_20250730175235_psg_phi4:latest.py\", line 20, in __init__\n    self.interpreter = cv2.dnn_DetectionModel(model_path)\nSystemError: <class 'cv2.dnn.DetectionModel'> returned a result with an exception set"
+  },
+  {
+    "timestamp": "2025-07-30 17:52:35,847",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|a0cf_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175252_psg_phi4:latest/tmp_20250730175252_psg_phi4:latest.py\", line 24, in <module>\n    if image.shape[:2] != (input_shape[1], input_shape[2]):\nAttributeError: 'NoneType' object has no attribute 'shape'"
+  },
+  {
+    "timestamp": "2025-07-30 17:52:52,502",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|a0cf_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175307_psg_phi4:latest/tmp_20250730175307_psg_phi4:latest.py\", line 42, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/ai_edge_litert/interpreter.py\", line 764, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:53:35,143",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|8bd4_psg: Starting PySketchGenerator run...2025-07-30 17:53:35,143 INFO phi4_85a9_psg_batch|8bd4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175349_psg_phi4:latest/tmp_20250730175349_psg_phi4:latest.py\", line 66, in <module>\n    run_inference(input_data)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175349_psg_phi4:latest/tmp_20250730175349_psg_phi4:latest.py\", line 34, in run_inference\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 17:53:49,702",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|8bd4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175411_psg_phi4:latest/tmp_20250730175411_psg_phi4:latest.py\", line 49, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined"
+  },
+  {
+    "timestamp": "2025-07-30 17:54:12,084",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|8bd4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n[ WARN:0@0.014] global cap_v4l.cpp:999 open VIDEOIO(V4L2:/dev/video0): can't open camera by index\n[ERROR:0@0.014] global obsensor_uvc_stream_channel.cpp:158 getStreamChannelGroup Camera index out of range"
+  },
+  {
+    "timestamp": "2025-07-30 17:54:37,959",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|8bd4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175454_psg_phi4:latest/tmp_20250730175454_psg_phi4:latest.py\", line 26, in <module>\n    image_resized = cv2.resize(image, (input_size[1], input_size[0]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
+  },
+  {
+    "timestamp": "2025-07-30 17:54:54,801",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|8bd4_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175514_psg_phi4:latest/tmp_20250730175514_psg_phi4:latest.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 17:55:14,528 ERROR phi4_85a9_psg_batch|8bd4_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 17:55:14,528 ERROR phi4_85a9_psg_batch|8bd4_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175514_psg_phi4:latest/tmp_20250730175514_psg_phi4:latest.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 17:55:14,528 ERROR phi4_85a9_psg_batch|8bd4_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 17:55:21,237",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|455f_psg: Starting PySketchGenerator run...2025-07-30 17:55:21,238 INFO phi4_85a9_psg_batch|455f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "OpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175541_psg_phi4:latest/tmp_20250730175541_psg_phi4:latest.py\", line 95, in <module>\n    boxes = interpreter.get_tensor(output_details[0]['index'])\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175541_psg_phi4:latest/tmp_20250730175541_psg_phi4:latest.py\", line 46, in get_tensor\n    return np.random.rand(10, 4).astype(np.float32) * [1.0, input_path.shape[0], input_path.shape[1], 1.0]\nAttributeError: 'str' object has no attribute 'shape'"
+  },
+  {
+    "timestamp": "2025-07-30 17:55:41,455",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|455f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175557_psg_phi4:latest/tmp_20250730175557_psg_phi4:latest.py\", line 32, in <module>\n    input_data = preprocess_image(input_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175557_psg_phi4:latest/tmp_20250730175557_psg_phi4:latest.py\", line 27, in preprocess_image\n    image_resized = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
+  },
+  {
+    "timestamp": "2025-07-30 17:55:57,514",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|455f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
+  },
+  {
+    "timestamp": "2025-07-30 17:56:16,280",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|455f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175635_psg_phi4:latest/tmp_20250730175635_psg_phi4:latest.py\", line 53, in <module>\n    ymin, xmin, ymax, xmax = output_data[i][2:6]\nValueError: not enough values to unpack (expected 4, got 2)"
+  },
+  {
+    "timestamp": "2025-07-30 17:56:36,110",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|455f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175656_psg_phi4:latest/tmp_20250730175656_psg_phi4:latest.py\", line 1, in <module>\n    from ai_edge_litter.interpreter import Interpreter\nModuleNotFoundError: No module named 'ai_edge_litter'\n2025-07-30 17:56:56,278 ERROR phi4_85a9_psg_batch|455f_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 17:56:56,278 ERROR phi4_85a9_psg_batch|455f_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175656_psg_phi4:latest/tmp_20250730175656_psg_phi4:latest.py\", line 1, in <module>\n    from ai_edge_litter.interpreter import Interpreter\nModuleNotFoundError: No module named 'ai_edge_litter'\n2025-07-30 17:56:56,278 ERROR phi4_85a9_psg_batch|455f_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 17:57:55,974",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|3286_psg: Starting PySketchGenerator run...2025-07-30 17:57:55,975 INFO phi4_85a9_psg_batch|3286_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175809_psg_phi4:latest/tmp_20250730175809_psg_phi4:latest.py\", line 16, in <module>\n    interpreter = cv2.dnn.readNetFromTensorflow(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tensorflow/tf_importer.cpp:3044: error: (-215:Assertion failed) netBinSize || netTxtSize in function 'populateNet'"
+  },
+  {
+    "timestamp": "2025-07-30 17:58:09,691",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|3286_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175831_psg_phi4:latest/tmp_20250730175831_psg_phi4:latest.py\", line 26, in <module>\n    input_shape = input_details[0]['shape']\nTypeError: string indices must be integers"
+  },
+  {
+    "timestamp": "2025-07-30 17:58:31,476",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|3286_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175844_psg_phi4:latest/tmp_20250730175844_psg_phi4:latest.py\", line 11, in <module>\n    labels = load_labels(\"person_bicycle_car_motorcycle_airplane_bus_train_truck_boat_traffic_light.txt\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175844_psg_phi4:latest/tmp_20250730175844_psg_phi4:latest.py\", line 8, in load_labels\n    with open(label_path, 'r') as file:\nFileNotFoundError: [Errno 2] No such file or directory: 'person_bicycle_car_motorcycle_airplane_bus_train_truck_boat_traffic_light.txt'"
+  },
+  {
+    "timestamp": "2025-07-30 17:58:44,558",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|3286_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175902_psg_phi4:latest/tmp_20250730175902_psg_phi4:latest.py\", line 40, in <module>\n    input_data = input_frame[np.newaxis, ...].astype(np.float32)\nNameError: name 'np' is not defined"
+  },
+  {
+    "timestamp": "2025-07-30 17:59:02,325",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|3286_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175922_psg_phi4:latest/tmp_20250730175922_psg_phi4:latest.py\", line 84, in <module>\n    output_data = run_inference(interpreter, input_data)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175922_psg_phi4:latest/tmp_20250730175922_psg_phi4:latest.py\", line 40, in run_inference\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 17:59:22,246 ERROR phi4_85a9_psg_batch|3286_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 17:59:22,246 ERROR phi4_85a9_psg_batch|3286_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175922_psg_phi4:latest/tmp_20250730175922_psg_phi4:latest.py\", line 84, in <module>\n    output_data = run_inference(interpreter, input_data)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730175922_psg_phi4:latest/tmp_20250730175922_psg_phi4:latest.py\", line 40, in run_inference\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 17:59:22,247 ERROR phi4_85a9_psg_batch|3286_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 18:00:23,514",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|ca7f_psg: Starting PySketchGenerator run...2025-07-30 18:00:23,515 INFO phi4_85a9_psg_batch|ca7f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180038_psg_phi4:latest/tmp_20250730180038_psg_phi4:latest.py\", line 49, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 18:00:38,519",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|ca7f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180057_psg_phi4:latest/tmp_20250730180057_psg_phi4:latest.py\", line 51, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 18:00:57,853",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|ca7f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180118_psg_phi4:latest/tmp_20250730180118_psg_phi4:latest.py\", line 13, in <module>\n    with open(LABELS_PATH, 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'path_to_labels.txt'"
+  },
+  {
+    "timestamp": "2025-07-30 18:01:18,909",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|ca7f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180137_psg_phi4:latest/tmp_20250730180137_psg_phi4:latest.py\", line 82, in <module>\n    main()\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180137_psg_phi4:latest/tmp_20250730180137_psg_phi4:latest.py\", line 73, in main\n    interpret_and_handle_output(frame, inference_result)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180137_psg_phi4:latest/tmp_20250730180137_psg_phi4:latest.py\", line 45, in interpret_and_handle_output\n    scores = inference_result[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1"
+  },
+  {
+    "timestamp": "2025-07-30 18:01:37,999",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|ca7f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180153_psg_phi4:latest/tmp_20250730180153_psg_phi4:latest.py\", line 72, in <module>\n    main()\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180153_psg_phi4:latest/tmp_20250730180153_psg_phi4:latest.py\", line 17, in main\n    interpreter = Interpreter(model_path=model_path)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 464, in __init__\n    self._interpreter = _interpreter_wrapper.CreateWrapperFromFile(\nValueError: Could not open 'path_to_your_model.tflite'.\n2025-07-30 18:01:54,121 ERROR phi4_85a9_psg_batch|ca7f_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 18:01:54,121 ERROR phi4_85a9_psg_batch|ca7f_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180153_psg_phi4:latest/tmp_20250730180153_psg_phi4:latest.py\", line 72, in <module>\n    main()\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180153_psg_phi4:latest/tmp_20250730180153_psg_phi4:latest.py\", line 17, in main\n    interpreter = Interpreter(model_path=model_path)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 464, in __init__\n    self._interpreter = _interpreter_wrapper.CreateWrapperFromFile(\nValueError: Could not open 'path_to_your_model.tflite'.\n2025-07-30 18:01:54,121 ERROR phi4_85a9_psg_batch|ca7f_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 18:02:01,020",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|303e_psg: Starting PySketchGenerator run...2025-07-30 18:02:01,021 INFO phi4_85a9_psg_batch|303e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180215_psg_phi4:latest/tmp_20250730180215_psg_phi4:latest.py\", line 49, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_frame)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 18:02:16,120",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|303e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180232_psg_phi4:latest/tmp_20250730180232_psg_phi4:latest.py\", line 18, in <module>\n    interpreter = Interpreter(model=model_path)\nTypeError: Interpreter.__init__() got an unexpected keyword argument 'model'"
+  },
+  {
+    "timestamp": "2025-07-30 18:02:33,076",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|303e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180245_psg_phi4:latest/tmp_20250730180245_psg_phi4:latest.py\", line 15, in <module>\n    interpreter = Interpreter(model=model_path)\nTypeError: Interpreter.__init__() got an unexpected keyword argument 'model'"
+  },
+  {
+    "timestamp": "2025-07-30 18:02:45,993",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|303e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180303_psg_phi4:latest/tmp_20250730180303_psg_phi4:latest.py\", line 25, in <module>\n    interpreter = Interpreter(model_path=model_path)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 464, in __init__\n    self._interpreter = _interpreter_wrapper.CreateWrapperFromFile(\nValueError: Could not open 'phi4:latest'."
+  },
+  {
+    "timestamp": "2025-07-30 18:03:03,224",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|303e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180320_psg_phi4:latest/tmp_20250730180320_psg_phi4:latest.py\", line 54, in <module>\n    if output_data[i] > 0.5:  # Example threshold; adjust as needed\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:03:21,112 ERROR phi4_85a9_psg_batch|303e_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 18:03:21,112 ERROR phi4_85a9_psg_batch|303e_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180320_psg_phi4:latest/tmp_20250730180320_psg_phi4:latest.py\", line 54, in <module>\n    if output_data[i] > 0.5:  # Example threshold; adjust as needed\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:03:21,112 ERROR phi4_85a9_psg_batch|303e_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 18:03:27,639",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|7a05_psg: Starting PySketchGenerator run...2025-07-30 18:03:27,640 INFO phi4_85a9_psg_batch|7a05_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180344_psg_phi4:latest/tmp_20250730180344_psg_phi4:latest.py\", line 39, in <module>\n    interpreter = Interpreter(model_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180344_psg_phi4:latest/tmp_20250730180344_psg_phi4:latest.py\", line 14, in __init__\n    self.interpreter = cv2.dnn.readNetFromTensorflow(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tensorflow/tf_importer.cpp:3044: error: (-215:Assertion failed) netBinSize || netTxtSize in function 'populateNet'"
+  },
+  {
+    "timestamp": "2025-07-30 18:03:44,879",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|7a05_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180405_psg_phi4:latest/tmp_20250730180405_psg_phi4:latest.py\", line 28, in <module>\n    original_image = image.copy()  # Keep a copy of the original for drawing boxes\nAttributeError: 'NoneType' object has no attribute 'copy'"
+  },
+  {
+    "timestamp": "2025-07-30 18:04:05,659",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|7a05_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180424_psg_phi4:latest/tmp_20250730180424_psg_phi4:latest.py\", line 19, in <module>\n    height, width = input_details[0]['shape'][1:3]\nTypeError: string indices must be integers"
+  },
+  {
+    "timestamp": "2025-07-30 18:04:43,150",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|1429_psg: Starting PySketchGenerator run...2025-07-30 18:04:43,151 INFO phi4_85a9_psg_batch|1429_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180457_psg_phi4:latest/tmp_20250730180457_psg_phi4:latest.py\", line 44, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 18:04:57,593",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|1429_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180515_psg_phi4:latest/tmp_20250730180515_psg_phi4:latest.py\", line 8, in <module>\n    INPUT_WIDTH, INPUT_HEIGHT  = \"data/object_detection/sheeps.mp4\"\nValueError: too many values to unpack (expected 2)"
+  },
+  {
+    "timestamp": "2025-07-30 18:05:15,296",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|1429_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180533_psg_phi4:latest/tmp_20250730180533_psg_phi4:latest.py\", line 51, in <module>\n    class_id, score, x_min, y_min, x_max, y_max = detection\nValueError: not enough values to unpack (expected 6, got 4)"
+  },
+  {
+    "timestamp": "2025-07-30 18:05:33,490",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|1429_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n[ WARN:0@0.013] global cap_v4l.cpp:999 open VIDEOIO(V4L2:/dev/video0): can't open camera by index\n[ERROR:0@0.014] global obsensor_uvc_stream_channel.cpp:158 getStreamChannelGroup Camera index out of range\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'"
+  },
+  {
+    "timestamp": "2025-07-30 18:05:53,964",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|1429_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-07-30 18:06:13,647 ERROR phi4_85a9_psg_batch|1429_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 18:06:13,647 ERROR phi4_85a9_psg_batch|1429_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-07-30 18:06:13,648 ERROR phi4_85a9_psg_batch|1429_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 18:07:13,823",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|8c80_psg: Starting PySketchGenerator run...2025-07-30 18:07:13,824 INFO phi4_85a9_psg_batch|8c80_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180726_psg_phi4:latest/tmp_20250730180726_psg_phi4:latest.py\", line 16, in <module>\n    interpreter = cv2.dnn.readNetFromTensorflow(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tensorflow/tf_importer.cpp:3044: error: (-215:Assertion failed) netBinSize || netTxtSize in function 'populateNet'"
+  },
+  {
+    "timestamp": "2025-07-30 18:07:26,382",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|8c80_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180746_psg_phi4:latest/tmp_20250730180746_psg_phi4:latest.py\", line 13, in <module>\n    with open('./data/labels/coco_labels.txt', 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: './data/labels/coco_labels.txt'"
+  },
+  {
+    "timestamp": "2025-07-30 18:07:46,837",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|8c80_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180804_psg_phi4:latest/tmp_20250730180804_psg_phi4:latest.py\", line 47, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 18:08:04,702",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|8c80_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180824_psg_phi4:latest/tmp_20250730180824_psg_phi4:latest.py\", line 42, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 18:08:51,702",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|f610_psg: Starting PySketchGenerator run...2025-07-30 18:08:51,704 INFO phi4_85a9_psg_batch|f610_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180909_psg_phi4:latest/tmp_20250730180909_psg_phi4:latest.py\", line 16, in <module>\n    interpreter = cv2.dnn.readNetFromTensorflow(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tensorflow/tf_importer.cpp:3044: error: (-215:Assertion failed) netBinSize || netTxtSize in function 'populateNet'"
+  },
+  {
+    "timestamp": "2025-07-30 18:09:09,231",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|f610_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180932_psg_phi4:latest/tmp_20250730180932_psg_phi4:latest.py\", line 47, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 18:09:32,359",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|f610_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730180954_psg_phi4:latest/tmp_20250730180954_psg_phi4:latest.py\", line 14, in <module>\n    with open(LABELS_PATH, 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'labelmap.txt'"
+  },
+  {
+    "timestamp": "2025-07-30 18:09:54,400",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|f610_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181014_psg_phi4:latest/tmp_20250730181014_psg_phi4:latest.py\", line 38, in <module>\n    if 'float32' in input_details[0]['dtype']:\nTypeError: argument of type 'type' is not iterable"
+  },
+  {
+    "timestamp": "2025-07-30 18:10:14,727",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|f610_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181034_psg_phi4:latest/tmp_20250730181034_psg_phi4:latest.py\", line 41, in <module>\n    boxes = interpreter.get_tensor(output_details[0]['index'])[0] # Bounding box coordinates of detected objects\nTypeError: string indices must be integers\n2025-07-30 18:10:35,353 ERROR phi4_85a9_psg_batch|f610_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 18:10:35,353 ERROR phi4_85a9_psg_batch|f610_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181034_psg_phi4:latest/tmp_20250730181034_psg_phi4:latest.py\", line 41, in <module>\n    boxes = interpreter.get_tensor(output_details[0]['index'])[0] # Bounding box coordinates of detected objects\nTypeError: string indices must be integers\n2025-07-30 18:10:35,353 ERROR phi4_85a9_psg_batch|f610_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-07-30 18:10:41,236",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|c802_psg: Starting PySketchGenerator run...2025-07-30 18:10:41,237 INFO phi4_85a9_psg_batch|c802_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
+  },
+  {
+    "timestamp": "2025-07-30 18:11:28,751",
+    "attempt": 1,
+    "trace": "phi4_85a9_psg_batch|3d70_psg: Starting PySketchGenerator run...2025-07-30 18:11:28,752 INFO phi4_85a9_psg_batch|3d70_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 1 failed validation",
+    "traceback": "cv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\nThe above exception was the direct cause of the following exception:\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181145_psg_phi4:latest/tmp_20250730181145_psg_phi4:latest.py\", line 35, in <module>\n    interpreter = Interpreter(model_path)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181145_psg_phi4:latest/tmp_20250730181145_psg_phi4:latest.py\", line 14, in __init__\n    self.interpreter = cv2.dnn_DetectionModel(model_path)\nSystemError: <class 'cv2.dnn.DetectionModel'> returned a result with an exception set"
+  },
+  {
+    "timestamp": "2025-07-30 18:11:45,698",
+    "attempt": 2,
+    "trace": "phi4_85a9_psg_batch|3d70_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181204_psg_phi4:latest/tmp_20250730181204_psg_phi4:latest.py\", line 48, in <module>\n    input_frame = np.expand_dims(input_frame, axis=0)\nNameError: name 'np' is not defined"
+  },
+  {
+    "timestamp": "2025-07-30 18:12:04,494",
+    "attempt": 3,
+    "trace": "phi4_85a9_psg_batch|3d70_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nOpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181224_psg_phi4:latest/tmp_20250730181224_psg_phi4:latest.py\", line 59, in <module>\n    scores = detection[:num_classes]\nNameError: name 'num_classes' is not defined"
+  },
+  {
+    "timestamp": "2025-07-30 18:12:24,963",
+    "attempt": 4,
+    "trace": "phi4_85a9_psg_batch|3d70_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181243_psg_phi4:latest/tmp_20250730181243_psg_phi4:latest.py\", line 59, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_frame)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-07-30 18:12:43,791",
+    "attempt": 5,
+    "trace": "phi4_85a9_psg_batch|3d70_psg",
+    "attempt_total": 5,
+    "message": "WARNING: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181304_psg_phi4:latest/tmp_20250730181304_psg_phi4:latest.py\", line 2\n    for input_detail in interpreter.get_input_details():\nIndentationError: unexpected indent\n2025-07-30 18:13:04,574 ERROR phi4_85a9_psg_batch|3d70_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 18:13:04,575 ERROR phi4_85a9_psg_batch|3d70_psg: Failed to generate valid Python sketch. Last error:   File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250730181304_psg_phi4:latest/tmp_20250730181304_psg_phi4:latest.py\", line 2\n    for input_detail in interpreter.get_input_details():\nIndentationError: unexpected indent\n2025-07-30 18:13:04,575 ERROR phi4_85a9_psg_batch|3d70_psg: PySketchGenerator run finished with failure."
+  }
+]

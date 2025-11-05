@@ -1,0 +1,962 @@
+[
+  {
+    "timestamp": "2025-08-13 07:10:23,539",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|8f75_psg: Starting PySketchGenerator run...2025-08-13 07:10:23,540 INFO gemma3:27b_04fd_psg_batch|8f75_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|8f75_psg: Attempt 1 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:10:44,305",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|8f75_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|8f75_psg: Attempt 2 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:11:08,604",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|8f75_psg",
+    "attempt_total": 5,
+    "message": "ERROR: module 'cv2.dnn' has no attribute 'readNetFromTflite'2025-08-13 07:11:33,570 INFO gemma3:27b_04fd_psg_batch|8f75_psg: Successfully generated valid Python sketch on attempt 3.2025-08-13 07:11:33,570 INFO gemma3:27b_04fd_psg_batch|8f75_psg: PySketchGenerator run finished successfully.",
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-13 07:11:40,153",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|9791_psg: Starting PySketchGenerator run...2025-08-13 07:11:40,154 INFO gemma3:27b_04fd_psg_batch|9791_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|9791_psg: Attempt 1 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:12:03,149",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|9791_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|9791_psg: Attempt 2 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:12:34,225",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|9791_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|9791_psg: Attempt 3 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:13:03,663",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|9791_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|9791_psg: Attempt 4 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:13:33,266",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|9791_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|9791_psg: Attempt 5 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:14:02,930 ERROR gemma3:27b_04fd_psg_batch|9791_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:14:02,930 ERROR gemma3:27b_04fd_psg_batch|9791_psg: Failed to generate valid Python sketch. Last error: Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:14:02,930 ERROR gemma3:27b_04fd_psg_batch|9791_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:14:10,051",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|1155_psg: Starting PySketchGenerator run...2025-08-13 07:14:10,052 INFO gemma3:27b_04fd_psg_batch|1155_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1155_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071431_psg_gemma3:27b/tmp_20250813071431_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:14:31,756",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|1155_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1155_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071458_psg_gemma3:27b/tmp_20250813071458_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:14:59,141",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|1155_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1155_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071524_psg_gemma3:27b/tmp_20250813071524_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:15:24,392",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|1155_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1155_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071551_psg_gemma3:27b/tmp_20250813071551_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:15:51,396",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|1155_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1155_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071620_psg_gemma3:27b/tmp_20250813071620_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:16:20,799 ERROR gemma3:27b_04fd_psg_batch|1155_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:16:20,800 ERROR gemma3:27b_04fd_psg_batch|1155_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071620_psg_gemma3:27b/tmp_20250813071620_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:16:20,800 ERROR gemma3:27b_04fd_psg_batch|1155_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:16:54,351",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|7d4e_psg: Starting PySketchGenerator run...2025-08-13 07:16:54,352 INFO gemma3:27b_04fd_psg_batch|7d4e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|7d4e_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071715_psg_gemma3:27b/tmp_20250813071715_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:17:15,875",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|7d4e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|7d4e_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071740_psg_gemma3:27b/tmp_20250813071740_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:17:40,929",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|7d4e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|7d4e_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071807_psg_gemma3:27b/tmp_20250813071807_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:18:07,722",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|7d4e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|7d4e_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071834_psg_gemma3:27b/tmp_20250813071834_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:18:34,835",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|7d4e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|7d4e_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071859_psg_gemma3:27b/tmp_20250813071859_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:18:59,625 ERROR gemma3:27b_04fd_psg_batch|7d4e_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:18:59,625 ERROR gemma3:27b_04fd_psg_batch|7d4e_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071859_psg_gemma3:27b/tmp_20250813071859_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:18:59,626 ERROR gemma3:27b_04fd_psg_batch|7d4e_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:19:35,812",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|fc20_psg: Starting PySketchGenerator run...2025-08-13 07:19:35,812 INFO gemma3:27b_04fd_psg_batch|fc20_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|fc20_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813071958_psg_gemma3:27b/tmp_20250813071958_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:19:58,350",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|fc20_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|fc20_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072024_psg_gemma3:27b/tmp_20250813072024_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:20:24,421",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|fc20_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|fc20_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072053_psg_gemma3:27b/tmp_20250813072053_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:20:54,039",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|fc20_psg",
+    "attempt_total": 5,
+    "message": "ERROR: 27b_04fd_psg_batch|fc20_psg: Ollama error: litellm.APIConnectionError: OllamaException - {\"error\":\"an error was encountered while running the model: unexpected EOF\"}\nERROR: 27b_04fd_psg_batch|fc20_psg: Unexpected error during generation: litellm.APIConnectionError: OllamaException - {\"error\":\"an error was encountered while running the model: unexpected EOF\"}",
+    "traceback": "File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/litellm/main.py\", line 2769, in completion\n    generator = ollama.get_ollama_response(\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/litellm/llms/ollama.py\", line 347, in get_ollama_response\n    raise OllamaError(status_code=response.status_code, message=response.text)\nlitellm.llms.ollama.OllamaError: {\"error\":\"an error was encountered while running the model: unexpected EOF\"}\nDuring handling of the above exception, another exception occurred:\nFile \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/pysketch_generator.py\", line 234, in do_pysketch_generation\n    response_raw = self.invoke_llm_with_trace(\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 313, in invoke_llm_with_trace\n    return self.llm_strategy.invoke(prompts, metadata_, lib_extract_model)\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/llm_strategy.py\", line 302, in invoke\n    return super().invoke(\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/llm_strategy.py\", line 118, in invoke\n    response = completion(**params)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/litellm/utils.py\", line 960, in wrapper\n    raise e\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/litellm/utils.py\", line 849, in wrapper\n    result = original_function(*args, **kwargs)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/litellm/main.py\", line 3059, in completion\n    raise exception_type(\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py\", line 2136, in exception_type\n    raise e\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py\", line 2105, in exception_type\n    raise APIConnectionError(\nlitellm.exceptions.APIConnectionError: litellm.APIConnectionError: OllamaException - {\"error\":\"an error was encountered while running the model: unexpected EOF\"}"
+  },
+  {
+    "timestamp": "2025-08-13 07:21:20,366",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|fc20_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|fc20_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072220_psg_gemma3:27b/tmp_20250813072220_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:22:20,597 ERROR gemma3:27b_04fd_psg_batch|fc20_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:22:20,597 ERROR gemma3:27b_04fd_psg_batch|fc20_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072220_psg_gemma3:27b/tmp_20250813072220_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:22:20,597 ERROR gemma3:27b_04fd_psg_batch|fc20_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:22:27,636",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|445e_psg: Starting PySketchGenerator run...2025-08-13 07:22:27,637 INFO gemma3:27b_04fd_psg_batch|445e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|445e_psg: Attempt 1 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:22:49,108",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|445e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|445e_psg: Attempt 2 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:23:15,157",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|445e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|445e_psg: Attempt 3 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:23:45,473",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|445e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|445e_psg: Attempt 4 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:24:12,860",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|445e_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|445e_psg: Attempt 5 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:24:38,254 ERROR gemma3:27b_04fd_psg_batch|445e_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:24:38,254 ERROR gemma3:27b_04fd_psg_batch|445e_psg: Failed to generate valid Python sketch. Last error: Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:24:38,254 ERROR gemma3:27b_04fd_psg_batch|445e_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:24:44,386",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|8c2a_psg: Starting PySketchGenerator run...2025-08-13 07:24:44,386 INFO gemma3:27b_04fd_psg_batch|8c2a_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|8c2a_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072505_psg_gemma3:27b/tmp_20250813072505_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:25:05,711",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|8c2a_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|8c2a_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072535_psg_gemma3:27b/tmp_20250813072535_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:25:35,197",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|8c2a_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|8c2a_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072602_psg_gemma3:27b/tmp_20250813072602_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:26:02,763",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|8c2a_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|8c2a_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072628_psg_gemma3:27b/tmp_20250813072628_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:26:28,708",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|8c2a_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|8c2a_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072652_psg_gemma3:27b/tmp_20250813072652_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:26:52,780 ERROR gemma3:27b_04fd_psg_batch|8c2a_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:26:52,780 ERROR gemma3:27b_04fd_psg_batch|8c2a_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072652_psg_gemma3:27b/tmp_20250813072652_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:26:52,780 ERROR gemma3:27b_04fd_psg_batch|8c2a_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:26:59,373",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|0c44_psg: Starting PySketchGenerator run...2025-08-13 07:26:59,374 INFO gemma3:27b_04fd_psg_batch|0c44_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|0c44_psg: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072722_psg_gemma3:27b/tmp_20250813072722_psg_gemma3:27b.py\", line 51, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-08-13 07:27:23,183",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|0c44_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|0c44_psg: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072752_psg_gemma3:27b/tmp_20250813072752_psg_gemma3:27b.py\", line 54, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-08-13 07:27:53,015",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|0c44_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|0c44_psg: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072824_psg_gemma3:27b/tmp_20250813072824_psg_gemma3:27b.py\", line 70, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()"
+  },
+  {
+    "timestamp": "2025-08-13 07:29:03,326",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|dd6b_psg: Starting PySketchGenerator run...2025-08-13 07:29:03,327 INFO gemma3:27b_04fd_psg_batch|dd6b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|dd6b_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072926_psg_gemma3:27b/tmp_20250813072926_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:29:26,284",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|dd6b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|dd6b_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813072953_psg_gemma3:27b/tmp_20250813072953_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:29:53,868",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|dd6b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|dd6b_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073023_psg_gemma3:27b/tmp_20250813073023_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:30:23,330",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|dd6b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|dd6b_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073051_psg_gemma3:27b/tmp_20250813073051_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:30:51,612",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|dd6b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|dd6b_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073119_psg_gemma3:27b/tmp_20250813073119_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:31:20,128 ERROR gemma3:27b_04fd_psg_batch|dd6b_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:31:20,128 ERROR gemma3:27b_04fd_psg_batch|dd6b_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073119_psg_gemma3:27b/tmp_20250813073119_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:31:20,128 ERROR gemma3:27b_04fd_psg_batch|dd6b_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:31:59,875",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|3339_psg: Starting PySketchGenerator run...2025-08-13 07:31:59,876 INFO gemma3:27b_04fd_psg_batch|3339_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3339_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073219_psg_gemma3:27b/tmp_20250813073219_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:32:19,822",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|3339_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3339_psg: Attempt 2 failed validation",
+    "traceback": "Error loading the model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:32:46,061",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|3339_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3339_psg: Attempt 3 failed validation",
+    "traceback": "Error loading the model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:33:19,619",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|3339_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3339_psg: Attempt 4 failed validation",
+    "traceback": "Error loading the model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:33:48,377",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|3339_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3339_psg: Attempt 5 failed validation",
+    "traceback": "Error loading the model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:34:16,635 ERROR gemma3:27b_04fd_psg_batch|3339_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:34:16,635 ERROR gemma3:27b_04fd_psg_batch|3339_psg: Failed to generate valid Python sketch. Last error: Error loading the model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:34:16,635 ERROR gemma3:27b_04fd_psg_batch|3339_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:34:23,449",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|db17_psg: Starting PySketchGenerator run...2025-08-13 07:34:23,450 INFO gemma3:27b_04fd_psg_batch|db17_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|db17_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073444_psg_gemma3:27b/tmp_20250813073444_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:34:44,759",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|db17_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|db17_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073512_psg_gemma3:27b/tmp_20250813073512_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:35:12,259",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|db17_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|db17_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073539_psg_gemma3:27b/tmp_20250813073539_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:35:40,123",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|db17_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|db17_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073604_psg_gemma3:27b/tmp_20250813073604_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:36:04,844",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|db17_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|db17_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073630_psg_gemma3:27b/tmp_20250813073630_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:36:30,407 ERROR gemma3:27b_04fd_psg_batch|db17_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:36:30,407 ERROR gemma3:27b_04fd_psg_batch|db17_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073630_psg_gemma3:27b/tmp_20250813073630_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:36:30,408 ERROR gemma3:27b_04fd_psg_batch|db17_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:36:37,376",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|4680_psg: Starting PySketchGenerator run...2025-08-13 07:36:37,377 INFO gemma3:27b_04fd_psg_batch|4680_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4680_psg: Attempt 1 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:36:59,427",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|4680_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4680_psg: Attempt 2 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:37:27,474",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|4680_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4680_psg: Attempt 3 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:37:56,594",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|4680_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4680_psg: Attempt 4 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:38:24,153",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|4680_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4680_psg: Attempt 5 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:38:52,034 ERROR gemma3:27b_04fd_psg_batch|4680_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:38:52,034 ERROR gemma3:27b_04fd_psg_batch|4680_psg: Failed to generate valid Python sketch. Last error: Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:38:52,035 ERROR gemma3:27b_04fd_psg_batch|4680_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:38:59,014",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|713d_psg: Starting PySketchGenerator run...2025-08-13 07:38:59,015 INFO gemma3:27b_04fd_psg_batch|713d_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|713d_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073920_psg_gemma3:27b/tmp_20250813073920_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:39:20,533",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|713d_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|713d_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813073945_psg_gemma3:27b/tmp_20250813073945_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:39:45,859",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|713d_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|713d_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074013_psg_gemma3:27b/tmp_20250813074013_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:40:13,953",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|713d_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|713d_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074040_psg_gemma3:27b/tmp_20250813074040_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:40:40,559",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|713d_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|713d_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074108_psg_gemma3:27b/tmp_20250813074108_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:41:08,493 ERROR gemma3:27b_04fd_psg_batch|713d_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:41:08,494 ERROR gemma3:27b_04fd_psg_batch|713d_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074108_psg_gemma3:27b/tmp_20250813074108_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:41:08,494 ERROR gemma3:27b_04fd_psg_batch|713d_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:41:14,579",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|078c_psg: Starting PySketchGenerator run...2025-08-13 07:41:14,579 INFO gemma3:27b_04fd_psg_batch|078c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|078c_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074134_psg_gemma3:27b/tmp_20250813074134_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:41:34,760",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|078c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|078c_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074157_psg_gemma3:27b/tmp_20250813074157_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:41:57,307",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|078c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|078c_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074226_psg_gemma3:27b/tmp_20250813074226_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:42:26,809",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|078c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|078c_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074253_psg_gemma3:27b/tmp_20250813074253_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:42:53,603",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|078c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|078c_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074319_psg_gemma3:27b/tmp_20250813074319_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:43:19,299 ERROR gemma3:27b_04fd_psg_batch|078c_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:43:19,299 ERROR gemma3:27b_04fd_psg_batch|078c_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074319_psg_gemma3:27b/tmp_20250813074319_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:43:19,300 ERROR gemma3:27b_04fd_psg_batch|078c_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:43:26,213",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|3643_psg: Starting PySketchGenerator run...2025-08-13 07:43:26,214 INFO gemma3:27b_04fd_psg_batch|3643_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3643_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074347_psg_gemma3:27b/tmp_20250813074347_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:43:47,814",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|3643_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3643_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074416_psg_gemma3:27b/tmp_20250813074416_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:44:16,578",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|3643_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3643_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074444_psg_gemma3:27b/tmp_20250813074444_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:44:44,211",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|3643_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3643_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074513_psg_gemma3:27b/tmp_20250813074513_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:45:13,534",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|3643_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|3643_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074540_psg_gemma3:27b/tmp_20250813074540_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:45:40,620 ERROR gemma3:27b_04fd_psg_batch|3643_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:45:40,620 ERROR gemma3:27b_04fd_psg_batch|3643_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074540_psg_gemma3:27b/tmp_20250813074540_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:45:40,621 ERROR gemma3:27b_04fd_psg_batch|3643_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:45:47,086",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|154f_psg: Starting PySketchGenerator run...2025-08-13 07:45:47,087 INFO gemma3:27b_04fd_psg_batch|154f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|154f_psg: Attempt 1 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:46:12,952",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|154f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|154f_psg: Attempt 2 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:46:41,889",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|154f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|154f_psg: Attempt 3 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:47:13,230",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|154f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|154f_psg: Attempt 4 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:47:45,049",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|154f_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|154f_psg: Attempt 5 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:48:15,046 ERROR gemma3:27b_04fd_psg_batch|154f_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:48:15,046 ERROR gemma3:27b_04fd_psg_batch|154f_psg: Failed to generate valid Python sketch. Last error: Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:48:15,047 ERROR gemma3:27b_04fd_psg_batch|154f_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:48:22,007",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|555e_psg: Starting PySketchGenerator run...2025-08-13 07:48:22,008 INFO gemma3:27b_04fd_psg_batch|555e_psg",
+    "attempt_total": 5,
+    "message": "ERROR: module 'cv2.dnn' has no attribute 'readNetFromTflite'2025-08-13 07:48:43,632 INFO gemma3:27b_04fd_psg_batch|555e_psg: Successfully generated valid Python sketch on attempt 1.2025-08-13 07:48:43,632 INFO gemma3:27b_04fd_psg_batch|555e_psg: PySketchGenerator run finished successfully.",
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-13 07:48:50,897",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|68bc_psg: Starting PySketchGenerator run...2025-08-13 07:48:50,898 INFO gemma3:27b_04fd_psg_batch|68bc_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|68bc_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074914_psg_gemma3:27b/tmp_20250813074914_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = tf.lite.Interpreter(model_path=model_path)\nNameError: name 'tf' is not defined. Did you mean: 'f'?"
+  },
+  {
+    "timestamp": "2025-08-13 07:49:14,592",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|68bc_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|68bc_psg: Attempt 2 failed validation",
+    "traceback": "2025-08-13 07:49:40.925510: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:49:40.930044: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:49:40.944571: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 07:49:40.966319: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 07:49:40.972910: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 07:49:40.990183: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 07:49:41.845089: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813074940_psg_gemma3:27b/tmp_20250813074940_psg_gemma3:27b.py\", line 53, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tensorflow/lite/python/interpreter.py\", line 732, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-08-13 07:49:44,159",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|68bc_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|68bc_psg: Attempt 3 failed validation",
+    "traceback": "2025-08-13 07:50:14.160270: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:50:14.164869: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:50:14.178848: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 07:50:14.200293: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 07:50:14.206846: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 07:50:14.225419: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 07:50:15.084585: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075013_psg_gemma3:27b/tmp_20250813075013_psg_gemma3:27b.py\", line 66, in <module>\n    if classes[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()"
+  },
+  {
+    "timestamp": "2025-08-13 07:50:17,210",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|68bc_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|68bc_psg: Attempt 4 failed validation",
+    "traceback": "2025-08-13 07:50:47.104163: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:50:47.108739: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:50:47.122637: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 07:50:47.143873: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 07:50:47.150256: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 07:50:47.166814: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 07:50:48.023761: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075046_psg_gemma3:27b/tmp_20250813075046_psg_gemma3:27b.py\", line 65, in <module>\n    if classes[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()"
+  },
+  {
+    "timestamp": "2025-08-13 07:50:50,272",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|68bc_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|68bc_psg: Attempt 5 failed validation",
+    "traceback": "2025-08-13 07:51:20.381961: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:51:20.386640: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:51:20.400593: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 07:51:20.422811: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 07:51:20.429277: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 07:51:20.445919: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 07:51:21.297735: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075120_psg_gemma3:27b/tmp_20250813075120_psg_gemma3:27b.py\", line 65, in <module>\n    if classes[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:51:23,399 ERROR gemma3:27b_04fd_psg_batch|68bc_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:51:23,399 ERROR gemma3:27b_04fd_psg_batch|68bc_psg: Failed to generate valid Python sketch. Last error: 2025-08-13 07:51:20.381961: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:51:20.386640: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:51:20.400593: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 07:51:20.422811: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 07:51:20.429277: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 07:51:20.445919: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 07:51:21.297735: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075120_psg_gemma3:27b/tmp_20250813075120_psg_gemma3:27b.py\", line 65, in <module>\n    if classes[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:51:23,399 ERROR gemma3:27b_04fd_psg_batch|68bc_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:51:29,574",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|1744_psg: Starting PySketchGenerator run...2025-08-13 07:51:29,575 INFO gemma3:27b_04fd_psg_batch|1744_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1744_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075155_psg_gemma3:27b/tmp_20250813075155_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:51:55,706",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|1744_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1744_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075227_psg_gemma3:27b/tmp_20250813075227_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:52:27,316",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|1744_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1744_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075257_psg_gemma3:27b/tmp_20250813075257_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:52:57,805",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|1744_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1744_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075328_psg_gemma3:27b/tmp_20250813075328_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:53:28,484",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|1744_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|1744_psg: Attempt 5 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075359_psg_gemma3:27b/tmp_20250813075359_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:53:59,272 ERROR gemma3:27b_04fd_psg_batch|1744_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:53:59,272 ERROR gemma3:27b_04fd_psg_batch|1744_psg: Failed to generate valid Python sketch. Last error: File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075359_psg_gemma3:27b/tmp_20250813075359_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:53:59,273 ERROR gemma3:27b_04fd_psg_batch|1744_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:54:06,343",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|438c_psg: Starting PySketchGenerator run...2025-08-13 07:54:06,343 INFO gemma3:27b_04fd_psg_batch|438c_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|438c_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075428_psg_gemma3:27b/tmp_20250813075428_psg_gemma3:27b.py\", line 54, in <module>\n    ymin, xmin, ymax, xmax = output_data[i, 1:]\nValueError: not enough values to unpack (expected 4, got 3)"
+  },
+  {
+    "timestamp": "2025-08-13 07:55:08,364",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|4725_psg: Starting PySketchGenerator run...2025-08-13 07:55:08,364 INFO gemma3:27b_04fd_psg_batch|4725_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4725_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075529_psg_gemma3:27b/tmp_20250813075529_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:55:29,734",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|4725_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4725_psg: Attempt 2 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075557_psg_gemma3:27b/tmp_20250813075557_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:55:57,909",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|4725_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4725_psg: Attempt 3 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075623_psg_gemma3:27b/tmp_20250813075623_psg_gemma3:27b.py\", line 18, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:56:23,846",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|4725_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4725_psg: Attempt 4 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075650_psg_gemma3:27b/tmp_20250813075650_psg_gemma3:27b.py\", line 18, in <module>\n    net = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:56:50,284",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|4725_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4725_psg: Attempt 5 failed validation",
+    "traceback": "Error loading the model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:57:16,199 ERROR gemma3:27b_04fd_psg_batch|4725_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:57:16,199 ERROR gemma3:27b_04fd_psg_batch|4725_psg: Failed to generate valid Python sketch. Last error: Error loading the model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 07:57:16,200 ERROR gemma3:27b_04fd_psg_batch|4725_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 07:57:23,128",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|0f5b_psg: Starting PySketchGenerator run...2025-08-13 07:57:23,129 INFO gemma3:27b_04fd_psg_batch|0f5b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|0f5b_psg: Attempt 1 failed validation",
+    "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075744_psg_gemma3:27b/tmp_20250813075744_psg_gemma3:27b.py\", line 17, in <module>\n    interpreter = cv2.dnn.readNet(model_path)\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 07:57:44,764",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|0f5b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|0f5b_psg: Attempt 2 failed validation",
+    "traceback": "2025-08-13 07:58:22.362743: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:58:22.368161: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:58:22.382859: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 07:58:22.405332: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 07:58:22.411940: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 07:58:22.429821: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 07:58:23.334588: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075821_psg_gemma3:27b/tmp_20250813075821_psg_gemma3:27b.py\", line 72, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()"
+  },
+  {
+    "timestamp": "2025-08-13 07:58:25,438",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|0f5b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|0f5b_psg: Attempt 3 failed validation",
+    "traceback": "2025-08-13 07:58:57.847137: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:58:57.851659: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:58:57.866990: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 07:58:57.888335: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 07:58:57.894813: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 07:58:57.911393: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 07:58:58.763782: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075857_psg_gemma3:27b/tmp_20250813075857_psg_gemma3:27b.py\", line 72, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()"
+  },
+  {
+    "timestamp": "2025-08-13 07:59:00,904",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|0f5b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|0f5b_psg: Attempt 4 failed validation",
+    "traceback": "2025-08-13 07:59:31.716020: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:59:31.720626: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 07:59:31.734824: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 07:59:31.756690: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 07:59:31.763074: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 07:59:31.779773: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 07:59:32.660883: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813075931_psg_gemma3:27b/tmp_20250813075931_psg_gemma3:27b.py\", line 72, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()"
+  },
+  {
+    "timestamp": "2025-08-13 07:59:34,866",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|0f5b_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|0f5b_psg: Attempt 5 failed validation",
+    "traceback": "2025-08-13 08:00:08.394053: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 08:00:08.398623: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 08:00:08.412589: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 08:00:08.433870: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 08:00:08.440544: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 08:00:08.457024: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 08:00:09.314776: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080008_psg_gemma3:27b/tmp_20250813080008_psg_gemma3:27b.py\", line 72, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 08:00:11,425 ERROR gemma3:27b_04fd_psg_batch|0f5b_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 08:00:11,425 ERROR gemma3:27b_04fd_psg_batch|0f5b_psg: Failed to generate valid Python sketch. Last error: 2025-08-13 08:00:08.394053: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 08:00:08.398623: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.\n2025-08-13 08:00:08.412589: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2025-08-13 08:00:08.433870: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2025-08-13 08:00:08.440544: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2025-08-13 08:00:08.457024: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2025-08-13 08:00:09.314776: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nINFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080008_psg_gemma3:27b/tmp_20250813080008_psg_gemma3:27b.py\", line 72, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 08:00:11,425 ERROR gemma3:27b_04fd_psg_batch|0f5b_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 08:00:17,778",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|2481_psg: Starting PySketchGenerator run...2025-08-13 08:00:17,779 INFO gemma3:27b_04fd_psg_batch|2481_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|2481_psg: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080042_psg_gemma3:27b/tmp_20250813080042_psg_gemma3:27b.py\", line 52, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_image)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT64 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-08-13 08:00:42,588",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|2481_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|2481_psg: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080113_psg_gemma3:27b/tmp_20250813080113_psg_gemma3:27b.py\", line 53, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_image)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-08-13 08:01:13,922",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|2481_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|2481_psg: Attempt 3 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080144_psg_gemma3:27b/tmp_20250813080144_psg_gemma3:27b.py\", line 53, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_image)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT64 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-08-13 08:01:44,776",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|2481_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|2481_psg: Attempt 4 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080215_psg_gemma3:27b/tmp_20250813080215_psg_gemma3:27b.py\", line 53, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_image)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT64 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-08-13 08:02:16,153",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|2481_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|2481_psg: Attempt 5 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080244_psg_gemma3:27b/tmp_20250813080244_psg_gemma3:27b.py\", line 54, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_image)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 08:02:44,969 ERROR gemma3:27b_04fd_psg_batch|2481_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 08:02:44,969 ERROR gemma3:27b_04fd_psg_batch|2481_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080244_psg_gemma3:27b/tmp_20250813080244_psg_gemma3:27b.py\", line 54, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_image)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 08:02:44,969 ERROR gemma3:27b_04fd_psg_batch|2481_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 08:02:51,630",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|e234_psg: Starting PySketchGenerator run...2025-08-13 08:02:51,631 INFO gemma3:27b_04fd_psg_batch|e234_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|e234_psg: Attempt 1 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:03:19,581",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|e234_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|e234_psg: Attempt 2 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:03:52,190",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|e234_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|e234_psg: Attempt 3 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:04:23,208",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|e234_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|e234_psg: Attempt 4 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:04:51,800",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|e234_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|e234_psg: Attempt 5 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 08:05:24,244 ERROR gemma3:27b_04fd_psg_batch|e234_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 08:05:24,244 ERROR gemma3:27b_04fd_psg_batch|e234_psg: Failed to generate valid Python sketch. Last error: Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 08:05:24,244 ERROR gemma3:27b_04fd_psg_batch|e234_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 08:05:31,261",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|4835_psg: Starting PySketchGenerator run...2025-08-13 08:05:31,262 INFO gemma3:27b_04fd_psg_batch|4835_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4835_psg: Attempt 1 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080554_psg_gemma3:27b/tmp_20250813080554_psg_gemma3:27b.py\", line 51, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+  },
+  {
+    "timestamp": "2025-08-13 08:05:54,812",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|4835_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|4835_psg: Attempt 2 failed validation",
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250813080624_psg_gemma3:27b/tmp_20250813080624_psg_gemma3:27b.py\", line 62, in <module>\n    boxes = output_data[0][0][:, 1:5]\nIndexError: too many indices for array: array is 1-dimensional, but 2 were indexed"
+  },
+  {
+    "timestamp": "2025-08-13 08:07:01,879",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|c2cf_psg: Starting PySketchGenerator run...2025-08-13 08:07:01,880 INFO gemma3:27b_04fd_psg_batch|c2cf_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|c2cf_psg: Attempt 1 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:07:24,849",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|c2cf_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|c2cf_psg: Attempt 2 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:07:52,733",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|c2cf_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|c2cf_psg: Attempt 3 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:08:22,321",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|c2cf_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|c2cf_psg: Attempt 4 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:08:50,376",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|c2cf_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|c2cf_psg: Attempt 5 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 08:09:19,735 ERROR gemma3:27b_04fd_psg_batch|c2cf_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 08:09:19,735 ERROR gemma3:27b_04fd_psg_batch|c2cf_psg: Failed to generate valid Python sketch. Last error: Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 08:09:19,735 ERROR gemma3:27b_04fd_psg_batch|c2cf_psg: PySketchGenerator run finished with failure."
+  },
+  {
+    "timestamp": "2025-08-13 08:09:26,618",
+    "attempt": 1,
+    "trace": "gemma3:27b_04fd_psg_batch|88c5_psg: Starting PySketchGenerator run...2025-08-13 08:09:26,618 INFO gemma3:27b_04fd_psg_batch|88c5_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|88c5_psg: Attempt 1 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:09:48,188",
+    "attempt": 2,
+    "trace": "gemma3:27b_04fd_psg_batch|88c5_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|88c5_psg: Attempt 2 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:10:14,573",
+    "attempt": 3,
+    "trace": "gemma3:27b_04fd_psg_batch|88c5_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|88c5_psg: Attempt 3 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:10:40,754",
+    "attempt": 4,
+    "trace": "gemma3:27b_04fd_psg_batch|88c5_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|88c5_psg: Attempt 4 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'"
+  },
+  {
+    "timestamp": "2025-08-13 08:11:06,181",
+    "attempt": 5,
+    "trace": "gemma3:27b_04fd_psg_batch|88c5_psg",
+    "attempt_total": 5,
+    "message": "WARNING: 27b_04fd_psg_batch|88c5_psg: Attempt 5 failed validation",
+    "traceback": "Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 08:11:32,443 ERROR gemma3:27b_04fd_psg_batch|88c5_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 08:11:32,443 ERROR gemma3:27b_04fd_psg_batch|88c5_psg: Failed to generate valid Python sketch. Last error: Error loading model: OpenCV(4.10.0) /io/opencv/modules/dnn/src/tflite/tflite_importer.cpp:118: error: (-213:The function/feature is not implemented) Parse tensor with type UINT8 in function 'parseTensor'\n2025-08-13 08:11:32,444 ERROR gemma3:27b_04fd_psg_batch|88c5_psg: PySketchGenerator run finished with failure."
+  }
+]
