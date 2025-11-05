@@ -1,0 +1,662 @@
+[
+  {
+    "timestamp": "2025-08-10 14:01:22,511",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|b050_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:02:07,328",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|b050_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:03:20,370",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|914a_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:04:34,487",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|89cf_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:05:47,627",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|4f5a_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:07:01,547",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|55bb_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:08:14,216",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|42a1_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:09:26,938",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|4a91_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:10:40,841",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|f9f5_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:11:54,535",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|b995_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:13:07,217",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|1dcd_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:14:20,062",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|79f0_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:15:33,676",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|0681_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:16:46,960",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|df93_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:18:00,866",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|e63a_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:19:13,394",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|0d3c_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:20:26,097",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|3aef_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:21:38,694",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|def6_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:22:51,733",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|5237_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:24:04,584",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|cdfd_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:25:18,325",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|d5c4_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:26:32,658",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|a472_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:27:46,405",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|0818_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:28:58,948",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|e1eb_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:30:11,653",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|d6b8_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:31:24,023",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|1216_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:32:37,523",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|7c98_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:33:50,876",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|e33f_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:35:03,632",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|c50e_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-10 14:36:16,837",
+    "attempt": 1,
+    "trace": "phi4_c26f_tpusg_batch|c390_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:38:55,932",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|d82c_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:39:57,780",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|d82c_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:41:16,775",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|7ba5_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:42:36,711",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|23f0_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:43:55,158",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|0f42_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:45:13,585",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|ef78_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:46:33,076",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|c39e_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:47:52,381",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|7cea_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:49:11,687",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|c9cd_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:50:30,273",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|b149_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:51:49,748",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|21e6_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:53:09,321",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|3df7_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:54:27,311",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|39d9_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:55:46,991",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|773a_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:57:05,749",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|729f_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:58:24,879",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|e677_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 15:59:44,724",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|059b_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:01:03,458",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|a4d3_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:02:23,526",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|4298_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:03:42,405",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|ec39_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:05:01,464",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|9b17_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:06:19,784",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|1fe7_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:07:40,311",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|5f8e_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:08:59,109",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|04de_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:10:18,788",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|97d7_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:11:39,110",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|e225_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:12:57,934",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|bc9c_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:14:16,699",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|93c3_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:15:35,920",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|0181_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  },
+  {
+    "timestamp": "2025-08-05 16:16:54,415",
+    "attempt": 1,
+    "trace": "phi4_3b43_tpusg_batch|54ec_tpusg",
+    "attempt_total": 5,
+    "message": [
+      null,
+      null
+    ],
+    "traceback": null
+  }
+]

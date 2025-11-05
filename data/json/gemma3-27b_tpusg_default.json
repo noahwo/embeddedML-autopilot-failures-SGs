@@ -4,7 +4,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_0abe25e2_1755046528.py\", line 47, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_0abe25e2_1755046528.py\", line 47, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 03:55:35,248 ERROR gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 03:55:36,647 WARNING gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -12,7 +12,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_1135a15b_1755046569.py\", line 50, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_1135a15b_1755046569.py\", line 50, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 03:56:16,142 ERROR gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 03:56:17,584 WARNING gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -20,7 +20,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_d83c7809_1755046610.py\", line 55, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_d83c7809_1755046610.py\", line 55, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 03:56:57,176 ERROR gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 03:56:58,524 WARNING gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -28,7 +28,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_ad8fa335_1755046651.py\", line 63, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_ad8fa335_1755046651.py\", line 63, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 03:57:38,402 ERROR gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 03:57:39,798 WARNING gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -36,7 +36,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_ea9a372d_1755046689.py\", line 63, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|0cb0_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_ea9a372d_1755046689.py\", line 63, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 03:58:16,012 ERROR gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 03:58:17,498 WARNING gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 03:58:17,499 ERROR gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 03:58:17,499 ERROR gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: Failed to generate valid Python sketch. Last error: File \"script_ea9a372d_1755046689.py\", line 63, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 03:58:17,499 ERROR gemma3:27b_04fd_tpusg_batch|0cb0_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -44,7 +44,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_2ac22796_1755046732.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_2ac22796_1755046732.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 03:58:59,107 ERROR gemma3:27b_04fd_tpusg_batch|4931_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 03:59:00,500 WARNING gemma3:27b_04fd_tpusg_batch|4931_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -52,7 +52,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_aedda7d7_1755046771.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_aedda7d7_1755046771.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 03:59:39,005 ERROR gemma3:27b_04fd_tpusg_batch|4931_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 03:59:40,362 WARNING gemma3:27b_04fd_tpusg_batch|4931_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -60,7 +60,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_bf14f186_1755046813.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_bf14f186_1755046813.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:00:20,372 ERROR gemma3:27b_04fd_tpusg_batch|4931_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:00:21,916 WARNING gemma3:27b_04fd_tpusg_batch|4931_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -68,7 +68,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_b03b94ef_1755046851.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_b03b94ef_1755046851.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:00:58,801 ERROR gemma3:27b_04fd_tpusg_batch|4931_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:01:00,139 WARNING gemma3:27b_04fd_tpusg_batch|4931_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -76,7 +76,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_7bade229_1755046891.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4931_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_7bade229_1755046891.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:01:38,495 ERROR gemma3:27b_04fd_tpusg_batch|4931_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:01:39,838 WARNING gemma3:27b_04fd_tpusg_batch|4931_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 04:01:39,838 ERROR gemma3:27b_04fd_tpusg_batch|4931_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 04:01:39,838 ERROR gemma3:27b_04fd_tpusg_batch|4931_tpusg: Failed to generate valid Python sketch. Last error: File \"script_7bade229_1755046891.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:01:39,840 ERROR gemma3:27b_04fd_tpusg_batch|4931_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -84,7 +84,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_fc7db07f_1755046932.py\", line 63, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|9455_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9455_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_fc7db07f_1755046932.py\", line 63, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:02:19,773 ERROR gemma3:27b_04fd_tpusg_batch|9455_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:02:21,167 WARNING gemma3:27b_04fd_tpusg_batch|9455_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -108,7 +108,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_66f55606_1755047045.py\", line 23, in <module>', '    interpreter.allocate_tensor()', \"AttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\"]\nERROR: 27b_04fd_tpusg_batch|9455_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9455_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_66f55606_1755047045.py\", line 23, in <module>\n    interpreter.allocate_tensor()\nAttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\n2025-08-13 04:04:12,388 ERROR gemma3:27b_04fd_tpusg_batch|9455_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:04:13,816 WARNING gemma3:27b_04fd_tpusg_batch|9455_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -124,7 +124,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_97dc80e2_1755047122.py\", line 61, in <module>', '    classes = output_data[0, ..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_97dc80e2_1755047122.py\", line 61, in <module>\n    classes = output_data[0, ..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 04:05:29,342 ERROR gemma3:27b_04fd_tpusg_batch|2b83_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:05:30,703 WARNING gemma3:27b_04fd_tpusg_batch|2b83_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -132,7 +132,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_03eeb7dd_1755047155.py\", line 2, in <module>', '    cap = cv2.VideoCapture(input_video_path)', \"NameError: name 'cv2' is not defined\"]\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_03eeb7dd_1755047155.py\", line 2, in <module>\n    cap = cv2.VideoCapture(input_video_path)\nNameError: name 'cv2' is not defined\n2025-08-13 04:05:57,897 ERROR gemma3:27b_04fd_tpusg_batch|2b83_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:05:59,211 WARNING gemma3:27b_04fd_tpusg_batch|2b83_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -140,7 +140,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_5078fb93_1755047189.py\", line 2, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_5078fb93_1755047189.py\", line 2, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:06:32,816 ERROR gemma3:27b_04fd_tpusg_batch|2b83_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:06:34,163 WARNING gemma3:27b_04fd_tpusg_batch|2b83_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -148,7 +148,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_593dbb20_1755047225.py\", line 2, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_593dbb20_1755047225.py\", line 2, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:07:09,098 ERROR gemma3:27b_04fd_tpusg_batch|2b83_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:07:10,497 WARNING gemma3:27b_04fd_tpusg_batch|2b83_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -156,7 +156,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_4753cb97_1755047262.py\", line 2, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|2b83_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_4753cb97_1755047262.py\", line 2, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:07:45,772 ERROR gemma3:27b_04fd_tpusg_batch|2b83_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:07:47,116 WARNING gemma3:27b_04fd_tpusg_batch|2b83_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 04:07:47,116 ERROR gemma3:27b_04fd_tpusg_batch|2b83_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 04:07:47,117 ERROR gemma3:27b_04fd_tpusg_batch|2b83_tpusg: Failed to generate valid Python sketch. Last error: File \"script_4753cb97_1755047262.py\", line 2, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:07:47,119 ERROR gemma3:27b_04fd_tpusg_batch|2b83_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -164,7 +164,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_4e17164d_1755047297.py\", line 51, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_4e17164d_1755047297.py\", line 51, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 04:08:24,342 ERROR gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:08:25,763 WARNING gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -172,7 +172,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_85359005_1755047337.py\", line 66, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_85359005_1755047337.py\", line 66, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:09:04,430 ERROR gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:09:05,781 WARNING gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -180,7 +180,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_46c7f73a_1755047375.py\", line 66, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_46c7f73a_1755047375.py\", line 66, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:09:42,636 ERROR gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:09:43,994 WARNING gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -188,7 +188,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_a9ac1e6f_1755047416.py\", line 66, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_a9ac1e6f_1755047416.py\", line 66, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:10:23,254 ERROR gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:10:24,587 WARNING gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -196,7 +196,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_30477ec9_1755047456.py\", line 66, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|d0b5_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_30477ec9_1755047456.py\", line 66, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:11:03,243 ERROR gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:11:04,641 WARNING gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 04:11:04,641 ERROR gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 04:11:04,642 ERROR gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: Failed to generate valid Python sketch. Last error: File \"script_30477ec9_1755047456.py\", line 66, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:11:04,645 ERROR gemma3:27b_04fd_tpusg_batch|d0b5_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -204,7 +204,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_12aedab0_1755047495.py\", line 68, in <module>', '    if confidence > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_12aedab0_1755047495.py\", line 68, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:11:42,613 ERROR gemma3:27b_04fd_tpusg_batch|c956_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:11:44,023 WARNING gemma3:27b_04fd_tpusg_batch|c956_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -212,7 +212,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_93ff98ae_1755047535.py\", line 68, in <module>', '    if confidence > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_93ff98ae_1755047535.py\", line 68, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:12:23,020 ERROR gemma3:27b_04fd_tpusg_batch|c956_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:12:24,326 WARNING gemma3:27b_04fd_tpusg_batch|c956_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -220,7 +220,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_e1de29c9_1755047573.py\", line 68, in <module>', '    if confidence > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_e1de29c9_1755047573.py\", line 68, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:13:00,275 ERROR gemma3:27b_04fd_tpusg_batch|c956_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:13:01,637 WARNING gemma3:27b_04fd_tpusg_batch|c956_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -228,7 +228,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_5bddbcac_1755047613.py\", line 24, in <module>', '    interpreter.allocate_tensor()', \"AttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\"]\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_5bddbcac_1755047613.py\", line 24, in <module>\n    interpreter.allocate_tensor()\nAttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\n2025-08-13 04:13:39,669 ERROR gemma3:27b_04fd_tpusg_batch|c956_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:13:41,054 WARNING gemma3:27b_04fd_tpusg_batch|c956_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -236,7 +236,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_59198240_1755047648.py\", line 68, in <module>', '    if confidence > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c956_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_59198240_1755047648.py\", line 68, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:14:15,791 ERROR gemma3:27b_04fd_tpusg_batch|c956_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:14:17,280 WARNING gemma3:27b_04fd_tpusg_batch|c956_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 04:14:17,281 ERROR gemma3:27b_04fd_tpusg_batch|c956_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 04:14:17,281 ERROR gemma3:27b_04fd_tpusg_batch|c956_tpusg: Failed to generate valid Python sketch. Last error: File \"script_59198240_1755047648.py\", line 68, in <module>\n    if confidence > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:14:17,282 ERROR gemma3:27b_04fd_tpusg_batch|c956_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -244,7 +244,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_f73fb6bc_1755047693.py\", line 59, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|e845_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|e845_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_f73fb6bc_1755047693.py\", line 59, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 04:15:00,226 ERROR gemma3:27b_04fd_tpusg_batch|e845_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:15:01,574 WARNING gemma3:27b_04fd_tpusg_batch|e845_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -260,7 +260,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_b858a1d7_1755047767.py\", line 1, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|e845_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|e845_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_b858a1d7_1755047767.py\", line 1, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:16:10,395 ERROR gemma3:27b_04fd_tpusg_batch|e845_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:16:11,715 WARNING gemma3:27b_04fd_tpusg_batch|e845_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -268,7 +268,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_7752da9c_1755047805.py\", line 1, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|e845_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|e845_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_7752da9c_1755047805.py\", line 1, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:16:48,222 ERROR gemma3:27b_04fd_tpusg_batch|e845_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:16:49,606 WARNING gemma3:27b_04fd_tpusg_batch|e845_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -276,7 +276,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_639bbbf8_1755047841.py\", line 1, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|e845_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|e845_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_639bbbf8_1755047841.py\", line 1, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:17:24,425 ERROR gemma3:27b_04fd_tpusg_batch|e845_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:17:25,756 WARNING gemma3:27b_04fd_tpusg_batch|e845_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 04:17:25,757 ERROR gemma3:27b_04fd_tpusg_batch|e845_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 04:17:25,757 ERROR gemma3:27b_04fd_tpusg_batch|e845_tpusg: Failed to generate valid Python sketch. Last error: File \"script_639bbbf8_1755047841.py\", line 1, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:17:25,758 ERROR gemma3:27b_04fd_tpusg_batch|e845_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -284,7 +284,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_95c5a5a0_1755047880.py\", line 60, in <module>', '    boxes = output_data[0][0][:, :4]', 'IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed']\nERROR: 27b_04fd_tpusg_batch|fd40_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|fd40_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_95c5a5a0_1755047880.py\", line 60, in <module>\n    boxes = output_data[0][0][:, :4]\nIndexError: too many indices for array: array is 1-dimensional, but 2 were indexed\n2025-08-13 04:18:07,587 ERROR gemma3:27b_04fd_tpusg_batch|fd40_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:18:08,949 WARNING gemma3:27b_04fd_tpusg_batch|fd40_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -300,7 +300,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_6121b590_1755047954.py\", line 3, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|fd40_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|fd40_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_6121b590_1755047954.py\", line 3, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:19:21,494 ERROR gemma3:27b_04fd_tpusg_batch|fd40_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:19:22,936 WARNING gemma3:27b_04fd_tpusg_batch|fd40_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -308,7 +308,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_289eaf71_1755047991.py\", line 3, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|fd40_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|fd40_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_289eaf71_1755047991.py\", line 3, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:19:58,303 ERROR gemma3:27b_04fd_tpusg_batch|fd40_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:19:59,713 WARNING gemma3:27b_04fd_tpusg_batch|fd40_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -316,7 +316,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_bdb1c432_1755048029.py\", line 3, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|fd40_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|fd40_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_bdb1c432_1755048029.py\", line 3, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:20:36,051 ERROR gemma3:27b_04fd_tpusg_batch|fd40_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:20:37,420 WARNING gemma3:27b_04fd_tpusg_batch|fd40_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 04:20:37,426 ERROR gemma3:27b_04fd_tpusg_batch|fd40_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 04:20:37,426 ERROR gemma3:27b_04fd_tpusg_batch|fd40_tpusg: Failed to generate valid Python sketch. Last error: File \"script_bdb1c432_1755048029.py\", line 3, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 04:20:37,427 ERROR gemma3:27b_04fd_tpusg_batch|fd40_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -324,7 +324,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_994edaae_1755048069.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_994edaae_1755048069.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:21:16,532 ERROR gemma3:27b_04fd_tpusg_batch|9068_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:21:18,028 WARNING gemma3:27b_04fd_tpusg_batch|9068_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -332,7 +332,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_0ea76717_1755048110.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_0ea76717_1755048110.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:21:57,921 ERROR gemma3:27b_04fd_tpusg_batch|9068_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:21:59,272 WARNING gemma3:27b_04fd_tpusg_batch|9068_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -340,7 +340,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_f163ab3c_1755048150.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_f163ab3c_1755048150.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:22:37,612 ERROR gemma3:27b_04fd_tpusg_batch|9068_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:22:39,018 WARNING gemma3:27b_04fd_tpusg_batch|9068_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -348,7 +348,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_41acfcdc_1755048189.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_41acfcdc_1755048189.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:23:16,680 ERROR gemma3:27b_04fd_tpusg_batch|9068_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:23:18,104 WARNING gemma3:27b_04fd_tpusg_batch|9068_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -356,7 +356,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_432f6938_1755048233.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9068_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_432f6938_1755048233.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:23:59,932 ERROR gemma3:27b_04fd_tpusg_batch|9068_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:24:01,343 WARNING gemma3:27b_04fd_tpusg_batch|9068_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 04:24:01,343 ERROR gemma3:27b_04fd_tpusg_batch|9068_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 04:24:01,343 ERROR gemma3:27b_04fd_tpusg_batch|9068_tpusg: Failed to generate valid Python sketch. Last error: File \"script_432f6938_1755048233.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 04:24:01,344 ERROR gemma3:27b_04fd_tpusg_batch|9068_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -364,7 +364,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_a602282c_1755048271.py\", line 57, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|38b6_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|38b6_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_a602282c_1755048271.py\", line 57, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 04:24:38,401 ERROR gemma3:27b_04fd_tpusg_batch|38b6_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:24:39,751 WARNING gemma3:27b_04fd_tpusg_batch|38b6_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -372,7 +372,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_32402c43_1755048318.py\", line 78, in <module>', '    if scores > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|38b6_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|38b6_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_32402c43_1755048318.py\", line 78, in <module>\n    if scores > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 04:25:25,563 ERROR gemma3:27b_04fd_tpusg_batch|38b6_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 04:25:26,908 WARNING gemma3:27b_04fd_tpusg_batch|38b6_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -396,7 +396,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_e24603ca_1755054383.py\", line 13, in <module>', '    interpreter.allocate_tensor()', \"AttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\"]\nERROR: 27b_04fd_tpusg_batch|38b6_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|38b6_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_e24603ca_1755054383.py\", line 13, in <module>\n    interpreter.allocate_tensor()\nAttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\n2025-08-13 06:06:29,701 ERROR gemma3:27b_04fd_tpusg_batch|38b6_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:06:30,948 WARNING gemma3:27b_04fd_tpusg_batch|38b6_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:06:30,948 ERROR gemma3:27b_04fd_tpusg_batch|38b6_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:06:30,949 ERROR gemma3:27b_04fd_tpusg_batch|38b6_tpusg: Failed to generate valid Python sketch. Last error: File \"script_e24603ca_1755054383.py\", line 13, in <module>\n    interpreter.allocate_tensor()\nAttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\n2025-08-13 06:06:30,949 ERROR gemma3:27b_04fd_tpusg_batch|38b6_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -404,7 +404,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_6e5871c6_1755054424.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|62d8_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|62d8_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_6e5871c6_1755054424.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:07:11,093 ERROR gemma3:27b_04fd_tpusg_batch|62d8_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:07:12,341 WARNING gemma3:27b_04fd_tpusg_batch|62d8_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -420,7 +420,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_a155e74d_1755054496.py\", line 13, in <module>', '    interpreter.allocate_tensor()', \"AttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\"]\nERROR: 27b_04fd_tpusg_batch|62d8_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|62d8_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_a155e74d_1755054496.py\", line 13, in <module>\n    interpreter.allocate_tensor()\nAttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\n2025-08-13 06:08:23,186 ERROR gemma3:27b_04fd_tpusg_batch|62d8_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:08:24,430 WARNING gemma3:27b_04fd_tpusg_batch|62d8_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -428,7 +428,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_890d9049_1755054532.py\", line 55, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|62d8_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|62d8_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_890d9049_1755054532.py\", line 55, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:08:59,141 ERROR gemma3:27b_04fd_tpusg_batch|62d8_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:09:00,363 WARNING gemma3:27b_04fd_tpusg_batch|62d8_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -436,7 +436,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_c5f7a06d_1755054571.py\", line 55, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|62d8_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|62d8_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_c5f7a06d_1755054571.py\", line 55, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:09:38,114 ERROR gemma3:27b_04fd_tpusg_batch|62d8_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:09:39,328 WARNING gemma3:27b_04fd_tpusg_batch|62d8_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:09:39,329 ERROR gemma3:27b_04fd_tpusg_batch|62d8_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:09:39,329 ERROR gemma3:27b_04fd_tpusg_batch|62d8_tpusg: Failed to generate valid Python sketch. Last error: File \"script_c5f7a06d_1755054571.py\", line 55, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:09:39,329 ERROR gemma3:27b_04fd_tpusg_batch|62d8_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -444,7 +444,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_fb54cef6_1755054610.py\", line 61, in <module>', '    if scores > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_fb54cef6_1755054610.py\", line 61, in <module>\n    if scores > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:10:17,271 ERROR gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:10:18,573 WARNING gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -452,7 +452,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_79a6555b_1755054646.py\", line 61, in <module>', '    if scores > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_79a6555b_1755054646.py\", line 61, in <module>\n    if scores > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:10:53,670 ERROR gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:10:54,885 WARNING gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -460,7 +460,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_9bbebbd2_1755054685.py\", line 61, in <module>', '    if scores > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_9bbebbd2_1755054685.py\", line 61, in <module>\n    if scores > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:11:31,773 ERROR gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:11:33,006 WARNING gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -468,7 +468,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_9841631d_1755054720.py\", line 20, in <module>', '    interpreter.allocate_tensor()', \"AttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\"]\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_9841631d_1755054720.py\", line 20, in <module>\n    interpreter.allocate_tensor()\nAttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\n2025-08-13 06:12:07,023 ERROR gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:12:08,271 WARNING gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -476,7 +476,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_69347d72_1755054755.py\", line 63, in <module>', '    if scores > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|5f1d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_69347d72_1755054755.py\", line 63, in <module>\n    if scores > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:12:42,288 ERROR gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:12:43,517 WARNING gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:12:43,517 ERROR gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:12:43,517 ERROR gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: Failed to generate valid Python sketch. Last error: File \"script_69347d72_1755054755.py\", line 63, in <module>\n    if scores > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:12:43,517 ERROR gemma3:27b_04fd_tpusg_batch|5f1d_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -484,7 +484,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_9f187f77_1755054796.py\", line 70, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_9f187f77_1755054796.py\", line 70, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:13:23,264 ERROR gemma3:27b_04fd_tpusg_batch|7be2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:13:24,485 WARNING gemma3:27b_04fd_tpusg_batch|7be2_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -492,7 +492,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_3ce5fb93_1755054836.py\", line 70, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_3ce5fb93_1755054836.py\", line 70, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:14:03,433 ERROR gemma3:27b_04fd_tpusg_batch|7be2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:14:04,646 WARNING gemma3:27b_04fd_tpusg_batch|7be2_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -500,7 +500,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_4fbb6039_1755054875.py\", line 70, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_4fbb6039_1755054875.py\", line 70, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:14:41,847 ERROR gemma3:27b_04fd_tpusg_batch|7be2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:14:43,058 WARNING gemma3:27b_04fd_tpusg_batch|7be2_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -508,7 +508,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_1038caaa_1755054915.py\", line 69, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_1038caaa_1755054915.py\", line 69, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:15:22,793 ERROR gemma3:27b_04fd_tpusg_batch|7be2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:15:24,012 WARNING gemma3:27b_04fd_tpusg_batch|7be2_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -516,7 +516,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_78854782_1755054954.py\", line 69, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7be2_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_78854782_1755054954.py\", line 69, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:16:01,076 ERROR gemma3:27b_04fd_tpusg_batch|7be2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:16:02,308 WARNING gemma3:27b_04fd_tpusg_batch|7be2_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:16:02,309 ERROR gemma3:27b_04fd_tpusg_batch|7be2_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:16:02,309 ERROR gemma3:27b_04fd_tpusg_batch|7be2_tpusg: Failed to generate valid Python sketch. Last error: File \"script_78854782_1755054954.py\", line 69, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:16:02,309 ERROR gemma3:27b_04fd_tpusg_batch|7be2_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -524,7 +524,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_47cec2b8_1755054997.py\", line 66, in <module>', '    classes = output_data[0, ..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|a7b0_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|a7b0_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_47cec2b8_1755054997.py\", line 66, in <module>\n    classes = output_data[0, ..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:16:43,902 ERROR gemma3:27b_04fd_tpusg_batch|a7b0_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:16:45,107 WARNING gemma3:27b_04fd_tpusg_batch|a7b0_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -540,7 +540,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_545ebfed_1755055109.py\", line 60, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|470d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|470d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_545ebfed_1755055109.py\", line 60, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 06:18:36,139 ERROR gemma3:27b_04fd_tpusg_batch|470d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:18:37,374 WARNING gemma3:27b_04fd_tpusg_batch|470d_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -556,7 +556,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_76c04e03_1755055187.py\", line 5, in <module>', '    with open(\"/home/mendhak/tinyml_autopilot/models/labelmap.txt\", \\'r\\') as f:', \"FileNotFoundError: [Errno 2] No such file or directory: '/home/mendhak/tinyml_autopilot/models/labelmap.txt'\"]\nERROR: 27b_04fd_tpusg_batch|470d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|470d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_76c04e03_1755055187.py\", line 5, in <module>\n    with open(\"/home/mendhak/tinyml_autopilot/models/labelmap.txt\", 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: '/home/mendhak/tinyml_autopilot/models/labelmap.txt'\n2025-08-13 06:19:54,024 ERROR gemma3:27b_04fd_tpusg_batch|470d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:19:55,243 WARNING gemma3:27b_04fd_tpusg_batch|470d_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -564,7 +564,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_18f99723_1755055227.py\", line 15, in <module>', '    interpreter = cv2.dnn.readNet(\"/home/mendhak/tinyml_autopilot/models/edgetpu_detect.tflite\", \"/home/mendhak/tinyml_autopilot/models/edgetpu_detect.tflite\")', \"AttributeError: module 'cv2' has no attribute 'dnn'\", '', 'During handling of the above exception, another exception occurred:', '', ",
+    "message": null,
     "traceback": "File \"script_18f99723_1755055227.py\", line 15, in <module>\n    interpreter = cv2.dnn.readNet(\"/home/mendhak/tinyml_autopilot/models/edgetpu_detect.tflite\", \"/home/mendhak/tinyml_autopilot/models/edgetpu_detect.tflite\")\nAttributeError: module 'cv2' has no attribute 'dnn'\nDuring handling of the above exception, another exception occurred:\nFile \"script_18f99723_1755055227.py\", line 19, in <module>\n    interpreter = cv2.dnn.readNet(\"/home/mendhak/tinyml_autopilot/models/edgetpu_detect.tflite\", \"/home/mendhak/tinyml_autopilot/models/edgetpu_detect.tflite\")\nAttributeError: module 'cv2' has no attribute 'dnn'\n2025-08-13 06:20:33,701 ERROR gemma3:27b_04fd_tpusg_batch|470d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:20:34,950 WARNING gemma3:27b_04fd_tpusg_batch|470d_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -572,7 +572,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_e7a4ae66_1755055306.py\", line 74, in <module>', '    if scores > detection_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_e7a4ae66_1755055306.py\", line 74, in <module>\n    if scores > detection_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:21:53,441 ERROR gemma3:27b_04fd_tpusg_batch|613e_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:21:54,690 WARNING gemma3:27b_04fd_tpusg_batch|613e_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -580,7 +580,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_5a382b42_1755055346.py\", line 74, in <module>', '    if scores > detection_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_5a382b42_1755055346.py\", line 74, in <module>\n    if scores > detection_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:22:33,496 ERROR gemma3:27b_04fd_tpusg_batch|613e_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:22:34,756 WARNING gemma3:27b_04fd_tpusg_batch|613e_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -588,7 +588,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_f639113e_1755055386.py\", line 74, in <module>', '    if scores > detection_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_f639113e_1755055386.py\", line 74, in <module>\n    if scores > detection_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:23:13,166 ERROR gemma3:27b_04fd_tpusg_batch|613e_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:23:14,444 WARNING gemma3:27b_04fd_tpusg_batch|613e_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -596,7 +596,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_31f6aada_1755055425.py\", line 74, in <module>', '    if scores > detection_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_31f6aada_1755055425.py\", line 74, in <module>\n    if scores > detection_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:23:51,935 ERROR gemma3:27b_04fd_tpusg_batch|613e_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:23:53,152 WARNING gemma3:27b_04fd_tpusg_batch|613e_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -604,7 +604,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_fe4378c8_1755055466.py\", line 74, in <module>', '    if scores > detection_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|613e_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_fe4378c8_1755055466.py\", line 74, in <module>\n    if scores > detection_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:24:33,544 ERROR gemma3:27b_04fd_tpusg_batch|613e_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:24:34,830 WARNING gemma3:27b_04fd_tpusg_batch|613e_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:24:34,830 ERROR gemma3:27b_04fd_tpusg_batch|613e_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:24:34,830 ERROR gemma3:27b_04fd_tpusg_batch|613e_tpusg: Failed to generate valid Python sketch. Last error: File \"script_fe4378c8_1755055466.py\", line 74, in <module>\n    if scores > detection_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:24:34,831 ERROR gemma3:27b_04fd_tpusg_batch|613e_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -612,7 +612,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_90c656d6_1755055505.py\", line 65, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_90c656d6_1755055505.py\", line 65, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:25:12,775 ERROR gemma3:27b_04fd_tpusg_batch|cd92_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:25:14,022 WARNING gemma3:27b_04fd_tpusg_batch|cd92_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -620,7 +620,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_66169928_1755055544.py\", line 65, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_66169928_1755055544.py\", line 65, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:25:51,626 ERROR gemma3:27b_04fd_tpusg_batch|cd92_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:25:52,866 WARNING gemma3:27b_04fd_tpusg_batch|cd92_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -628,7 +628,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_9127ffcb_1755055583.py\", line 65, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_9127ffcb_1755055583.py\", line 65, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:26:29,965 ERROR gemma3:27b_04fd_tpusg_batch|cd92_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:26:31,215 WARNING gemma3:27b_04fd_tpusg_batch|cd92_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -636,7 +636,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_7f8ce152_1755055619.py\", line 65, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_7f8ce152_1755055619.py\", line 65, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:27:06,612 ERROR gemma3:27b_04fd_tpusg_batch|cd92_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:27:07,844 WARNING gemma3:27b_04fd_tpusg_batch|cd92_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -644,7 +644,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_43e2f5ee_1755055656.py\", line 65, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|cd92_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_43e2f5ee_1755055656.py\", line 65, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:27:43,775 ERROR gemma3:27b_04fd_tpusg_batch|cd92_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:27:45,023 WARNING gemma3:27b_04fd_tpusg_batch|cd92_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:27:45,023 ERROR gemma3:27b_04fd_tpusg_batch|cd92_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:27:45,023 ERROR gemma3:27b_04fd_tpusg_batch|cd92_tpusg: Failed to generate valid Python sketch. Last error: File \"script_43e2f5ee_1755055656.py\", line 65, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:27:45,024 ERROR gemma3:27b_04fd_tpusg_batch|cd92_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -652,7 +652,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_7da14bab_1755055696.py\", line 65, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_7da14bab_1755055696.py\", line 65, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:28:23,676 ERROR gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:28:24,920 WARNING gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -660,7 +660,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_f9cc9560_1755055735.py\", line 23, in <module>', '    interpreter.allocate_tensor()', \"AttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\"]\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_f9cc9560_1755055735.py\", line 23, in <module>\n    interpreter.allocate_tensor()\nAttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\n2025-08-13 06:29:01,880 ERROR gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:29:03,105 WARNING gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -668,7 +668,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_2bd73617_1755055770.py\", line 65, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_2bd73617_1755055770.py\", line 65, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:29:37,121 ERROR gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:29:38,352 WARNING gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -676,7 +676,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_f2fefe09_1755055808.py\", line 65, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_f2fefe09_1755055808.py\", line 65, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:30:15,015 ERROR gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:30:16,380 WARNING gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -684,7 +684,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_fafb92d5_1755055845.py\", line 65, in <module>', '    if scores > confidence_threshold: #This line caused the error. scores is a numpy array', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|9d4b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_fafb92d5_1755055845.py\", line 65, in <module>\n    if scores > confidence_threshold: #This line caused the error. scores is a numpy array\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:30:52,811 ERROR gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:30:54,043 WARNING gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:30:54,044 ERROR gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:30:54,044 ERROR gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: Failed to generate valid Python sketch. Last error: File \"script_fafb92d5_1755055845.py\", line 65, in <module>\n    if scores > confidence_threshold: #This line caused the error. scores is a numpy array\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:30:54,044 ERROR gemma3:27b_04fd_tpusg_batch|9d4b_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -692,7 +692,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_98668fac_1755055887.py\", line 63, in <module>', '    boxes = output_data[0][0][:, :4]', 'IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed']\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_98668fac_1755055887.py\", line 63, in <module>\n    boxes = output_data[0][0][:, :4]\nIndexError: too many indices for array: array is 1-dimensional, but 2 were indexed\n2025-08-13 06:31:33,952 ERROR gemma3:27b_04fd_tpusg_batch|46aa_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:31:35,172 WARNING gemma3:27b_04fd_tpusg_batch|46aa_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -700,7 +700,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_d441a020_1755055926.py\", line 64, in <module>', '    classes = output_data[1]  # Corrected line', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_d441a020_1755055926.py\", line 64, in <module>\n    classes = output_data[1]  # Corrected line\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 06:32:13,560 ERROR gemma3:27b_04fd_tpusg_batch|46aa_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:32:14,880 WARNING gemma3:27b_04fd_tpusg_batch|46aa_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -708,7 +708,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_3f4dc7a7_1755055966.py\", line 64, in <module>', '    classes = output_data[1]  # Corrected line', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_3f4dc7a7_1755055966.py\", line 64, in <module>\n    classes = output_data[1]  # Corrected line\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 06:32:53,817 ERROR gemma3:27b_04fd_tpusg_batch|46aa_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:32:55,033 WARNING gemma3:27b_04fd_tpusg_batch|46aa_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -716,7 +716,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_c4aeae8e_1755056007.py\", line 64, in <module>', '    classes = output_data[1]  # Corrected line', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_c4aeae8e_1755056007.py\", line 64, in <module>\n    classes = output_data[1]  # Corrected line\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 06:33:34,146 ERROR gemma3:27b_04fd_tpusg_batch|46aa_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:33:35,388 WARNING gemma3:27b_04fd_tpusg_batch|46aa_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -724,7 +724,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_e4fed3d0_1755056046.py\", line 64, in <module>', '    classes = output_data[1]  # Corrected line', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|46aa_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_e4fed3d0_1755056046.py\", line 64, in <module>\n    classes = output_data[1]  # Corrected line\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 06:34:13,388 ERROR gemma3:27b_04fd_tpusg_batch|46aa_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:34:14,695 WARNING gemma3:27b_04fd_tpusg_batch|46aa_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:34:14,696 ERROR gemma3:27b_04fd_tpusg_batch|46aa_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:34:14,696 ERROR gemma3:27b_04fd_tpusg_batch|46aa_tpusg: Failed to generate valid Python sketch. Last error: File \"script_e4fed3d0_1755056046.py\", line 64, in <module>\n    classes = output_data[1]  # Corrected line\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 06:34:14,697 ERROR gemma3:27b_04fd_tpusg_batch|46aa_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -732,7 +732,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_0b2ffc1d_1755056089.py\", line 60, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|80c1_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|80c1_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_0b2ffc1d_1755056089.py\", line 60, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 06:34:56,113 ERROR gemma3:27b_04fd_tpusg_batch|80c1_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:34:57,327 WARNING gemma3:27b_04fd_tpusg_batch|80c1_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -740,7 +740,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_03e0b2bc_1755056129.py\", line 62, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|80c1_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|80c1_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_03e0b2bc_1755056129.py\", line 62, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 06:35:35,603 ERROR gemma3:27b_04fd_tpusg_batch|80c1_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:35:36,838 WARNING gemma3:27b_04fd_tpusg_batch|80c1_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -772,7 +772,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_f8a777a9_1755056272.py\", line 66, in <module>', '    classes = output_data[0, ..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_f8a777a9_1755056272.py\", line 66, in <module>\n    classes = output_data[0, ..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:37:59,079 ERROR gemma3:27b_04fd_tpusg_batch|f836_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:38:00,306 WARNING gemma3:27b_04fd_tpusg_batch|f836_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -780,7 +780,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_c45dff53_1755056313.py\", line 66, in <module>', '    classes = output_data[0, ..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_c45dff53_1755056313.py\", line 66, in <module>\n    classes = output_data[0, ..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:38:40,140 ERROR gemma3:27b_04fd_tpusg_batch|f836_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:38:41,359 WARNING gemma3:27b_04fd_tpusg_batch|f836_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -788,7 +788,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_2a64efc4_1755056360.py\", line 66, in <module>', '    classes = output_data[0, ..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_2a64efc4_1755056360.py\", line 66, in <module>\n    classes = output_data[0, ..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:39:27,681 ERROR gemma3:27b_04fd_tpusg_batch|f836_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:39:28,886 WARNING gemma3:27b_04fd_tpusg_batch|f836_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -796,7 +796,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_4d8e3da5_1755056398.py\", line 66, in <module>', '    classes = output_data[0, ..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_4d8e3da5_1755056398.py\", line 66, in <module>\n    classes = output_data[0, ..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:40:05,378 ERROR gemma3:27b_04fd_tpusg_batch|f836_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:40:06,593 WARNING gemma3:27b_04fd_tpusg_batch|f836_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -804,7 +804,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_ac809288_1755056441.py\", line 66, in <module>', '    classes = output_data[0, ..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|f836_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_ac809288_1755056441.py\", line 66, in <module>\n    classes = output_data[0, ..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:40:48,052 ERROR gemma3:27b_04fd_tpusg_batch|f836_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:40:49,277 WARNING gemma3:27b_04fd_tpusg_batch|f836_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:40:49,277 ERROR gemma3:27b_04fd_tpusg_batch|f836_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:40:49,277 ERROR gemma3:27b_04fd_tpusg_batch|f836_tpusg: Failed to generate valid Python sketch. Last error: File \"script_ac809288_1755056441.py\", line 66, in <module>\n    classes = output_data[0, ..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:40:49,278 ERROR gemma3:27b_04fd_tpusg_batch|f836_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -812,7 +812,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_1792be0e_1755056482.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_1792be0e_1755056482.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:41:28,993 ERROR gemma3:27b_04fd_tpusg_batch|86dd_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:41:30,182 WARNING gemma3:27b_04fd_tpusg_batch|86dd_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -820,7 +820,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_7bc64393_1755056524.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_7bc64393_1755056524.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:42:11,403 ERROR gemma3:27b_04fd_tpusg_batch|86dd_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:42:12,613 WARNING gemma3:27b_04fd_tpusg_batch|86dd_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -828,7 +828,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_98e42ba0_1755056564.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_98e42ba0_1755056564.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:42:51,172 ERROR gemma3:27b_04fd_tpusg_batch|86dd_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:42:52,429 WARNING gemma3:27b_04fd_tpusg_batch|86dd_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -836,7 +836,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_fd779031_1755056602.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_fd779031_1755056602.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:43:29,765 ERROR gemma3:27b_04fd_tpusg_batch|86dd_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:43:31,005 WARNING gemma3:27b_04fd_tpusg_batch|86dd_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -844,7 +844,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_82ecdac0_1755056643.py\", line 64, in <module>', '    classes = output_data[0, ..., 5]', 'IndexError: index 5 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|86dd_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_82ecdac0_1755056643.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:44:10,251 ERROR gemma3:27b_04fd_tpusg_batch|86dd_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:44:11,472 WARNING gemma3:27b_04fd_tpusg_batch|86dd_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:44:11,473 ERROR gemma3:27b_04fd_tpusg_batch|86dd_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:44:11,473 ERROR gemma3:27b_04fd_tpusg_batch|86dd_tpusg: Failed to generate valid Python sketch. Last error: File \"script_82ecdac0_1755056643.py\", line 64, in <module>\n    classes = output_data[0, ..., 5]\nIndexError: index 5 is out of bounds for axis 2 with size 4\n2025-08-13 06:44:11,473 ERROR gemma3:27b_04fd_tpusg_batch|86dd_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -852,7 +852,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_e3001207_1755056684.py\", line 66, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_e3001207_1755056684.py\", line 66, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:44:51,377 ERROR gemma3:27b_04fd_tpusg_batch|8735_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:44:52,597 WARNING gemma3:27b_04fd_tpusg_batch|8735_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -860,7 +860,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_c44d8730_1755056721.py\", line 66, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_c44d8730_1755056721.py\", line 66, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:45:28,335 ERROR gemma3:27b_04fd_tpusg_batch|8735_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:45:29,584 WARNING gemma3:27b_04fd_tpusg_batch|8735_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -868,7 +868,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_1cb007ae_1755056757.py\", line 66, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_1cb007ae_1755056757.py\", line 66, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:46:04,523 ERROR gemma3:27b_04fd_tpusg_batch|8735_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:46:05,778 WARNING gemma3:27b_04fd_tpusg_batch|8735_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -876,7 +876,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_e3e4a391_1755056796.py\", line 23, in <module>', '    interpreter.allocate_tensor()', \"AttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\"]\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_e3e4a391_1755056796.py\", line 23, in <module>\n    interpreter.allocate_tensor()\nAttributeError: 'Interpreter' object has no attribute 'allocate_tensor'\n2025-08-13 06:46:42,823 ERROR gemma3:27b_04fd_tpusg_batch|8735_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:46:44,040 WARNING gemma3:27b_04fd_tpusg_batch|8735_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -884,7 +884,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_55299f2d_1755056831.py\", line 66, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|8735_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_55299f2d_1755056831.py\", line 66, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:47:18,780 ERROR gemma3:27b_04fd_tpusg_batch|8735_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:47:20,113 WARNING gemma3:27b_04fd_tpusg_batch|8735_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:47:20,113 ERROR gemma3:27b_04fd_tpusg_batch|8735_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:47:20,113 ERROR gemma3:27b_04fd_tpusg_batch|8735_tpusg: Failed to generate valid Python sketch. Last error: File \"script_55299f2d_1755056831.py\", line 66, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:47:20,114 ERROR gemma3:27b_04fd_tpusg_batch|8735_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -892,7 +892,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_1e12e46f_1755056872.py\", line 63, in <module>', '    classes = output_data[..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_1e12e46f_1755056872.py\", line 63, in <module>\n    classes = output_data[..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:47:59,846 ERROR gemma3:27b_04fd_tpusg_batch|4a65_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:48:01,072 WARNING gemma3:27b_04fd_tpusg_batch|4a65_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -900,7 +900,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_e2af3a57_1755056913.py\", line 63, in <module>', '    classes = output_data[..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_e2af3a57_1755056913.py\", line 63, in <module>\n    classes = output_data[..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:48:40,675 ERROR gemma3:27b_04fd_tpusg_batch|4a65_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:48:41,968 WARNING gemma3:27b_04fd_tpusg_batch|4a65_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -908,7 +908,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_9e3be3fe_1755056953.py\", line 63, in <module>', '    classes = output_data[..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_9e3be3fe_1755056953.py\", line 63, in <module>\n    classes = output_data[..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:49:20,745 ERROR gemma3:27b_04fd_tpusg_batch|4a65_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:49:21,952 WARNING gemma3:27b_04fd_tpusg_batch|4a65_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -916,7 +916,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_c1ae3943_1755056996.py\", line 63, in <module>', '    classes = output_data[..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_c1ae3943_1755056996.py\", line 63, in <module>\n    classes = output_data[..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:50:03,540 ERROR gemma3:27b_04fd_tpusg_batch|4a65_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:50:04,740 WARNING gemma3:27b_04fd_tpusg_batch|4a65_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -924,7 +924,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_3280d061_1755057039.py\", line 63, in <module>', '    classes = output_data[..., 4]', 'IndexError: index 4 is out of bounds for axis 2 with size 4']\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|4a65_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_3280d061_1755057039.py\", line 63, in <module>\n    classes = output_data[..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:50:46,386 ERROR gemma3:27b_04fd_tpusg_batch|4a65_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:50:47,604 WARNING gemma3:27b_04fd_tpusg_batch|4a65_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:50:47,604 ERROR gemma3:27b_04fd_tpusg_batch|4a65_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:50:47,605 ERROR gemma3:27b_04fd_tpusg_batch|4a65_tpusg: Failed to generate valid Python sketch. Last error: File \"script_3280d061_1755057039.py\", line 63, in <module>\n    classes = output_data[..., 4]\nIndexError: index 4 is out of bounds for axis 2 with size 4\n2025-08-13 06:50:47,605 ERROR gemma3:27b_04fd_tpusg_batch|4a65_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -932,7 +932,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_ce320aff_1755057082.py\", line 68, in <module>', '    if scores > confidence_threshold:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|ecf2_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|ecf2_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_ce320aff_1755057082.py\", line 68, in <module>\n    if scores > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 06:51:29,409 ERROR gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:51:30,640 WARNING gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -948,7 +948,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_831c8f06_1755057160.py\", line 18, in <module>', \"    experimental_delegates=['libedgetpu.so.1'])\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__', '    experimental_preserve_all_tensors))', \"ValueError: Could not open 'detect.tflite'.\", '', 'During handling of the above exception, another exception occurred:', '', ",
+    "message": null,
     "traceback": "File \"script_831c8f06_1755057160.py\", line 18, in <module>\n    experimental_delegates=['libedgetpu.so.1'])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'detect.tflite'.\nDuring handling of the above exception, another exception occurred:\nFile \"script_831c8f06_1755057160.py\", line 22, in <module>\n    interpreter = Interpreter(model_path='detect.tflite')\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'detect.tflite'.\n2025-08-13 06:52:46,441 ERROR gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:52:47,646 WARNING gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -956,7 +956,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_1470b7bb_1755057206.py\", line 15, in <module>', \"    interpreter = cv2.dnn.readNet('detect.tflite') # Use cv2.dnn for tflite models\", \"AttributeError: module 'cv2' has no attribute 'dnn'\", '', 'During handling of the above exception, another exception occurred:', '', ",
+    "message": null,
     "traceback": "File \"script_1470b7bb_1755057206.py\", line 15, in <module>\n    interpreter = cv2.dnn.readNet('detect.tflite') # Use cv2.dnn for tflite models\nAttributeError: module 'cv2' has no attribute 'dnn'\nDuring handling of the above exception, another exception occurred:\nFile \"script_1470b7bb_1755057206.py\", line 21, in <module>\n    interpreter = cv2.dnn.readNet('detect.tflite')\nAttributeError: module 'cv2' has no attribute 'dnn'\n2025-08-13 06:53:32,432 ERROR gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:53:33,637 WARNING gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -964,7 +964,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_2fd9771b_1755057245.py\", line 6, in <module>', \"    interpreter = cv2.dnn.readNet('detect.tflite')\", \"AttributeError: module 'cv2' has no attribute 'dnn'\", '', 'During handling of the above exception, another exception occurred:', '', ",
+    "message": null,
     "traceback": "File \"script_2fd9771b_1755057245.py\", line 6, in <module>\n    interpreter = cv2.dnn.readNet('detect.tflite')\nAttributeError: module 'cv2' has no attribute 'dnn'\nDuring handling of the above exception, another exception occurred:\nFile \"script_2fd9771b_1755057245.py\", line 12, in <module>\n    interpreter = cv2.dnn.readNet('detect.tflite')\nAttributeError: module 'cv2' has no attribute 'dnn'\n2025-08-13 06:54:11,406 ERROR gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:54:12,625 WARNING gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:54:12,626 ERROR gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:54:12,626 ERROR gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: Failed to generate valid Python sketch. Last error: Error loading with CUDA: module 'cv2' has no attribute 'dnn'\nFalling back to CPU...\nFile \"script_2fd9771b_1755057245.py\", line 6, in <module>\n    interpreter = cv2.dnn.readNet('detect.tflite')\nAttributeError: module 'cv2' has no attribute 'dnn'\nDuring handling of the above exception, another exception occurred:\nFile \"script_2fd9771b_1755057245.py\", line 12, in <module>\n    interpreter = cv2.dnn.readNet('detect.tflite')\nAttributeError: module 'cv2' has no attribute 'dnn'\n2025-08-13 06:54:12,626 ERROR gemma3:27b_04fd_tpusg_batch|ecf2_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -972,7 +972,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_1de3430f_1755057288.py\", line 53, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|5a0b_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|5a0b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_1de3430f_1755057288.py\", line 53, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 06:54:55,584 ERROR gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:54:56,779 WARNING gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -988,7 +988,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_30a1ece6_1755057369.py\", line 1, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|5a0b_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|5a0b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_30a1ece6_1755057369.py\", line 1, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 06:56:11,825 ERROR gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:56:13,140 WARNING gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -996,7 +996,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_692b1409_1755057400.py\", line 1, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|5a0b_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|5a0b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_692b1409_1755057400.py\", line 1, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 06:56:43,217 ERROR gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:56:44,492 WARNING gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -1004,7 +1004,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_3b3b9286_1755057431.py\", line 1, in <module>', '    import tensorflow as tf', \"ModuleNotFoundError: No module named 'tensorflow'\"]\nERROR: 27b_04fd_tpusg_batch|5a0b_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|5a0b_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_3b3b9286_1755057431.py\", line 1, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 06:57:13,996 ERROR gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:57:15,352 WARNING gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 06:57:15,353 ERROR gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 06:57:15,353 ERROR gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: Failed to generate valid Python sketch. Last error: File \"script_3b3b9286_1755057431.py\", line 1, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 06:57:15,355 ERROR gemma3:27b_04fd_tpusg_batch|5a0b_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -1012,7 +1012,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_3457f4c0_1755057468.py\", line 66, in <module>', '    boxes = output_data[0][0][:, :4]', 'IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed']\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_3457f4c0_1755057468.py\", line 66, in <module>\n    boxes = output_data[0][0][:, :4]\nIndexError: too many indices for array: array is 1-dimensional, but 2 were indexed\n2025-08-13 06:57:55,431 ERROR gemma3:27b_04fd_tpusg_batch|7246_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:57:56,650 WARNING gemma3:27b_04fd_tpusg_batch|7246_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -1020,7 +1020,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_ff1ad195_1755057507.py\", line 67, in <module>', '    classes = output_data[1]', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_ff1ad195_1755057507.py\", line 67, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 06:58:34,417 ERROR gemma3:27b_04fd_tpusg_batch|7246_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:58:35,671 WARNING gemma3:27b_04fd_tpusg_batch|7246_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -1028,7 +1028,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_458909d3_1755057547.py\", line 67, in <module>', '    classes = output_data[1]', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_458909d3_1755057547.py\", line 67, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 06:59:14,602 ERROR gemma3:27b_04fd_tpusg_batch|7246_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:59:16,018 WARNING gemma3:27b_04fd_tpusg_batch|7246_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -1036,7 +1036,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_7818111e_1755057586.py\", line 67, in <module>', '    classes = output_data[1]', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_7818111e_1755057586.py\", line 67, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 06:59:53,437 ERROR gemma3:27b_04fd_tpusg_batch|7246_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 06:59:54,656 WARNING gemma3:27b_04fd_tpusg_batch|7246_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -1044,7 +1044,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_2df18abf_1755057626.py\", line 67, in <module>', '    classes = output_data[1]', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|7246_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_2df18abf_1755057626.py\", line 67, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 07:00:33,767 ERROR gemma3:27b_04fd_tpusg_batch|7246_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:00:35,009 WARNING gemma3:27b_04fd_tpusg_batch|7246_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 07:00:35,009 ERROR gemma3:27b_04fd_tpusg_batch|7246_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:00:35,010 ERROR gemma3:27b_04fd_tpusg_batch|7246_tpusg: Failed to generate valid Python sketch. Last error: File \"script_2df18abf_1755057626.py\", line 67, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 07:00:35,010 ERROR gemma3:27b_04fd_tpusg_batch|7246_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -1052,7 +1052,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_1c1c9b81_1755057664.py\", line 51, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_1c1c9b81_1755057664.py\", line 51, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 07:01:11,340 ERROR gemma3:27b_04fd_tpusg_batch|285d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:01:12,539 WARNING gemma3:27b_04fd_tpusg_batch|285d_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -1060,7 +1060,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_79ffa494_1755057703.py\", line 59, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_79ffa494_1755057703.py\", line 59, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 07:01:50,276 ERROR gemma3:27b_04fd_tpusg_batch|285d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:01:51,519 WARNING gemma3:27b_04fd_tpusg_batch|285d_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -1068,7 +1068,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_d41dc23d_1755057744.py\", line 59, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_d41dc23d_1755057744.py\", line 59, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 07:02:30,938 ERROR gemma3:27b_04fd_tpusg_batch|285d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:02:32,214 WARNING gemma3:27b_04fd_tpusg_batch|285d_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -1076,7 +1076,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_957c31df_1755057784.py\", line 59, in <module>', \"    interpreter.set_tensor(input_details[0]['index'], input_data)\", '  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor', '    self._interpreter.SetTensor(tensor_index, value)', 'ValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor ']\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_957c31df_1755057784.py\", line 59, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-08-13 07:03:11,487 ERROR gemma3:27b_04fd_tpusg_batch|285d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:03:12,698 WARNING gemma3:27b_04fd_tpusg_batch|285d_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -1084,7 +1084,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_a3d2fa68_1755057824.py\", line 75, in <module>', '    if scores > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|285d_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_a3d2fa68_1755057824.py\", line 75, in <module>\n    if scores > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:03:51,577 ERROR gemma3:27b_04fd_tpusg_batch|285d_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:03:52,777 WARNING gemma3:27b_04fd_tpusg_batch|285d_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 07:03:52,777 ERROR gemma3:27b_04fd_tpusg_batch|285d_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:03:52,777 ERROR gemma3:27b_04fd_tpusg_batch|285d_tpusg: Failed to generate valid Python sketch. Last error: File \"script_a3d2fa68_1755057824.py\", line 75, in <module>\n    if scores > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:03:52,778 ERROR gemma3:27b_04fd_tpusg_batch|285d_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -1092,7 +1092,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_77dcf1a5_1755057865.py\", line 65, in <module>', '    boxes = output_data[0][0][:, :4]', 'IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed']\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_77dcf1a5_1755057865.py\", line 65, in <module>\n    boxes = output_data[0][0][:, :4]\nIndexError: too many indices for array: array is 1-dimensional, but 2 were indexed\n2025-08-13 07:04:32,458 ERROR gemma3:27b_04fd_tpusg_batch|c671_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:04:33,662 WARNING gemma3:27b_04fd_tpusg_batch|c671_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -1100,7 +1100,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_0aa438cf_1755057906.py\", line 66, in <module>', '    classes = output_data[1]', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_0aa438cf_1755057906.py\", line 66, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 07:05:12,939 ERROR gemma3:27b_04fd_tpusg_batch|c671_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:05:14,183 WARNING gemma3:27b_04fd_tpusg_batch|c671_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -1108,7 +1108,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_3d2f1323_1755057944.py\", line 66, in <module>', '    classes = output_data[1]', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_3d2f1323_1755057944.py\", line 66, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 07:05:51,854 ERROR gemma3:27b_04fd_tpusg_batch|c671_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:05:53,129 WARNING gemma3:27b_04fd_tpusg_batch|c671_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -1116,7 +1116,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_5e9688dd_1755057984.py\", line 66, in <module>', '    classes = output_data[1]', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_5e9688dd_1755057984.py\", line 66, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 07:06:31,233 ERROR gemma3:27b_04fd_tpusg_batch|c671_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:06:32,448 WARNING gemma3:27b_04fd_tpusg_batch|c671_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -1124,7 +1124,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_320095b9_1755058026.py\", line 66, in <module>', '    classes = output_data[1]', 'IndexError: index 1 is out of bounds for axis 0 with size 1']\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|c671_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_320095b9_1755058026.py\", line 66, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 07:07:12,988 ERROR gemma3:27b_04fd_tpusg_batch|c671_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:07:14,223 WARNING gemma3:27b_04fd_tpusg_batch|c671_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 07:07:14,224 ERROR gemma3:27b_04fd_tpusg_batch|c671_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:07:14,224 ERROR gemma3:27b_04fd_tpusg_batch|c671_tpusg: Failed to generate valid Python sketch. Last error: File \"script_320095b9_1755058026.py\", line 66, in <module>\n    classes = output_data[1]\nIndexError: index 1 is out of bounds for axis 0 with size 1\n2025-08-13 07:07:14,224 ERROR gemma3:27b_04fd_tpusg_batch|c671_tpusg: TPUSketchGenerator run finished with failure."
   },
   {
@@ -1132,7 +1132,7 @@
     "attempt": 1,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_757eee7e_1755058065.py\", line 57, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_757eee7e_1755058065.py\", line 57, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:07:52,637 ERROR gemma3:27b_04fd_tpusg_batch|bf28_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:07:53,833 WARNING gemma3:27b_04fd_tpusg_batch|bf28_tpusg: Attempt 1 failed validation as reported above."
   },
   {
@@ -1140,7 +1140,7 @@
     "attempt": 2,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_21390e68_1755058100.py\", line 57, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_21390e68_1755058100.py\", line 57, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:08:27,502 ERROR gemma3:27b_04fd_tpusg_batch|bf28_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:08:28,734 WARNING gemma3:27b_04fd_tpusg_batch|bf28_tpusg: Attempt 2 failed validation as reported above."
   },
   {
@@ -1148,7 +1148,7 @@
     "attempt": 3,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_cee21457_1755058138.py\", line 57, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_cee21457_1755058138.py\", line 57, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:09:04,932 ERROR gemma3:27b_04fd_tpusg_batch|bf28_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:09:06,173 WARNING gemma3:27b_04fd_tpusg_batch|bf28_tpusg: Attempt 3 failed validation as reported above."
   },
   {
@@ -1156,7 +1156,7 @@
     "attempt": 4,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_62ffc392_1755058172.py\", line 57, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_62ffc392_1755058172.py\", line 57, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:09:39,659 ERROR gemma3:27b_04fd_tpusg_batch|bf28_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:09:40,922 WARNING gemma3:27b_04fd_tpusg_batch|bf28_tpusg: Attempt 4 failed validation as reported above."
   },
   {
@@ -1164,7 +1164,7 @@
     "attempt": 5,
     "trace": "gemma3",
     "attempt_total": 5,
-    "message": ", '  File \"script_61ba65d0_1755058208.py\", line 57, in <module>', '    if confidence > 0.5:', 'ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()']\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: Python traceback detected in remote execution\nERROR: 27b_04fd_tpusg_batch|bf28_tpusg: \ud83d\udd0d [REMOTE TRACEBACK]",
+    "message": null,
     "traceback": "File \"script_61ba65d0_1755058208.py\", line 57, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:10:15,731 ERROR gemma3:27b_04fd_tpusg_batch|bf28_tpusg: \u274c Remote execution failed with exit code 1\n<<cleanup-process>><<cleanup-result-0>>\n2025-08-13 07:10:17,114 WARNING gemma3:27b_04fd_tpusg_batch|bf28_tpusg: Attempt 5 failed validation as reported above.\n2025-08-13 07:10:17,115 ERROR gemma3:27b_04fd_tpusg_batch|bf28_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 07:10:17,115 ERROR gemma3:27b_04fd_tpusg_batch|bf28_tpusg: Failed to generate valid Python sketch. Last error: File \"script_61ba65d0_1755058208.py\", line 57, in <module>\n    if confidence > 0.5:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-13 07:10:17,116 ERROR gemma3:27b_04fd_tpusg_batch|bf28_tpusg: TPUSketchGenerator run finished with failure."
   }
 ]
