@@ -1,0 +1,24 @@
+{
+  "Backend/Infrastructure Error": {
+    "count": 545,
+    "extended": {
+      "Remote Execution Failure": {
+        "count": 545,
+        "refined": {
+          "Backend connection lost": 545
+        }
+      }
+    }
+  },
+  "Unclassified": {
+    "count": 245,
+    "extended": {
+      "Unclassified": {
+        "count": 245,
+        "refined": {
+          "Unclassified": 245
+        }
+      }
+    }
+  }
+}
