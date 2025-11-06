@@ -6,12 +6,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_27a26903_1753883127.py\", line 84, in <module>\n    out.write(frame)\nNameError: name 'out' is not defined\n2025-07-30 16:45:34,676 ERROR phi4_85a9_tpusg_batch|d544_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 16:46:58,110",
@@ -20,12 +24,18 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_b3dbb761_1753883237.py\", line 77, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 16:47:24,125 ERROR phi4_85a9_tpusg_batch|392a_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "TensorFlow Lite Error",
+    "extended": "Tensor Type Mismatch",
+    "refined": "Input tensor dtype mismatch",
+    "priority": 100,
+    "matched_keywords": [
+      "set tensor",
+      "expected type",
+      "got value of type"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 16:47:25,348",
@@ -34,12 +44,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_36f7e4b7_1753883269.py\", line 100, in <module>\n    for box, score, class_id in results:\nValueError: too many values to unpack (expected 3)\n2025-07-30 16:47:56,483 ERROR phi4_85a9_tpusg_batch|392a_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 16:50:41,249",
@@ -48,12 +62,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_bb85fde3_1753883459.py\", line 69, in <module>\n    out.write(frame)\nNameError: name 'out' is not defined\n2025-07-30 16:51:06,787 ERROR phi4_85a9_tpusg_batch|0f12_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 16:52:26,800",
@@ -104,12 +122,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_9a5fd03c_1753884226.py\", line 61, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Dimension mismatch. Got 3 but expected 300 for dimension 2 of input 175.\n2025-07-30 17:03:53,598 ERROR phi4_85a9_tpusg_batch|0586_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 17:03:54,859",
@@ -118,12 +140,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_c6af6ced_1753884261.py\", line 68, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Dimension mismatch. Got 3 but expected 300 for dimension 2 of input 175.\n2025-07-30 17:04:27,850 ERROR phi4_85a9_tpusg_batch|0586_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 17:04:29,108",
@@ -132,11 +158,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -160,12 +189,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_c8c6cfe5_1753884473.py\", line 57, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Dimension mismatch. Got 640 but expected 300 for dimension 1 of input 175.\n2025-07-30 17:08:00,582 ERROR phi4_85a9_tpusg_batch|2fa0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 17:08:01,770",
@@ -174,12 +207,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_3ad174f0_1753884504.py\", line 74, in <module>\n    class_id = np.argmax(scores)\n  File \"<__array_function__ internals>\", line 6, in argmax\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/numpy/core/fromnumeric.py\", line 1195, in argmax\n    return _wrapfunc(a, 'argmax', axis=axis, out=out)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/numpy/core/fromnumeric.py\", line 57, in _wrapfunc\n    return bound(*args, **kwds)\nValueError: attempt to get argmax of an empty sequence\n2025-07-30 17:08:31,945 ERROR phi4_85a9_tpusg_batch|2fa0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 17:09:52,932",
@@ -188,12 +225,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_883ec7d4_1753884615.py\", line 95, in <module>\n    main()\n  File \"script_883ec7d4_1753884615.py\", line 82, in main\n    input_data = preprocess_input(interpreter, frame)\n  File \"script_883ec7d4_1753884615.py\", line 42, in preprocess_input\n    input_data = cv2.resize(input_data, (input_shape[1], input_shape[2]))\nNameError: name 'cv2' is not defined\n2025-07-30 17:10:22,083 ERROR phi4_85a9_tpusg_batch|9583_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 17:10:23,352",
@@ -216,12 +257,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_17ae4236_1753884721.py\", line 78, in <module>\n    out.write(frame)\nNameError: name 'out' is not defined\n2025-07-30 17:12:08,184 ERROR phi4_85a9_tpusg_batch|585d_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 17:13:30,033",
@@ -272,12 +317,18 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_a63a72e6_1753885297.py\", line 65, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_frame)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 17:21:44,418 ERROR phi4_85a9_tpusg_batch|368c_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "TensorFlow Lite Error",
+    "extended": "Tensor Type Mismatch",
+    "refined": "Input tensor dtype mismatch",
+    "priority": 100,
+    "matched_keywords": [
+      "set tensor",
+      "expected type",
+      "got value of type"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 17:24:26,510",
@@ -286,12 +337,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_a7ffd9ec_1753885487.py\", line 58, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image_np)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Dimension mismatch. Got 640 but expected 300 for dimension 1 of input 175.\n2025-07-30 17:24:54,397 ERROR phi4_85a9_tpusg_batch|a7d4_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 17:26:18,995",
@@ -300,12 +355,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_7b31e8dc_1753885596.py\", line 55, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_tensor)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Dimension mismatch. Got 640 but expected 300 for dimension 1 of input 175.\n2025-07-30 17:26:42,844 ERROR phi4_85a9_tpusg_batch|cf6f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 17:30:41,093",

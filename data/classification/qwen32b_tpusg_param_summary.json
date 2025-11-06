@@ -1,11 +1,67 @@
 {
+  "Python Runtime Error": {
+    "count": 358,
+    "extended": {
+      "Type Handling": {
+        "count": 336,
+        "refined": {
+          "TypeError general": 336
+        }
+      },
+      "Value Consistency": {
+        "count": 11,
+        "refined": {
+          "ValueError general": 11
+        }
+      },
+      "Indexing Error": {
+        "count": 11,
+        "refined": {
+          "Axis or index out of bounds": 11
+        }
+      }
+    }
+  },
+  "Code Generation Error": {
+    "count": 14,
+    "extended": {
+      "Generated Script Issues": {
+        "count": 14,
+        "refined": {
+          "Generated script incomplete/invalid": 14
+        }
+      }
+    }
+  },
+  "Library Import Error": {
+    "count": 1,
+    "extended": {
+      "Symbol Not Defined": {
+        "count": 1,
+        "refined": {
+          "NameError library symbol": 1
+        }
+      }
+    }
+  },
   "Unclassified": {
-    "count": 383,
+    "count": 2,
     "extended": {
       "Unclassified": {
-        "count": 383,
+        "count": 2,
         "refined": {
-          "Unclassified": 383
+          "Unclassified": 2
+        }
+      }
+    }
+  },
+  "Library API Error": {
+    "count": 8,
+    "extended": {
+      "Attribute Missing": {
+        "count": 8,
+        "refined": {
+          "Library attribute unavailable": 8
         }
       }
     }

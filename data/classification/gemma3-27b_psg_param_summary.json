@@ -1,11 +1,33 @@
 {
   "Unclassified": {
-    "count": 209,
+    "count": 66,
     "extended": {
       "Unclassified": {
-        "count": 209,
+        "count": 66,
         "refined": {
-          "Unclassified": 209
+          "Unclassified": 66
+        }
+      }
+    }
+  },
+  "Hardware Inference Error": {
+    "count": 140,
+    "extended": {
+      "OpenCV DNN Failure": {
+        "count": 140,
+        "refined": {
+          "OpenCV DNN inference error": 140
+        }
+      }
+    }
+  },
+  "Library Import Error": {
+    "count": 2,
+    "extended": {
+      "Symbol Not Defined": {
+        "count": 2,
+        "refined": {
+          "NameError library symbol": 2
         }
       }
     }
@@ -17,6 +39,17 @@
         "count": 40,
         "refined": {
           "Backend connection lost": 40
+        }
+      }
+    }
+  },
+  "Library API Error": {
+    "count": 1,
+    "extended": {
+      "Attribute Missing": {
+        "count": 1,
+        "refined": {
+          "Library attribute unavailable": 1
         }
       }
     }

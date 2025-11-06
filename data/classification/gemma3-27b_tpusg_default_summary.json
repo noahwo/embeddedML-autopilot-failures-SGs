@@ -1,11 +1,67 @@
 {
+  "TensorFlow Lite Error": {
+    "count": 14,
+    "extended": {
+      "Tensor Type Mismatch": {
+        "count": 14,
+        "refined": {
+          "Input tensor dtype mismatch": 14
+        }
+      }
+    }
+  },
+  "Python Runtime Error": {
+    "count": 89,
+    "extended": {
+      "Value Consistency": {
+        "count": 46,
+        "refined": {
+          "ValueError general": 46
+        }
+      },
+      "Indexing Error": {
+        "count": 43,
+        "refined": {
+          "Axis or index out of bounds": 43
+        }
+      }
+    }
+  },
   "Unclassified": {
-    "count": 147,
+    "count": 20,
     "extended": {
       "Unclassified": {
-        "count": 147,
+        "count": 20,
         "refined": {
-          "Unclassified": 147
+          "Unclassified": 20
+        }
+      }
+    }
+  },
+  "Library API Error": {
+    "count": 10,
+    "extended": {
+      "Attribute Missing": {
+        "count": 10,
+        "refined": {
+          "Library attribute unavailable": 10
+        }
+      }
+    }
+  },
+  "Library Import Error": {
+    "count": 13,
+    "extended": {
+      "Symbol Not Defined": {
+        "count": 1,
+        "refined": {
+          "NameError library symbol": 1
+        }
+      },
+      "Missing Import": {
+        "count": 12,
+        "refined": {
+          "Module not found": 12
         }
       }
     }
@@ -17,6 +73,17 @@
         "count": 1,
         "refined": {
           "Backend connection lost": 1
+        }
+      }
+    }
+  },
+  "Filesystem Error": {
+    "count": 1,
+    "extended": {
+      "Missing Path": {
+        "count": 1,
+        "refined": {
+          "Missing file or directory": 1
         }
       }
     }

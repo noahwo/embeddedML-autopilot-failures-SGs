@@ -1,25 +1,25 @@
 timestamp               | trace                                            | meta                         | refined                          | keywords
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-2025-07-30 16:44:55,584 | phi4_85a9_tpusg_batch|d544_tpusg                 | —                            | —                                | 
-2025-07-30 16:46:58,110 | phi4_85a9_tpusg_batch|392a_tpusg                 | —                            | —                                | 
-2025-07-30 16:47:25,348 | phi4_85a9_tpusg_batch|392a_tpusg                 | —                            | —                                | 
-2025-07-30 16:50:41,249 | phi4_85a9_tpusg_batch|0f12_tpusg                 | —                            | —                                | 
+2025-07-30 16:44:55,584 | phi4_85a9_tpusg_batch|d544_tpusg                 | Library Import Error         | NameError library symbol         | is not defined
+2025-07-30 16:46:58,110 | phi4_85a9_tpusg_batch|392a_tpusg                 | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 16:47:25,348 | phi4_85a9_tpusg_batch|392a_tpusg                 | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 16:50:41,249 | phi4_85a9_tpusg_batch|0f12_tpusg                 | Library Import Error         | NameError library symbol         | is not defined
 2025-07-30 16:52:26,800 | phi4_85a9_tpusg_batch|0b55_tpusg                 | —                            | —                                | 
 2025-07-30 16:58:51,630 | phi4_85a9_tpusg_batch|fbfb_tpusg                 | —                            | —                                | 
 2025-07-30 17:02:03,767 | phi4_85a9_tpusg_batch|8e01_tpusg                 | —                            | —                                | 
-2025-07-30 17:03:24,311 | phi4_85a9_tpusg_batch|0586_tpusg                 | —                            | —                                | 
-2025-07-30 17:03:54,859 | phi4_85a9_tpusg_batch|0586_tpusg                 | —                            | —                                | 
-2025-07-30 17:04:29,108 | phi4_85a9_tpusg_batch|0586_tpusg                 | —                            | —                                | 
+2025-07-30 17:03:24,311 | phi4_85a9_tpusg_batch|0586_tpusg                 | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 17:03:54,859 | phi4_85a9_tpusg_batch|0586_tpusg                 | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 17:04:29,108 | phi4_85a9_tpusg_batch|0586_tpusg                 | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
 2025-07-30 17:06:15,920 | phi4_85a9_tpusg_batch|6b40_tpusg                 | —                            | —                                | 
-2025-07-30 17:07:35,417 | phi4_85a9_tpusg_batch|2fa0_tpusg                 | —                            | —                                | 
-2025-07-30 17:08:01,770 | phi4_85a9_tpusg_batch|2fa0_tpusg                 | —                            | —                                | 
-2025-07-30 17:09:52,932 | phi4_85a9_tpusg_batch|9583_tpusg                 | —                            | —                                | 
+2025-07-30 17:07:35,417 | phi4_85a9_tpusg_batch|2fa0_tpusg                 | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 17:08:01,770 | phi4_85a9_tpusg_batch|2fa0_tpusg                 | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 17:09:52,932 | phi4_85a9_tpusg_batch|9583_tpusg                 | Library Import Error         | NameError library symbol         | is not defined
 2025-07-30 17:10:23,352 | phi4_85a9_tpusg_batch|9583_tpusg                 | —                            | —                                | 
-2025-07-30 17:11:44,505 | phi4_85a9_tpusg_batch|585d_tpusg                 | —                            | —                                | 
+2025-07-30 17:11:44,505 | phi4_85a9_tpusg_batch|585d_tpusg                 | Library Import Error         | NameError library symbol         | is not defined
 2025-07-30 17:13:30,033 | phi4_85a9_tpusg_batch|dd53_tpusg                 | —                            | —                                | 
 2025-07-30 17:14:47,579 | phi4_85a9_tpusg_batch|5199_tpusg                 | —                            | —                                | 
 2025-07-30 17:18:45,211 | phi4_85a9_tpusg_batch|63ae_tpusg                 | —                            | —                                | 
-2025-07-30 17:21:19,199 | phi4_85a9_tpusg_batch|368c_tpusg                 | —                            | —                                | 
-2025-07-30 17:24:26,510 | phi4_85a9_tpusg_batch|a7d4_tpusg                 | —                            | —                                | 
-2025-07-30 17:26:18,995 | phi4_85a9_tpusg_batch|cf6f_tpusg                 | —                            | —                                | 
+2025-07-30 17:21:19,199 | phi4_85a9_tpusg_batch|368c_tpusg                 | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:24:26,510 | phi4_85a9_tpusg_batch|a7d4_tpusg                 | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 17:26:18,995 | phi4_85a9_tpusg_batch|cf6f_tpusg                 | Python Runtime Error         | ValueError general               | valueerror
 2025-07-30 17:30:41,093 | phi4_85a9_tpusg_batch|7813_tpusg                 | —                            | —                                | 

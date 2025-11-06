@@ -15,135 +15,135 @@ timestamp               | trace                                            | met
 2025-08-04 18:44:27,246 | qwen2.5-coder:14b_d266_psg_batch|6472_psg        | Backend/Infrastructure Error | Backend connection lost          | connectionerror
 2025-08-04 18:44:32,843 | qwen2.5-coder:14b_d266_psg_batch|6472_psg        | Backend/Infrastructure Error | Backend connection lost          | connectionerror
 2025-08-04 18:44:38,035 | qwen2.5-coder:14b_d266_psg_batch|6472_psg        | Backend/Infrastructure Error | Backend connection lost          | connectionerror
-2025-08-04 18:44:51,106 | qwen2.5-coder:14b_d266_psg_batch|80ed_psg        | —                            | —                                | 
+2025-08-04 18:44:51,106 | qwen2.5-coder:14b_d266_psg_batch|80ed_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-08-04 18:45:31,393 | qwen2.5-coder:14b_d266_psg_batch|80ed_psg        | —                            | —                                | 
-2025-08-04 18:45:40,312 | qwen2.5-coder:14b_d266_psg_batch|80ed_psg        | —                            | —                                | 
-2025-08-04 18:45:49,385 | qwen2.5-coder:14b_d266_psg_batch|80ed_psg        | —                            | —                                | 
-2025-08-04 18:46:13,633 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | —                            | —                                | 
-2025-08-04 18:46:24,711 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | —                            | —                                | 
-2025-08-04 18:46:32,230 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | —                            | —                                | 
-2025-08-04 18:46:40,771 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | —                            | —                                | 
-2025-08-04 18:46:51,314 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | —                            | —                                | 
-2025-08-04 18:47:06,640 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | —                            | —                                | 
-2025-08-04 18:47:17,732 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | —                            | —                                | 
-2025-08-04 18:47:25,279 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | —                            | —                                | 
-2025-08-04 18:47:35,752 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | —                            | —                                | 
-2025-08-04 18:47:43,587 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | —                            | —                                | 
-2025-08-04 18:47:59,171 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | —                            | —                                | 
-2025-08-04 18:48:10,494 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | —                            | —                                | 
-2025-08-04 18:48:17,111 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | —                            | —                                | 
-2025-08-04 18:48:24,568 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | —                            | —                                | 
-2025-08-04 18:48:35,791 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | —                            | —                                | 
-2025-08-04 18:48:52,989 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | —                            | —                                | 
-2025-08-04 18:49:04,353 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | —                            | —                                | 
-2025-08-04 18:49:11,258 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | —                            | —                                | 
-2025-08-04 18:49:18,896 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | —                            | —                                | 
-2025-08-04 18:49:30,500 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | —                            | —                                | 
-2025-08-04 18:49:47,888 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | —                            | —                                | 
-2025-08-04 18:49:58,971 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | —                            | —                                | 
-2025-08-04 18:50:06,490 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | —                            | —                                | 
-2025-08-04 18:50:16,959 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | —                            | —                                | 
-2025-08-04 18:50:24,806 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | —                            | —                                | 
-2025-08-04 18:50:41,404 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | —                            | —                                | 
-2025-08-04 18:50:52,698 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | —                            | —                                | 
-2025-08-04 18:50:59,310 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | —                            | —                                | 
-2025-08-04 18:51:06,462 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | —                            | —                                | 
-2025-08-04 18:51:13,507 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | —                            | —                                | 
-2025-08-04 18:51:26,909 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | —                            | —                                | 
-2025-08-04 18:51:38,201 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | —                            | —                                | 
-2025-08-04 18:51:44,828 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | —                            | —                                | 
-2025-08-04 18:51:51,792 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | —                            | —                                | 
-2025-08-04 18:51:58,928 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | —                            | —                                | 
-2025-08-04 18:52:12,602 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | —                            | —                                | 
-2025-08-04 18:52:23,685 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | —                            | —                                | 
-2025-08-04 18:52:32,582 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | —                            | —                                | 
-2025-08-04 18:52:39,677 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | —                            | —                                | 
-2025-08-04 18:52:46,665 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | —                            | —                                | 
-2025-08-04 18:53:00,142 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | —                            | —                                | 
-2025-08-04 18:53:11,542 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | —                            | —                                | 
-2025-08-04 18:53:18,781 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | —                            | —                                | 
-2025-08-04 18:53:25,767 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | —                            | —                                | 
-2025-08-04 18:53:32,813 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | —                            | —                                | 
-2025-08-04 18:53:46,688 | qwen2.5-coder:14b_d266_psg_batch|4f28_psg        | —                            | —                                | 
+2025-08-04 18:45:40,312 | qwen2.5-coder:14b_d266_psg_batch|80ed_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:45:49,385 | qwen2.5-coder:14b_d266_psg_batch|80ed_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:46:13,633 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:46:24,711 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:46:32,230 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-08-04 18:46:40,771 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:46:51,314 | qwen2.5-coder:14b_d266_psg_batch|e4d4_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:47:06,640 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:47:17,732 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:47:25,279 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:47:35,752 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:47:43,587 | qwen2.5-coder:14b_d266_psg_batch|7e5c_psg        | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 18:47:59,171 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:48:10,494 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:48:17,111 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:48:24,568 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:48:35,791 | qwen2.5-coder:14b_d266_psg_batch|9a12_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:48:52,989 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:49:04,353 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:49:11,258 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:49:18,896 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:49:30,500 | qwen2.5-coder:14b_d266_psg_batch|ed2f_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:49:47,888 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:49:58,971 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:50:06,490 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:50:16,959 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:50:24,806 | qwen2.5-coder:14b_d266_psg_batch|3af1_psg        | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 18:50:41,404 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:50:52,698 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:50:59,310 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:51:06,462 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:51:13,507 | qwen2.5-coder:14b_d266_psg_batch|8440_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:51:26,909 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:51:38,201 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:51:44,828 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:51:51,792 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:51:58,928 | qwen2.5-coder:14b_d266_psg_batch|0338_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:52:12,602 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:52:23,685 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:52:32,582 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:52:39,677 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:52:46,665 | qwen2.5-coder:14b_d266_psg_batch|c2a7_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:53:00,142 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:53:11,542 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:53:18,781 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:53:25,767 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:53:32,813 | qwen2.5-coder:14b_d266_psg_batch|b136_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:53:46,688 | qwen2.5-coder:14b_d266_psg_batch|4f28_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-08-04 18:53:57,837 | qwen2.5-coder:14b_d266_psg_batch|4f28_psg        | —                            | —                                | 
-2025-08-04 18:54:06,878 | qwen2.5-coder:14b_d266_psg_batch|4f28_psg        | —                            | —                                | 
-2025-08-04 18:54:15,943 | qwen2.5-coder:14b_d266_psg_batch|4f28_psg        | —                            | —                                | 
+2025-08-04 18:54:06,878 | qwen2.5-coder:14b_d266_psg_batch|4f28_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:54:15,943 | qwen2.5-coder:14b_d266_psg_batch|4f28_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-08-04 18:54:21,779 | qwen2.5-coder:14b_d266_psg_batch|4f28_psg        | —                            | —                                | 
-2025-08-04 18:54:36,324 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | —                            | —                                | 
-2025-08-04 18:54:47,635 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | —                            | —                                | 
-2025-08-04 18:54:54,240 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | —                            | —                                | 
-2025-08-04 18:55:01,278 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | —                            | —                                | 
-2025-08-04 18:55:11,250 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | —                            | —                                | 
-2025-08-04 18:55:28,856 | qwen2.5-coder:14b_d266_psg_batch|8738_psg        | —                            | —                                | 
-2025-08-04 18:55:39,954 | qwen2.5-coder:14b_d266_psg_batch|8738_psg        | —                            | —                                | 
-2025-08-04 18:55:47,471 | qwen2.5-coder:14b_d266_psg_batch|8738_psg        | —                            | —                                | 
-2025-08-04 18:55:56,009 | qwen2.5-coder:14b_d266_psg_batch|8738_psg        | —                            | —                                | 
+2025-08-04 18:54:36,324 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:54:47,635 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:54:54,240 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:55:01,278 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:55:11,250 | qwen2.5-coder:14b_d266_psg_batch|c078_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:55:28,856 | qwen2.5-coder:14b_d266_psg_batch|8738_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:55:39,954 | qwen2.5-coder:14b_d266_psg_batch|8738_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:55:47,471 | qwen2.5-coder:14b_d266_psg_batch|8738_psg        | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-08-04 18:55:56,009 | qwen2.5-coder:14b_d266_psg_batch|8738_psg        | Library Import Error         | NameError library symbol         | is not defined
 2025-08-04 18:56:06,325 | qwen2.5-coder:14b_d266_psg_batch|8738_psg        | —                            | —                                | 
-2025-08-04 18:56:20,373 | qwen2.5-coder:14b_d266_psg_batch|5c89_psg        | —                            | —                                | 
+2025-08-04 18:56:20,373 | qwen2.5-coder:14b_d266_psg_batch|5c89_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-08-04 18:56:31,468 | qwen2.5-coder:14b_d266_psg_batch|5c89_psg        | —                            | —                                | 
-2025-08-04 18:56:40,372 | qwen2.5-coder:14b_d266_psg_batch|5c89_psg        | —                            | —                                | 
-2025-08-04 18:56:49,868 | qwen2.5-coder:14b_d266_psg_batch|5c89_psg        | —                            | —                                | 
-2025-08-04 18:56:55,640 | qwen2.5-coder:14b_d266_psg_batch|5c89_psg        | —                            | —                                | 
-2025-08-04 18:57:10,916 | qwen2.5-coder:14b_d266_psg_batch|4f78_psg        | —                            | —                                | 
+2025-08-04 18:56:40,372 | qwen2.5-coder:14b_d266_psg_batch|5c89_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:56:49,868 | qwen2.5-coder:14b_d266_psg_batch|5c89_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:56:55,640 | qwen2.5-coder:14b_d266_psg_batch|5c89_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:57:10,916 | qwen2.5-coder:14b_d266_psg_batch|4f78_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-08-04 18:57:21,996 | qwen2.5-coder:14b_d266_psg_batch|4f78_psg        | —                            | —                                | 
-2025-08-04 18:57:30,928 | qwen2.5-coder:14b_d266_psg_batch|4f78_psg        | —                            | —                                | 
-2025-08-04 18:57:40,004 | qwen2.5-coder:14b_d266_psg_batch|4f78_psg        | —                            | —                                | 
-2025-08-04 18:57:47,421 | qwen2.5-coder:14b_d266_psg_batch|4f78_psg        | —                            | —                                | 
-2025-08-04 18:58:05,483 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | —                            | —                                | 
-2025-08-04 18:58:16,791 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | —                            | —                                | 
-2025-08-04 18:58:23,678 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | —                            | —                                | 
-2025-08-04 18:58:30,655 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | —                            | —                                | 
-2025-08-04 18:58:37,800 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | —                            | —                                | 
-2025-08-04 18:58:52,061 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | —                            | —                                | 
-2025-08-04 18:59:03,350 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | —                            | —                                | 
-2025-08-04 18:59:09,965 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | —                            | —                                | 
-2025-08-04 18:59:17,428 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | —                            | —                                | 
-2025-08-04 18:59:25,988 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | —                            | —                                | 
-2025-08-04 18:59:43,591 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | —                            | —                                | 
-2025-08-04 18:59:55,006 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | —                            | —                                | 
-2025-08-04 19:00:01,927 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | —                            | —                                | 
-2025-08-04 19:00:09,563 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | —                            | —                                | 
-2025-08-04 19:00:20,472 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | —                            | —                                | 
-2025-08-04 19:00:37,098 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | —                            | —                                | 
-2025-08-04 19:00:48,171 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | —                            | —                                | 
-2025-08-04 19:00:55,682 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | —                            | —                                | 
-2025-08-04 19:01:04,216 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | —                            | —                                | 
-2025-08-04 19:01:13,007 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | —                            | —                                | 
-2025-08-04 19:01:27,903 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | —                            | —                                | 
-2025-08-04 19:01:39,194 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | —                            | —                                | 
-2025-08-04 19:01:46,448 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | —                            | —                                | 
-2025-08-04 19:01:57,333 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | —                            | —                                | 
-2025-08-04 19:02:07,805 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | —                            | —                                | 
-2025-08-04 19:02:22,453 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | —                            | —                                | 
-2025-08-04 19:02:33,538 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | —                            | —                                | 
-2025-08-04 19:02:41,049 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | —                            | —                                | 
-2025-08-04 19:02:49,628 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | —                            | —                                | 
-2025-08-04 19:03:00,028 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | —                            | —                                | 
-2025-08-04 19:03:14,046 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | —                            | —                                | 
-2025-08-04 19:03:25,139 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | —                            | —                                | 
-2025-08-04 19:03:32,657 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | —                            | —                                | 
-2025-08-04 19:03:41,363 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | —                            | —                                | 
-2025-08-04 19:03:48,997 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | —                            | —                                | 
-2025-08-04 19:04:03,583 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | —                            | —                                | 
-2025-08-04 19:04:15,416 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | —                            | —                                | 
-2025-08-04 19:04:22,741 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | —                            | —                                | 
-2025-08-04 19:04:29,718 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | —                            | —                                | 
-2025-08-04 19:04:36,758 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | —                            | —                                | 
-2025-08-04 19:04:50,124 | qwen2.5-coder:14b_d266_psg_batch|22d6_psg        | —                            | —                                | 
+2025-08-04 18:57:30,928 | qwen2.5-coder:14b_d266_psg_batch|4f78_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:57:40,004 | qwen2.5-coder:14b_d266_psg_batch|4f78_psg        | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-08-04 18:57:47,421 | qwen2.5-coder:14b_d266_psg_batch|4f78_psg        | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 18:58:05,483 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:58:16,791 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:58:23,678 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:58:30,655 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:58:37,800 | qwen2.5-coder:14b_d266_psg_batch|4a10_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:58:52,061 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:59:03,350 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:59:09,965 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 18:59:17,428 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:59:25,988 | qwen2.5-coder:14b_d266_psg_batch|1d43_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 18:59:43,591 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 18:59:55,006 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:00:01,927 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:00:09,563 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:00:20,472 | qwen2.5-coder:14b_d266_psg_batch|f735_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:00:37,098 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:00:48,171 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:00:55,682 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-08-04 19:01:04,216 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:01:13,007 | qwen2.5-coder:14b_d266_psg_batch|7b1a_psg        | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-08-04 19:01:27,903 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:01:39,194 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:01:46,448 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:01:57,333 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:02:07,805 | qwen2.5-coder:14b_d266_psg_batch|1d11_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:02:22,453 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:02:33,538 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:02:41,049 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-08-04 19:02:49,628 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:03:00,028 | qwen2.5-coder:14b_d266_psg_batch|0965_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:03:14,046 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:03:25,139 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:03:32,657 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:03:41,363 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:03:48,997 | qwen2.5-coder:14b_d266_psg_batch|dfd5_psg        | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-08-04 19:04:03,583 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:04:15,416 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:04:22,741 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:04:29,718 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:04:36,758 | qwen2.5-coder:14b_d266_psg_batch|6209_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:04:50,124 | qwen2.5-coder:14b_d266_psg_batch|22d6_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-08-04 19:05:01,239 | qwen2.5-coder:14b_d266_psg_batch|22d6_psg        | —                            | —                                | 
-2025-08-04 19:05:10,169 | qwen2.5-coder:14b_d266_psg_batch|22d6_psg        | —                            | —                                | 
-2025-08-04 19:05:19,236 | qwen2.5-coder:14b_d266_psg_batch|22d6_psg        | —                            | —                                | 
-2025-08-04 19:05:25,075 | qwen2.5-coder:14b_d266_psg_batch|22d6_psg        | —                            | —                                | 
-2025-08-04 19:05:42,623 | qwen2.5-coder:14b_d266_psg_batch|59dd_psg        | —                            | —                                | 
-2025-08-04 19:05:53,919 | qwen2.5-coder:14b_d266_psg_batch|59dd_psg        | —                            | —                                | 
-2025-08-04 19:06:00,538 | qwen2.5-coder:14b_d266_psg_batch|59dd_psg        | —                            | —                                | 
-2025-08-04 19:06:22,138 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | —                            | —                                | 
-2025-08-04 19:06:33,230 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | —                            | —                                | 
-2025-08-04 19:06:39,731 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | —                            | —                                | 
-2025-08-04 19:06:46,180 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | —                            | —                                | 
-2025-08-04 19:06:53,140 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | —                            | —                                | 
-2025-08-04 19:07:06,720 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | —                            | —                                | 
-2025-08-04 19:07:18,028 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | —                            | —                                | 
-2025-08-04 19:07:24,636 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | —                            | —                                | 
-2025-08-04 19:07:31,809 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | —                            | —                                | 
-2025-08-04 19:07:38,856 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | —                            | —                                | 
+2025-08-04 19:05:10,169 | qwen2.5-coder:14b_d266_psg_batch|22d6_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:05:19,236 | qwen2.5-coder:14b_d266_psg_batch|22d6_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:05:25,075 | qwen2.5-coder:14b_d266_psg_batch|22d6_psg        | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 19:05:42,623 | qwen2.5-coder:14b_d266_psg_batch|59dd_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:05:53,919 | qwen2.5-coder:14b_d266_psg_batch|59dd_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:06:00,538 | qwen2.5-coder:14b_d266_psg_batch|59dd_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:06:22,138 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:06:33,230 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:06:39,731 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:06:46,180 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:06:53,140 | qwen2.5-coder:14b_d266_psg_batch|c810_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:07:06,720 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-04 19:07:18,028 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | Library Import Error         | NameError library symbol         | is not defined
+2025-08-04 19:07:24,636 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:07:31,809 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 19:07:38,856 | qwen2.5-coder:14b_d266_psg_batch|8caf_psg        | Python Runtime Error         | ValueError general               | valueerror

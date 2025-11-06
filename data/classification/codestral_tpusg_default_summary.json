@@ -1,11 +1,95 @@
 {
+  "Library Import Error": {
+    "count": 83,
+    "extended": {
+      "Missing Import": {
+        "count": 72,
+        "refined": {
+          "Module not found": 72
+        }
+      },
+      "Symbol Not Defined": {
+        "count": 11,
+        "refined": {
+          "NameError library symbol": 11
+        }
+      }
+    }
+  },
+  "Code Generation Error": {
+    "count": 63,
+    "extended": {
+      "Generated Script Issues": {
+        "count": 63,
+        "refined": {
+          "Generated script incomplete/invalid": 63
+        }
+      }
+    }
+  },
   "Unclassified": {
-    "count": 250,
+    "count": 43,
     "extended": {
       "Unclassified": {
-        "count": 250,
+        "count": 43,
         "refined": {
-          "Unclassified": 250
+          "Unclassified": 43
+        }
+      }
+    }
+  },
+  "Filesystem Error": {
+    "count": 21,
+    "extended": {
+      "Missing Path": {
+        "count": 21,
+        "refined": {
+          "Missing file or directory": 21
+        }
+      }
+    }
+  },
+  "Python Runtime Error": {
+    "count": 30,
+    "extended": {
+      "Indexing Error": {
+        "count": 6,
+        "refined": {
+          "Axis or index out of bounds": 6
+        }
+      },
+      "Value Consistency": {
+        "count": 10,
+        "refined": {
+          "ValueError general": 10
+        }
+      },
+      "Type Handling": {
+        "count": 14,
+        "refined": {
+          "TypeError general": 14
+        }
+      }
+    }
+  },
+  "TensorFlow Lite Error": {
+    "count": 4,
+    "extended": {
+      "Tensor Type Mismatch": {
+        "count": 4,
+        "refined": {
+          "Input tensor dtype mismatch": 4
+        }
+      }
+    }
+  },
+  "Library API Error": {
+    "count": 6,
+    "extended": {
+      "Attribute Missing": {
+        "count": 6,
+        "refined": {
+          "Library attribute unavailable": 6
         }
       }
     }

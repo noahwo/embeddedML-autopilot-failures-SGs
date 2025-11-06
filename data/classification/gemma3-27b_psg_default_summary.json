@@ -1,11 +1,22 @@
 {
   "Unclassified": {
-    "count": 119,
+    "count": 45,
     "extended": {
       "Unclassified": {
-        "count": 119,
+        "count": 45,
         "refined": {
-          "Unclassified": 119
+          "Unclassified": 45
+        }
+      }
+    }
+  },
+  "Hardware Inference Error": {
+    "count": 55,
+    "extended": {
+      "OpenCV DNN Failure": {
+        "count": 55,
+        "refined": {
+          "OpenCV DNN inference error": 55
         }
       }
     }
@@ -17,6 +28,39 @@
         "count": 1,
         "refined": {
           "Backend connection lost": 1
+        }
+      }
+    }
+  },
+  "TensorFlow Lite Error": {
+    "count": 9,
+    "extended": {
+      "Tensor Type Mismatch": {
+        "count": 9,
+        "refined": {
+          "Input tensor dtype mismatch": 9
+        }
+      }
+    }
+  },
+  "Python Runtime Error": {
+    "count": 9,
+    "extended": {
+      "Value Consistency": {
+        "count": 9,
+        "refined": {
+          "ValueError general": 9
+        }
+      }
+    }
+  },
+  "Library Import Error": {
+    "count": 1,
+    "extended": {
+      "Symbol Not Defined": {
+        "count": 1,
+        "refined": {
+          "NameError library symbol": 1
         }
       }
     }

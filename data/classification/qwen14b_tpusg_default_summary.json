@@ -10,13 +10,74 @@
       }
     }
   },
+  "Python Runtime Error": {
+    "count": 9,
+    "extended": {
+      "Type Handling": {
+        "count": 3,
+        "refined": {
+          "TypeError general": 3
+        }
+      },
+      "Value Consistency": {
+        "count": 6,
+        "refined": {
+          "ValueError general": 6
+        }
+      }
+    }
+  },
   "Unclassified": {
-    "count": 29,
+    "count": 10,
     "extended": {
       "Unclassified": {
-        "count": 29,
+        "count": 10,
         "refined": {
-          "Unclassified": 29
+          "Unclassified": 10
+        }
+      }
+    }
+  },
+  "Hardware Inference Error": {
+    "count": 2,
+    "extended": {
+      "OpenCV Capture Failure": {
+        "count": 2,
+        "refined": {
+          "Video device unavailable": 2
+        }
+      }
+    }
+  },
+  "TensorFlow Lite Error": {
+    "count": 4,
+    "extended": {
+      "Tensor Type Mismatch": {
+        "count": 4,
+        "refined": {
+          "Input tensor dtype mismatch": 4
+        }
+      }
+    }
+  },
+  "Code Generation Error": {
+    "count": 1,
+    "extended": {
+      "Generated Script Issues": {
+        "count": 1,
+        "refined": {
+          "Generated script incomplete/invalid": 1
+        }
+      }
+    }
+  },
+  "Library Import Error": {
+    "count": 3,
+    "extended": {
+      "Symbol Not Defined": {
+        "count": 3,
+        "refined": {
+          "NameError library symbol": 3
         }
       }
     }

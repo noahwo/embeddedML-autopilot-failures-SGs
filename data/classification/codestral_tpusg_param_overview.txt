@@ -145,143 +145,143 @@ timestamp               | trace                                            | met
 2025-08-05 16:58:00,747 | codestral_3adb_tpusg_batch|5dfa_tpusg            | Backend/Infrastructure Error | Backend connection lost          | connectionerror
 2025-08-05 16:58:05,955 | codestral_3adb_tpusg_batch|5dfa_tpusg            | Backend/Infrastructure Error | Backend connection lost          | connectionerror
 2025-08-05 16:58:11,251 | codestral_3adb_tpusg_batch|5dfa_tpusg            | Backend/Infrastructure Error | Backend connection lost          | connectionerror
-2025-08-05 16:58:23,784 | codestral_3adb_tpusg_batch|47ec_tpusg            | —                            | —                                | 
-2025-08-05 16:59:40,843 | codestral_3adb_tpusg_batch|47ec_tpusg            | —                            | —                                | 
-2025-08-05 16:59:46,692 | codestral_3adb_tpusg_batch|47ec_tpusg            | —                            | —                                | 
-2025-08-05 17:00:18,776 | codestral_3adb_tpusg_batch|47ec_tpusg            | —                            | —                                | 
-2025-08-05 17:00:47,931 | codestral_3adb_tpusg_batch|47ec_tpusg            | —                            | —                                | 
-2025-08-13 02:14:34,719 | codestral_e6d3_tpusg_batch|f470_tpusg            | —                            | —                                | 
-2025-08-13 02:15:21,182 | codestral_e6d3_tpusg_batch|f470_tpusg            | —                            | —                                | 
-2025-08-13 02:15:42,233 | codestral_e6d3_tpusg_batch|f470_tpusg            | —                            | —                                | 
-2025-08-13 02:16:03,981 | codestral_e6d3_tpusg_batch|f470_tpusg            | —                            | —                                | 
-2025-08-13 02:16:26,410 | codestral_e6d3_tpusg_batch|f470_tpusg            | —                            | —                                | 
-2025-08-13 02:16:38,325 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | —                            | —                                | 
-2025-08-13 02:17:05,441 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | —                            | —                                | 
-2025-08-13 02:17:09,910 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | —                            | —                                | 
-2025-08-13 02:17:17,094 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | —                            | —                                | 
-2025-08-13 02:17:24,283 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | —                            | —                                | 
-2025-08-13 02:17:37,849 | codestral_e6d3_tpusg_batch|f0d2_tpusg            | —                            | —                                | 
-2025-08-13 02:18:05,041 | codestral_e6d3_tpusg_batch|f0d2_tpusg            | —                            | —                                | 
-2025-08-13 02:18:25,984 | codestral_e6d3_tpusg_batch|f0d2_tpusg            | —                            | —                                | 
-2025-08-13 02:18:31,653 | codestral_e6d3_tpusg_batch|f0d2_tpusg            | —                            | —                                | 
+2025-08-05 16:58:23,784 | codestral_3adb_tpusg_batch|47ec_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-05 16:59:40,843 | codestral_3adb_tpusg_batch|47ec_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-05 16:59:46,692 | codestral_3adb_tpusg_batch|47ec_tpusg            | Library API Error            | Library attribute unavailable    | has no attribute
+2025-08-05 17:00:18,776 | codestral_3adb_tpusg_batch|47ec_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-05 17:00:47,931 | codestral_3adb_tpusg_batch|47ec_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:14:34,719 | codestral_e6d3_tpusg_batch|f470_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:15:21,182 | codestral_e6d3_tpusg_batch|f470_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:15:42,233 | codestral_e6d3_tpusg_batch|f470_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:16:03,981 | codestral_e6d3_tpusg_batch|f470_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:16:26,410 | codestral_e6d3_tpusg_batch|f470_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:16:38,325 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:17:05,441 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:17:09,910 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:17:17,094 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:17:24,283 | codestral_e6d3_tpusg_batch|eaa9_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:17:37,849 | codestral_e6d3_tpusg_batch|f0d2_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:18:05,041 | codestral_e6d3_tpusg_batch|f0d2_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:18:25,984 | codestral_e6d3_tpusg_batch|f0d2_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:18:31,653 | codestral_e6d3_tpusg_batch|f0d2_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
 2025-08-13 02:18:59,409 | codestral_e6d3_tpusg_batch|f0d2_tpusg            | —                            | —                                | 
-2025-08-13 02:19:32,437 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | —                            | —                                | 
-2025-08-13 02:19:59,851 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | —                            | —                                | 
-2025-08-13 02:20:04,275 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | —                            | —                                | 
-2025-08-13 02:20:11,487 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | —                            | —                                | 
-2025-08-13 02:20:18,663 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | —                            | —                                | 
-2025-08-13 02:20:32,981 | codestral_e6d3_tpusg_batch|2c16_tpusg            | —                            | —                                | 
-2025-08-13 02:21:00,021 | codestral_e6d3_tpusg_batch|2c16_tpusg            | —                            | —                                | 
-2025-08-13 02:21:25,174 | codestral_e6d3_tpusg_batch|2c16_tpusg            | —                            | —                                | 
-2025-08-13 02:21:49,083 | codestral_e6d3_tpusg_batch|2c16_tpusg            | —                            | —                                | 
-2025-08-13 02:22:12,121 | codestral_e6d3_tpusg_batch|2c16_tpusg            | —                            | —                                | 
-2025-08-13 02:22:22,981 | codestral_e6d3_tpusg_batch|44ce_tpusg            | —                            | —                                | 
-2025-08-13 02:22:49,916 | codestral_e6d3_tpusg_batch|44ce_tpusg            | —                            | —                                | 
-2025-08-13 02:23:11,069 | codestral_e6d3_tpusg_batch|44ce_tpusg            | —                            | —                                | 
-2025-08-13 02:23:36,867 | codestral_e6d3_tpusg_batch|44ce_tpusg            | —                            | —                                | 
-2025-08-13 02:24:01,806 | codestral_e6d3_tpusg_batch|44ce_tpusg            | —                            | —                                | 
-2025-08-13 02:24:32,891 | codestral_e6d3_tpusg_batch|9939_tpusg            | —                            | —                                | 
-2025-08-13 02:24:59,614 | codestral_e6d3_tpusg_batch|9939_tpusg            | —                            | —                                | 
-2025-08-13 02:25:07,585 | codestral_e6d3_tpusg_batch|9939_tpusg            | —                            | —                                | 
-2025-08-13 02:25:36,390 | codestral_e6d3_tpusg_batch|9939_tpusg            | —                            | —                                | 
-2025-08-13 02:26:05,285 | codestral_e6d3_tpusg_batch|9939_tpusg            | —                            | —                                | 
-2025-08-13 02:26:37,139 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | —                            | —                                | 
-2025-08-13 02:27:04,015 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | —                            | —                                | 
-2025-08-13 02:27:23,613 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | —                            | —                                | 
-2025-08-13 02:27:47,698 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | —                            | —                                | 
-2025-08-13 02:28:09,932 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | —                            | —                                | 
-2025-08-13 02:28:40,716 | codestral_e6d3_tpusg_batch|1dca_tpusg            | —                            | —                                | 
-2025-08-13 02:29:07,994 | codestral_e6d3_tpusg_batch|1dca_tpusg            | —                            | —                                | 
-2025-08-13 02:29:37,191 | codestral_e6d3_tpusg_batch|1dca_tpusg            | —                            | —                                | 
-2025-08-13 02:30:06,865 | codestral_e6d3_tpusg_batch|1dca_tpusg            | —                            | —                                | 
-2025-08-13 02:30:10,436 | codestral_e6d3_tpusg_batch|1dca_tpusg            | —                            | —                                | 
-2025-08-13 02:30:22,273 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | —                            | —                                | 
-2025-08-13 02:30:49,286 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | —                            | —                                | 
-2025-08-13 02:30:54,545 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | —                            | —                                | 
-2025-08-13 02:31:25,651 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | —                            | —                                | 
-2025-08-13 02:31:55,211 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | —                            | —                                | 
-2025-08-13 02:32:22,415 | codestral_e6d3_tpusg_batch|9586_tpusg            | —                            | —                                | 
-2025-08-13 02:32:49,381 | codestral_e6d3_tpusg_batch|9586_tpusg            | —                            | —                                | 
-2025-08-13 02:32:53,148 | codestral_e6d3_tpusg_batch|9586_tpusg            | —                            | —                                | 
-2025-08-13 02:33:13,728 | codestral_e6d3_tpusg_batch|9586_tpusg            | —                            | —                                | 
+2025-08-13 02:19:32,437 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:19:59,851 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:20:04,275 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:20:11,487 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:20:18,663 | codestral_e6d3_tpusg_batch|2fb2_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:20:32,981 | codestral_e6d3_tpusg_batch|2c16_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:21:00,021 | codestral_e6d3_tpusg_batch|2c16_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:21:25,174 | codestral_e6d3_tpusg_batch|2c16_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:21:49,083 | codestral_e6d3_tpusg_batch|2c16_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:22:12,121 | codestral_e6d3_tpusg_batch|2c16_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:22:22,981 | codestral_e6d3_tpusg_batch|44ce_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:22:49,916 | codestral_e6d3_tpusg_batch|44ce_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:23:11,069 | codestral_e6d3_tpusg_batch|44ce_tpusg            | Python Runtime Error         | TypeError general                | typeerror
+2025-08-13 02:23:36,867 | codestral_e6d3_tpusg_batch|44ce_tpusg            | Python Runtime Error         | TypeError general                | typeerror
+2025-08-13 02:24:01,806 | codestral_e6d3_tpusg_batch|44ce_tpusg            | Python Runtime Error         | TypeError general                | typeerror
+2025-08-13 02:24:32,891 | codestral_e6d3_tpusg_batch|9939_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:24:59,614 | codestral_e6d3_tpusg_batch|9939_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:25:07,585 | codestral_e6d3_tpusg_batch|9939_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:25:36,390 | codestral_e6d3_tpusg_batch|9939_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:26:05,285 | codestral_e6d3_tpusg_batch|9939_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:26:37,139 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:27:04,015 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:27:23,613 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:27:47,698 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | Python Runtime Error         | TypeError general                | typeerror
+2025-08-13 02:28:09,932 | codestral_e6d3_tpusg_batch|4ef9_tpusg            | Python Runtime Error         | TypeError general                | typeerror
+2025-08-13 02:28:40,716 | codestral_e6d3_tpusg_batch|1dca_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:29:07,994 | codestral_e6d3_tpusg_batch|1dca_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:29:37,191 | codestral_e6d3_tpusg_batch|1dca_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:30:06,865 | codestral_e6d3_tpusg_batch|1dca_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:30:10,436 | codestral_e6d3_tpusg_batch|1dca_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:30:22,273 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:30:49,286 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:30:54,545 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 02:31:25,651 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:31:55,211 | codestral_e6d3_tpusg_batch|a6f0_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:32:22,415 | codestral_e6d3_tpusg_batch|9586_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:32:49,381 | codestral_e6d3_tpusg_batch|9586_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:32:53,148 | codestral_e6d3_tpusg_batch|9586_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:33:13,728 | codestral_e6d3_tpusg_batch|9586_tpusg            | Python Runtime Error         | ValueError general               | valueerror
 2025-08-13 02:33:35,938 | codestral_e6d3_tpusg_batch|9586_tpusg            | —                            | —                                | 
-2025-08-13 02:34:03,049 | codestral_e6d3_tpusg_batch|eff1_tpusg            | —                            | —                                | 
-2025-08-13 02:34:29,853 | codestral_e6d3_tpusg_batch|eff1_tpusg            | —                            | —                                | 
+2025-08-13 02:34:03,049 | codestral_e6d3_tpusg_batch|eff1_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:34:29,853 | codestral_e6d3_tpusg_batch|eff1_tpusg            | Library Import Error         | NameError library symbol         | is not defined
 2025-08-13 02:34:58,736 | codestral_e6d3_tpusg_batch|eff1_tpusg            | —                            | —                                | 
-2025-08-13 02:36:20,459 | codestral_e6d3_tpusg_batch|4865_tpusg            | —                            | —                                | 
-2025-08-13 02:36:47,427 | codestral_e6d3_tpusg_batch|4865_tpusg            | —                            | —                                | 
-2025-08-13 02:36:52,180 | codestral_e6d3_tpusg_batch|4865_tpusg            | —                            | —                                | 
-2025-08-13 02:36:56,933 | codestral_e6d3_tpusg_batch|4865_tpusg            | —                            | —                                | 
-2025-08-13 02:37:01,684 | codestral_e6d3_tpusg_batch|4865_tpusg            | —                            | —                                | 
-2025-08-13 02:37:13,130 | codestral_e6d3_tpusg_batch|ea5f_tpusg            | —                            | —                                | 
-2025-08-13 02:37:39,857 | codestral_e6d3_tpusg_batch|ea5f_tpusg            | —                            | —                                | 
-2025-08-13 02:38:12,546 | codestral_e6d3_tpusg_batch|ea5f_tpusg            | —                            | —                                | 
+2025-08-13 02:36:20,459 | codestral_e6d3_tpusg_batch|4865_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:36:47,427 | codestral_e6d3_tpusg_batch|4865_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:36:52,180 | codestral_e6d3_tpusg_batch|4865_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:36:56,933 | codestral_e6d3_tpusg_batch|4865_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:37:01,684 | codestral_e6d3_tpusg_batch|4865_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:37:13,130 | codestral_e6d3_tpusg_batch|ea5f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:37:39,857 | codestral_e6d3_tpusg_batch|ea5f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:38:12,546 | codestral_e6d3_tpusg_batch|ea5f_tpusg            | Library Import Error         | NameError library symbol         | is not defined
 2025-08-13 02:38:36,673 | codestral_e6d3_tpusg_batch|ea5f_tpusg            | —                            | —                                | 
-2025-08-13 02:39:53,714 | codestral_e6d3_tpusg_batch|7b24_tpusg            | —                            | —                                | 
-2025-08-13 02:40:20,523 | codestral_e6d3_tpusg_batch|7b24_tpusg            | —                            | —                                | 
-2025-08-13 02:40:24,506 | codestral_e6d3_tpusg_batch|7b24_tpusg            | —                            | —                                | 
-2025-08-13 02:40:46,796 | codestral_e6d3_tpusg_batch|7b24_tpusg            | —                            | —                                | 
-2025-08-13 02:41:13,590 | codestral_e6d3_tpusg_batch|7b24_tpusg            | —                            | —                                | 
-2025-08-13 02:41:27,283 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | —                            | —                                | 
-2025-08-13 02:41:54,634 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | —                            | —                                | 
-2025-08-13 02:42:02,592 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | —                            | —                                | 
-2025-08-13 02:42:32,419 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | —                            | —                                | 
-2025-08-13 02:43:01,520 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | —                            | —                                | 
-2025-08-13 02:43:12,951 | codestral_e6d3_tpusg_batch|ac20_tpusg            | —                            | —                                | 
-2025-08-13 02:43:39,875 | codestral_e6d3_tpusg_batch|ac20_tpusg            | —                            | —                                | 
-2025-08-13 02:43:44,527 | codestral_e6d3_tpusg_batch|ac20_tpusg            | —                            | —                                | 
-2025-08-13 02:44:07,570 | codestral_e6d3_tpusg_batch|ac20_tpusg            | —                            | —                                | 
-2025-08-13 02:44:28,877 | codestral_e6d3_tpusg_batch|ac20_tpusg            | —                            | —                                | 
-2025-08-13 02:44:55,864 | codestral_e6d3_tpusg_batch|1fde_tpusg            | —                            | —                                | 
-2025-08-13 02:45:22,881 | codestral_e6d3_tpusg_batch|1fde_tpusg            | —                            | —                                | 
-2025-08-13 02:45:25,661 | codestral_e6d3_tpusg_batch|1fde_tpusg            | —                            | —                                | 
-2025-08-13 02:45:52,843 | codestral_e6d3_tpusg_batch|1fde_tpusg            | —                            | —                                | 
-2025-08-13 02:46:17,143 | codestral_e6d3_tpusg_batch|1fde_tpusg            | —                            | —                                | 
-2025-08-13 02:46:49,461 | codestral_e6d3_tpusg_batch|1c1f_tpusg            | —                            | —                                | 
-2025-08-13 02:47:16,428 | codestral_e6d3_tpusg_batch|1c1f_tpusg            | —                            | —                                | 
-2025-08-13 02:47:37,322 | codestral_e6d3_tpusg_batch|1c1f_tpusg            | —                            | —                                | 
-2025-08-13 02:49:14,504 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | —                            | —                                | 
-2025-08-13 02:49:41,561 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | —                            | —                                | 
-2025-08-13 02:49:46,818 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | —                            | —                                | 
-2025-08-13 02:50:13,459 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | —                            | —                                | 
-2025-08-13 02:50:39,496 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | —                            | —                                | 
-2025-08-13 02:51:13,327 | codestral_e6d3_tpusg_batch|d1b7_tpusg            | —                            | —                                | 
-2025-08-13 02:51:40,158 | codestral_e6d3_tpusg_batch|d1b7_tpusg            | —                            | —                                | 
-2025-08-13 02:53:17,266 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | —                            | —                                | 
-2025-08-13 02:53:44,265 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | —                            | —                                | 
-2025-08-13 02:54:13,339 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | —                            | —                                | 
-2025-08-13 02:54:41,979 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | —                            | —                                | 
-2025-08-13 02:55:11,699 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | —                            | —                                | 
-2025-08-13 02:55:41,206 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | —                            | —                                | 
-2025-08-13 02:56:08,290 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | —                            | —                                | 
-2025-08-13 02:56:29,658 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | —                            | —                                | 
-2025-08-13 02:56:49,474 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | —                            | —                                | 
-2025-08-13 02:57:11,328 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | —                            | —                                | 
-2025-08-13 02:57:32,799 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | —                            | —                                | 
-2025-08-13 02:57:59,652 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | —                            | —                                | 
-2025-08-13 02:58:03,261 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | —                            | —                                | 
-2025-08-13 02:58:10,483 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | —                            | —                                | 
-2025-08-13 02:58:17,702 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | —                            | —                                | 
-2025-08-13 02:58:31,348 | codestral_e6d3_tpusg_batch|77f0_tpusg            | —                            | —                                | 
-2025-08-13 02:58:58,350 | codestral_e6d3_tpusg_batch|77f0_tpusg            | —                            | —                                | 
-2025-08-13 02:59:03,020 | codestral_e6d3_tpusg_batch|77f0_tpusg            | —                            | —                                | 
-2025-08-13 02:59:26,883 | codestral_e6d3_tpusg_batch|77f0_tpusg            | —                            | —                                | 
-2025-08-13 02:59:50,825 | codestral_e6d3_tpusg_batch|77f0_tpusg            | —                            | —                                | 
-2025-08-13 03:00:22,072 | codestral_e6d3_tpusg_batch|b42f_tpusg            | —                            | —                                | 
-2025-08-13 03:00:49,042 | codestral_e6d3_tpusg_batch|b42f_tpusg            | —                            | —                                | 
-2025-08-13 03:01:09,048 | codestral_e6d3_tpusg_batch|b42f_tpusg            | —                            | —                                | 
-2025-08-13 03:01:30,652 | codestral_e6d3_tpusg_batch|b42f_tpusg            | —                            | —                                | 
-2025-08-13 03:01:50,532 | codestral_e6d3_tpusg_batch|b42f_tpusg            | —                            | —                                | 
-2025-08-13 03:02:18,715 | codestral_e6d3_tpusg_batch|1979_tpusg            | —                            | —                                | 
-2025-08-13 03:02:45,860 | codestral_e6d3_tpusg_batch|1979_tpusg            | —                            | —                                | 
-2025-08-13 03:02:50,522 | codestral_e6d3_tpusg_batch|1979_tpusg            | —                            | —                                | 
-2025-08-13 03:02:57,709 | codestral_e6d3_tpusg_batch|1979_tpusg            | —                            | —                                | 
-2025-08-13 03:03:04,921 | codestral_e6d3_tpusg_batch|1979_tpusg            | —                            | —                                | 
-2025-08-13 03:03:19,159 | codestral_e6d3_tpusg_batch|3a97_tpusg            | —                            | —                                | 
-2025-08-13 03:03:46,133 | codestral_e6d3_tpusg_batch|3a97_tpusg            | —                            | —                                | 
-2025-08-13 03:04:10,980 | codestral_e6d3_tpusg_batch|3a97_tpusg            | —                            | —                                | 
-2025-08-13 03:05:49,853 | codestral_e6d3_tpusg_batch|e6c6_tpusg            | —                            | —                                | 
-2025-08-13 03:06:17,124 | codestral_e6d3_tpusg_batch|e6c6_tpusg            | —                            | —                                | 
+2025-08-13 02:39:53,714 | codestral_e6d3_tpusg_batch|7b24_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:40:20,523 | codestral_e6d3_tpusg_batch|7b24_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:40:24,506 | codestral_e6d3_tpusg_batch|7b24_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:40:46,796 | codestral_e6d3_tpusg_batch|7b24_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:41:13,590 | codestral_e6d3_tpusg_batch|7b24_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:41:27,283 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:41:54,634 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:42:02,592 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:42:32,419 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:43:01,520 | codestral_e6d3_tpusg_batch|dc7b_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:43:12,951 | codestral_e6d3_tpusg_batch|ac20_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:43:39,875 | codestral_e6d3_tpusg_batch|ac20_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:43:44,527 | codestral_e6d3_tpusg_batch|ac20_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:44:07,570 | codestral_e6d3_tpusg_batch|ac20_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:44:28,877 | codestral_e6d3_tpusg_batch|ac20_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:44:55,864 | codestral_e6d3_tpusg_batch|1fde_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:45:22,881 | codestral_e6d3_tpusg_batch|1fde_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:45:25,661 | codestral_e6d3_tpusg_batch|1fde_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:45:52,843 | codestral_e6d3_tpusg_batch|1fde_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:46:17,143 | codestral_e6d3_tpusg_batch|1fde_tpusg            | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 02:46:49,461 | codestral_e6d3_tpusg_batch|1c1f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:47:16,428 | codestral_e6d3_tpusg_batch|1c1f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:47:37,322 | codestral_e6d3_tpusg_batch|1c1f_tpusg            | Python Runtime Error         | TypeError general                | typeerror
+2025-08-13 02:49:14,504 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:49:41,561 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:49:46,818 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 02:50:13,459 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 02:50:39,496 | codestral_e6d3_tpusg_batch|a7d8_tpusg            | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 02:51:13,327 | codestral_e6d3_tpusg_batch|d1b7_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:51:40,158 | codestral_e6d3_tpusg_batch|d1b7_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:53:17,266 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:53:44,265 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:54:13,339 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:54:41,979 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:55:11,699 | codestral_e6d3_tpusg_batch|6cc9_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:55:41,206 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:56:08,290 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:56:29,658 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 02:56:49,474 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | Python Runtime Error         | TypeError general                | typeerror
+2025-08-13 02:57:11,328 | codestral_e6d3_tpusg_batch|7aa0_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:57:32,799 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:57:59,652 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:58:03,261 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:58:10,483 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:58:17,702 | codestral_e6d3_tpusg_batch|6dc1_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 02:58:31,348 | codestral_e6d3_tpusg_batch|77f0_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 02:58:58,350 | codestral_e6d3_tpusg_batch|77f0_tpusg            | Code Generation Error        | Generated script incomplete/invalid | not complete, generated script is not
+2025-08-13 02:59:03,020 | codestral_e6d3_tpusg_batch|77f0_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:59:26,883 | codestral_e6d3_tpusg_batch|77f0_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 02:59:50,825 | codestral_e6d3_tpusg_batch|77f0_tpusg            | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-08-13 03:00:22,072 | codestral_e6d3_tpusg_batch|b42f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:00:49,042 | codestral_e6d3_tpusg_batch|b42f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:01:09,048 | codestral_e6d3_tpusg_batch|b42f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:01:30,652 | codestral_e6d3_tpusg_batch|b42f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:01:50,532 | codestral_e6d3_tpusg_batch|b42f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:02:18,715 | codestral_e6d3_tpusg_batch|1979_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:02:45,860 | codestral_e6d3_tpusg_batch|1979_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 03:02:50,522 | codestral_e6d3_tpusg_batch|1979_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 03:02:57,709 | codestral_e6d3_tpusg_batch|1979_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 03:03:04,921 | codestral_e6d3_tpusg_batch|1979_tpusg            | Code Generation Error        | Generated script incomplete/invalid | valid code block
+2025-08-13 03:03:19,159 | codestral_e6d3_tpusg_batch|3a97_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:03:46,133 | codestral_e6d3_tpusg_batch|3a97_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:04:10,980 | codestral_e6d3_tpusg_batch|3a97_tpusg            | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 03:05:49,853 | codestral_e6d3_tpusg_batch|e6c6_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:06:17,124 | codestral_e6d3_tpusg_batch|e6c6_tpusg            | Library Import Error         | NameError library symbol         | is not defined
 2025-08-13 03:06:46,643 | codestral_e6d3_tpusg_batch|e6c6_tpusg            | —                            | —                                | 
-2025-08-13 03:08:04,477 | codestral_e6d3_tpusg_batch|604f_tpusg            | —                            | —                                | 
-2025-08-13 03:08:31,400 | codestral_e6d3_tpusg_batch|604f_tpusg            | —                            | —                                | 
+2025-08-13 03:08:04,477 | codestral_e6d3_tpusg_batch|604f_tpusg            | Library Import Error         | Module not found                 | no module named
+2025-08-13 03:08:31,400 | codestral_e6d3_tpusg_batch|604f_tpusg            | Library Import Error         | NameError library symbol         | is not defined

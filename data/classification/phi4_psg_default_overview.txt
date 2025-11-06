@@ -1,97 +1,97 @@
 timestamp               | trace                                            | meta                         | refined                          | keywords
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-2025-07-30 17:31:56,606 | phi4_85a9_psg_batch|c459_psg                     | —                            | —                                | 
-2025-07-30 17:32:15,092 | phi4_85a9_psg_batch|c459_psg                     | —                            | —                                | 
-2025-07-30 17:32:34,606 | phi4_85a9_psg_batch|c459_psg                     | —                            | —                                | 
-2025-07-30 17:33:51,132 | phi4_85a9_psg_batch|5956_psg                     | —                            | —                                | 
-2025-07-30 17:34:07,605 | phi4_85a9_psg_batch|5956_psg                     | —                            | —                                | 
-2025-07-30 17:37:42,207 | phi4_85a9_psg_batch|1c24_psg                     | —                            | —                                | 
-2025-07-30 17:37:57,476 | phi4_85a9_psg_batch|1c24_psg                     | —                            | —                                | 
-2025-07-30 17:38:37,703 | phi4_85a9_psg_batch|8b65_psg                     | —                            | —                                | 
-2025-07-30 17:38:54,816 | phi4_85a9_psg_batch|8b65_psg                     | —                            | —                                | 
+2025-07-30 17:31:56,606 | phi4_85a9_psg_batch|c459_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:32:15,092 | phi4_85a9_psg_batch|c459_psg                     | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 17:32:34,606 | phi4_85a9_psg_batch|c459_psg                     | Python Runtime Error         | Axis or index out of bounds      | out of bounds, axis , index 
+2025-07-30 17:33:51,132 | phi4_85a9_psg_batch|5956_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:34:07,605 | phi4_85a9_psg_batch|5956_psg                     | Library Import Error         | NameError library symbol         | is not defined
+2025-07-30 17:37:42,207 | phi4_85a9_psg_batch|1c24_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 17:37:57,476 | phi4_85a9_psg_batch|1c24_psg                     | Python Runtime Error         | TypeError general                | typeerror
+2025-07-30 17:38:37,703 | phi4_85a9_psg_batch|8b65_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 17:38:54,816 | phi4_85a9_psg_batch|8b65_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-07-30 17:39:14,252 | phi4_85a9_psg_batch|8b65_psg                     | —                            | —                                | 
-2025-07-30 17:39:29,755 | phi4_85a9_psg_batch|8b65_psg                     | —                            | —                                | 
-2025-07-30 17:39:46,596 | phi4_85a9_psg_batch|8b65_psg                     | —                            | —                                | 
-2025-07-30 17:40:09,222 | phi4_85a9_psg_batch|1212_psg                     | —                            | —                                | 
-2025-07-30 17:40:24,740 | phi4_85a9_psg_batch|1212_psg                     | —                            | —                                | 
-2025-07-30 17:40:43,649 | phi4_85a9_psg_batch|1212_psg                     | —                            | —                                | 
-2025-07-30 17:41:04,118 | phi4_85a9_psg_batch|1212_psg                     | —                            | —                                | 
+2025-07-30 17:39:29,755 | phi4_85a9_psg_batch|8b65_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 17:39:46,596 | phi4_85a9_psg_batch|8b65_psg                     | Python Runtime Error         | TypeError general                | typeerror
+2025-07-30 17:40:09,222 | phi4_85a9_psg_batch|1212_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:40:24,740 | phi4_85a9_psg_batch|1212_psg                     | Python Runtime Error         | Axis or index out of bounds      | index 
+2025-07-30 17:40:43,649 | phi4_85a9_psg_batch|1212_psg                     | Python Runtime Error         | TypeError general                | typeerror
+2025-07-30 17:41:04,118 | phi4_85a9_psg_batch|1212_psg                     | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
 2025-07-30 17:41:18,444 | phi4_85a9_psg_batch|1212_psg                     | —                            | —                                | 
-2025-07-30 17:41:39,738 | phi4_85a9_psg_batch|5074_psg                     | —                            | —                                | 
-2025-07-30 17:41:52,462 | phi4_85a9_psg_batch|5074_psg                     | —                            | —                                | 
-2025-07-30 17:42:07,936 | phi4_85a9_psg_batch|5074_psg                     | —                            | —                                | 
+2025-07-30 17:41:39,738 | phi4_85a9_psg_batch|5074_psg                     | Library API Error            | Library attribute unavailable    | has no attribute
+2025-07-30 17:41:52,462 | phi4_85a9_psg_batch|5074_psg                     | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 17:42:07,936 | phi4_85a9_psg_batch|5074_psg                     | Hardware Inference Error     | Video device unavailable         | opencv:
 2025-07-30 17:42:25,172 | phi4_85a9_psg_batch|5074_psg                     | —                            | —                                | 
-2025-07-30 17:43:03,257 | phi4_85a9_psg_batch|151c_psg                     | —                            | —                                | 
+2025-07-30 17:43:03,257 | phi4_85a9_psg_batch|151c_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-07-30 17:43:21,750 | phi4_85a9_psg_batch|151c_psg                     | —                            | —                                | 
-2025-07-30 17:43:37,216 | phi4_85a9_psg_batch|151c_psg                     | —                            | —                                | 
-2025-07-30 17:43:53,466 | phi4_85a9_psg_batch|151c_psg                     | —                            | —                                | 
-2025-07-30 17:44:12,985 | phi4_85a9_psg_batch|151c_psg                     | —                            | —                                | 
-2025-07-30 17:44:35,783 | phi4_85a9_psg_batch|f72b_psg                     | —                            | —                                | 
-2025-07-30 17:44:48,910 | phi4_85a9_psg_batch|f72b_psg                     | —                            | —                                | 
-2025-07-30 17:45:08,682 | phi4_85a9_psg_batch|f72b_psg                     | —                            | —                                | 
-2025-07-30 17:46:14,361 | phi4_85a9_psg_batch|0f23_psg                     | —                            | —                                | 
+2025-07-30 17:43:37,216 | phi4_85a9_psg_batch|151c_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:43:53,466 | phi4_85a9_psg_batch|151c_psg                     | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-07-30 17:44:12,985 | phi4_85a9_psg_batch|151c_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:44:35,783 | phi4_85a9_psg_batch|f72b_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 17:44:48,910 | phi4_85a9_psg_batch|f72b_psg                     | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 17:45:08,682 | phi4_85a9_psg_batch|f72b_psg                     | Hardware Inference Error     | Video device unavailable         | opencv:
+2025-07-30 17:46:14,361 | phi4_85a9_psg_batch|0f23_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
 2025-07-30 17:46:33,713 | phi4_85a9_psg_batch|0f23_psg                     | —                            | —                                | 
-2025-07-30 17:46:51,406 | phi4_85a9_psg_batch|0f23_psg                     | —                            | —                                | 
-2025-07-30 17:47:08,791 | phi4_85a9_psg_batch|0f23_psg                     | —                            | —                                | 
-2025-07-30 17:47:49,958 | phi4_85a9_psg_batch|e043_psg                     | —                            | —                                | 
-2025-07-30 17:48:30,142 | phi4_85a9_psg_batch|e043_psg                     | —                            | —                                | 
+2025-07-30 17:46:51,406 | phi4_85a9_psg_batch|0f23_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:47:08,791 | phi4_85a9_psg_batch|0f23_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-07-30 17:47:49,958 | phi4_85a9_psg_batch|e043_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:48:30,142 | phi4_85a9_psg_batch|e043_psg                     | Python Runtime Error         | TypeError general                | typeerror
 2025-07-30 17:48:46,407 | phi4_85a9_psg_batch|e043_psg                     | —                            | —                                | 
-2025-07-30 17:49:02,618 | phi4_85a9_psg_batch|e043_psg                     | —                            | —                                | 
-2025-07-30 17:49:52,532 | phi4_85a9_psg_batch|93c4_psg                     | —                            | —                                | 
-2025-07-30 17:50:09,275 | phi4_85a9_psg_batch|93c4_psg                     | —                            | —                                | 
-2025-07-30 17:50:27,172 | phi4_85a9_psg_batch|93c4_psg                     | —                            | —                                | 
-2025-07-30 17:50:45,185 | phi4_85a9_psg_batch|93c4_psg                     | —                            | —                                | 
-2025-07-30 17:51:02,532 | phi4_85a9_psg_batch|93c4_psg                     | —                            | —                                | 
-2025-07-30 17:51:23,140 | phi4_85a9_psg_batch|f27c_psg                     | —                            | —                                | 
-2025-07-30 17:51:37,224 | phi4_85a9_psg_batch|f27c_psg                     | —                            | —                                | 
-2025-07-30 17:52:19,643 | phi4_85a9_psg_batch|a0cf_psg                     | —                            | —                                | 
-2025-07-30 17:52:35,847 | phi4_85a9_psg_batch|a0cf_psg                     | —                            | —                                | 
-2025-07-30 17:52:52,502 | phi4_85a9_psg_batch|a0cf_psg                     | —                            | —                                | 
-2025-07-30 17:53:35,143 | phi4_85a9_psg_batch|8bd4_psg                     | —                            | —                                | 
-2025-07-30 17:53:49,702 | phi4_85a9_psg_batch|8bd4_psg                     | —                            | —                                | 
+2025-07-30 17:49:02,618 | phi4_85a9_psg_batch|e043_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:49:52,532 | phi4_85a9_psg_batch|93c4_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:50:09,275 | phi4_85a9_psg_batch|93c4_psg                     | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-07-30 17:50:27,172 | phi4_85a9_psg_batch|93c4_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-07-30 17:50:45,185 | phi4_85a9_psg_batch|93c4_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-07-30 17:51:02,532 | phi4_85a9_psg_batch|93c4_psg                     | Python Runtime Error         | TypeError general                | typeerror
+2025-07-30 17:51:23,140 | phi4_85a9_psg_batch|f27c_psg                     | Library API Error            | Library attribute unavailable    | has no attribute
+2025-07-30 17:51:37,224 | phi4_85a9_psg_batch|f27c_psg                     | Library Import Error         | NameError library symbol         | is not defined
+2025-07-30 17:52:19,643 | phi4_85a9_psg_batch|a0cf_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 17:52:35,847 | phi4_85a9_psg_batch|a0cf_psg                     | Library API Error            | Library attribute unavailable    | has no attribute
+2025-07-30 17:52:52,502 | phi4_85a9_psg_batch|a0cf_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:53:35,143 | phi4_85a9_psg_batch|8bd4_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:53:49,702 | phi4_85a9_psg_batch|8bd4_psg                     | Library Import Error         | NameError library symbol         | is not defined
 2025-07-30 17:54:12,084 | phi4_85a9_psg_batch|8bd4_psg                     | —                            | —                                | 
-2025-07-30 17:54:37,959 | phi4_85a9_psg_batch|8bd4_psg                     | —                            | —                                | 
-2025-07-30 17:54:54,801 | phi4_85a9_psg_batch|8bd4_psg                     | —                            | —                                | 
-2025-07-30 17:55:21,238 | phi4_85a9_psg_batch|455f_psg                     | —                            | —                                | 
-2025-07-30 17:55:41,455 | phi4_85a9_psg_batch|455f_psg                     | —                            | —                                | 
+2025-07-30 17:54:37,959 | phi4_85a9_psg_batch|8bd4_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
+2025-07-30 17:54:54,801 | phi4_85a9_psg_batch|8bd4_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 17:55:21,238 | phi4_85a9_psg_batch|455f_psg                     | Library API Error            | Library attribute unavailable    | has no attribute
+2025-07-30 17:55:41,455 | phi4_85a9_psg_batch|455f_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(
 2025-07-30 17:55:57,514 | phi4_85a9_psg_batch|455f_psg                     | —                            | —                                | 
-2025-07-30 17:56:16,280 | phi4_85a9_psg_batch|455f_psg                     | —                            | —                                | 
-2025-07-30 17:56:36,110 | phi4_85a9_psg_batch|455f_psg                     | —                            | —                                | 
-2025-07-30 17:57:55,975 | phi4_85a9_psg_batch|3286_psg                     | —                            | —                                | 
-2025-07-30 17:58:09,691 | phi4_85a9_psg_batch|3286_psg                     | —                            | —                                | 
-2025-07-30 17:58:31,476 | phi4_85a9_psg_batch|3286_psg                     | —                            | —                                | 
-2025-07-30 17:58:44,558 | phi4_85a9_psg_batch|3286_psg                     | —                            | —                                | 
-2025-07-30 17:59:02,325 | phi4_85a9_psg_batch|3286_psg                     | —                            | —                                | 
-2025-07-30 18:00:23,515 | phi4_85a9_psg_batch|ca7f_psg                     | —                            | —                                | 
-2025-07-30 18:00:38,519 | phi4_85a9_psg_batch|ca7f_psg                     | —                            | —                                | 
-2025-07-30 18:00:57,853 | phi4_85a9_psg_batch|ca7f_psg                     | —                            | —                                | 
-2025-07-30 18:01:18,909 | phi4_85a9_psg_batch|ca7f_psg                     | —                            | —                                | 
-2025-07-30 18:01:37,999 | phi4_85a9_psg_batch|ca7f_psg                     | —                            | —                                | 
-2025-07-30 18:02:01,021 | phi4_85a9_psg_batch|303e_psg                     | —                            | —                                | 
-2025-07-30 18:02:16,120 | phi4_85a9_psg_batch|303e_psg                     | —                            | —                                | 
-2025-07-30 18:02:33,076 | phi4_85a9_psg_batch|303e_psg                     | —                            | —                                | 
-2025-07-30 18:02:45,993 | phi4_85a9_psg_batch|303e_psg                     | —                            | —                                | 
-2025-07-30 18:03:03,224 | phi4_85a9_psg_batch|303e_psg                     | —                            | —                                | 
-2025-07-30 18:03:27,640 | phi4_85a9_psg_batch|7a05_psg                     | —                            | —                                | 
-2025-07-30 18:03:44,879 | phi4_85a9_psg_batch|7a05_psg                     | —                            | —                                | 
-2025-07-30 18:04:05,659 | phi4_85a9_psg_batch|7a05_psg                     | —                            | —                                | 
-2025-07-30 18:04:43,151 | phi4_85a9_psg_batch|1429_psg                     | —                            | —                                | 
-2025-07-30 18:04:57,593 | phi4_85a9_psg_batch|1429_psg                     | —                            | —                                | 
-2025-07-30 18:05:15,296 | phi4_85a9_psg_batch|1429_psg                     | —                            | —                                | 
+2025-07-30 17:56:16,280 | phi4_85a9_psg_batch|455f_psg                     | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 17:56:36,110 | phi4_85a9_psg_batch|455f_psg                     | Library Import Error         | Module not found                 | no module named
+2025-07-30 17:57:55,975 | phi4_85a9_psg_batch|3286_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 17:58:09,691 | phi4_85a9_psg_batch|3286_psg                     | Python Runtime Error         | TypeError general                | typeerror
+2025-07-30 17:58:31,476 | phi4_85a9_psg_batch|3286_psg                     | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-07-30 17:58:44,558 | phi4_85a9_psg_batch|3286_psg                     | Library Import Error         | NameError library symbol         | is not defined
+2025-07-30 17:59:02,325 | phi4_85a9_psg_batch|3286_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 18:00:23,515 | phi4_85a9_psg_batch|ca7f_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 18:00:38,519 | phi4_85a9_psg_batch|ca7f_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 18:00:57,853 | phi4_85a9_psg_batch|ca7f_psg                     | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-07-30 18:01:18,909 | phi4_85a9_psg_batch|ca7f_psg                     | Python Runtime Error         | Axis or index out of bounds      | out of bounds, axis , index 
+2025-07-30 18:01:37,999 | phi4_85a9_psg_batch|ca7f_psg                     | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 18:02:01,021 | phi4_85a9_psg_batch|303e_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 18:02:16,120 | phi4_85a9_psg_batch|303e_psg                     | Python Runtime Error         | TypeError general                | typeerror
+2025-07-30 18:02:33,076 | phi4_85a9_psg_batch|303e_psg                     | Python Runtime Error         | TypeError general                | typeerror
+2025-07-30 18:02:45,993 | phi4_85a9_psg_batch|303e_psg                     | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 18:03:03,224 | phi4_85a9_psg_batch|303e_psg                     | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 18:03:27,640 | phi4_85a9_psg_batch|7a05_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 18:03:44,879 | phi4_85a9_psg_batch|7a05_psg                     | Library API Error            | Library attribute unavailable    | has no attribute
+2025-07-30 18:04:05,659 | phi4_85a9_psg_batch|7a05_psg                     | Python Runtime Error         | TypeError general                | typeerror
+2025-07-30 18:04:43,151 | phi4_85a9_psg_batch|1429_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 18:04:57,593 | phi4_85a9_psg_batch|1429_psg                     | Python Runtime Error         | ValueError general               | valueerror
+2025-07-30 18:05:15,296 | phi4_85a9_psg_batch|1429_psg                     | Hardware Inference Error     | Video device unavailable         | opencv:
 2025-07-30 18:05:33,490 | phi4_85a9_psg_batch|1429_psg                     | —                            | —                                | 
 2025-07-30 18:05:53,964 | phi4_85a9_psg_batch|1429_psg                     | —                            | —                                | 
-2025-07-30 18:07:13,824 | phi4_85a9_psg_batch|8c80_psg                     | —                            | —                                | 
-2025-07-30 18:07:26,382 | phi4_85a9_psg_batch|8c80_psg                     | —                            | —                                | 
-2025-07-30 18:07:46,837 | phi4_85a9_psg_batch|8c80_psg                     | —                            | —                                | 
-2025-07-30 18:08:04,702 | phi4_85a9_psg_batch|8c80_psg                     | —                            | —                                | 
-2025-07-30 18:08:51,704 | phi4_85a9_psg_batch|f610_psg                     | —                            | —                                | 
-2025-07-30 18:09:09,231 | phi4_85a9_psg_batch|f610_psg                     | —                            | —                                | 
-2025-07-30 18:09:32,359 | phi4_85a9_psg_batch|f610_psg                     | —                            | —                                | 
-2025-07-30 18:09:54,400 | phi4_85a9_psg_batch|f610_psg                     | —                            | —                                | 
-2025-07-30 18:10:14,727 | phi4_85a9_psg_batch|f610_psg                     | —                            | —                                | 
+2025-07-30 18:07:13,824 | phi4_85a9_psg_batch|8c80_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 18:07:26,382 | phi4_85a9_psg_batch|8c80_psg                     | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-07-30 18:07:46,837 | phi4_85a9_psg_batch|8c80_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 18:08:04,702 | phi4_85a9_psg_batch|8c80_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 18:08:51,704 | phi4_85a9_psg_batch|f610_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 18:09:09,231 | phi4_85a9_psg_batch|f610_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-07-30 18:09:32,359 | phi4_85a9_psg_batch|f610_psg                     | Filesystem Error             | Missing file or directory        | no such file or directory, filenotfounderror
+2025-07-30 18:09:54,400 | phi4_85a9_psg_batch|f610_psg                     | Python Runtime Error         | TypeError general                | typeerror
+2025-07-30 18:10:14,727 | phi4_85a9_psg_batch|f610_psg                     | Python Runtime Error         | TypeError general                | typeerror
 2025-07-30 18:10:41,237 | phi4_85a9_psg_batch|c802_psg                     | —                            | —                                | 
-2025-07-30 18:11:28,752 | phi4_85a9_psg_batch|3d70_psg                     | —                            | —                                | 
-2025-07-30 18:11:45,698 | phi4_85a9_psg_batch|3d70_psg                     | —                            | —                                | 
-2025-07-30 18:12:04,494 | phi4_85a9_psg_batch|3d70_psg                     | —                            | —                                | 
-2025-07-30 18:12:24,963 | phi4_85a9_psg_batch|3d70_psg                     | —                            | —                                | 
+2025-07-30 18:11:28,752 | phi4_85a9_psg_batch|3d70_psg                     | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-07-30 18:11:45,698 | phi4_85a9_psg_batch|3d70_psg                     | Library Import Error         | NameError library symbol         | is not defined
+2025-07-30 18:12:04,494 | phi4_85a9_psg_batch|3d70_psg                     | Library Import Error         | NameError library symbol         | is not defined
+2025-07-30 18:12:24,963 | phi4_85a9_psg_batch|3d70_psg                     | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-07-30 18:12:43,791 | phi4_85a9_psg_batch|3d70_psg                     | —                            | —                                | 

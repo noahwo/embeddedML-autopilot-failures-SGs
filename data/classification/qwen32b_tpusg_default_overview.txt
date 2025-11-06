@@ -1,44 +1,44 @@
 timestamp               | trace                                            | meta                         | refined                          | keywords
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-2025-08-04 16:42:42,302 | qwen2.5-coder:32b_17ec_tpusg_batch|8cc2_tpusg    | —                            | —                                | 
-2025-08-04 16:44:40,817 | qwen2.5-coder:32b_17ec_tpusg_batch|6b1e_tpusg    | —                            | —                                | 
-2025-08-04 16:46:44,374 | qwen2.5-coder:32b_17ec_tpusg_batch|d788_tpusg    | —                            | —                                | 
-2025-08-04 16:50:07,481 | qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg    | —                            | —                                | 
-2025-08-04 16:50:39,413 | qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg    | —                            | —                                | 
-2025-08-04 16:54:11,042 | qwen2.5-coder:32b_17ec_tpusg_batch|efe7_tpusg    | —                            | —                                | 
-2025-08-04 16:58:58,175 | qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg    | —                            | —                                | 
-2025-08-04 16:59:31,289 | qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg    | —                            | —                                | 
-2025-08-04 17:01:36,771 | qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg    | —                            | —                                | 
-2025-08-04 17:02:07,800 | qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg    | —                            | —                                | 
-2025-08-04 17:02:43,744 | qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg    | —                            | —                                | 
-2025-08-04 17:03:21,931 | qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg    | —                            | —                                | 
-2025-08-04 17:05:30,398 | qwen2.5-coder:32b_17ec_tpusg_batch|a42e_tpusg    | —                            | —                                | 
-2025-08-04 17:08:49,375 | qwen2.5-coder:32b_17ec_tpusg_batch|011b_tpusg    | —                            | —                                | 
-2025-08-04 17:12:21,549 | qwen2.5-coder:32b_17ec_tpusg_batch|8705_tpusg    | —                            | —                                | 
-2025-08-04 17:15:36,944 | qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg    | —                            | —                                | 
-2025-08-04 17:16:10,126 | qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg    | —                            | —                                | 
-2025-08-04 17:18:21,524 | qwen2.5-coder:32b_17ec_tpusg_batch|8fa5_tpusg    | —                            | —                                | 
-2025-08-04 17:23:10,548 | qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg    | —                            | —                                | 
-2025-08-04 17:23:42,145 | qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg    | —                            | —                                | 
-2025-08-04 17:24:20,200 | qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg    | —                            | —                                | 
-2025-08-04 02:21:51,179 | qwen2.5-coder:32b_5f8b_tpusg_batch|eb6a_tpusg    | —                            | —                                | 
-2025-08-04 02:23:52,037 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | —                            | —                                | 
-2025-08-04 02:24:26,075 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | —                            | —                                | 
-2025-08-04 02:25:05,347 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | —                            | —                                | 
-2025-08-04 02:25:43,719 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | —                            | —                                | 
-2025-08-04 02:26:24,385 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | —                            | —                                | 
-2025-08-04 02:28:32,158 | qwen2.5-coder:32b_5f8b_tpusg_batch|174b_tpusg    | —                            | —                                | 
-2025-08-04 02:30:26,682 | qwen2.5-coder:32b_5f8b_tpusg_batch|b80d_tpusg    | —                            | —                                | 
-2025-08-04 02:32:21,243 | qwen2.5-coder:32b_5f8b_tpusg_batch|abc6_tpusg    | —                            | —                                | 
-2025-08-04 02:35:49,636 | qwen2.5-coder:32b_5f8b_tpusg_batch|fbb0_tpusg    | —                            | —                                | 
-2025-08-04 02:39:12,926 | qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg    | —                            | —                                | 
-2025-08-04 02:39:44,956 | qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg    | —                            | —                                | 
-2025-08-04 02:44:49,277 | qwen2.5-coder:32b_5f8b_tpusg_batch|09da_tpusg    | —                            | —                                | 
-2025-08-04 02:48:18,765 | qwen2.5-coder:32b_5f8b_tpusg_batch|632e_tpusg    | —                            | —                                | 
+2025-08-04 16:42:42,302 | qwen2.5-coder:32b_17ec_tpusg_batch|8cc2_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 16:44:40,817 | qwen2.5-coder:32b_17ec_tpusg_batch|6b1e_tpusg    | Library API Error            | Library attribute unavailable    | has no attribute
+2025-08-04 16:46:44,374 | qwen2.5-coder:32b_17ec_tpusg_batch|d788_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 16:50:07,481 | qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 16:50:39,413 | qwen2.5-coder:32b_17ec_tpusg_batch|0d3b_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 16:54:11,042 | qwen2.5-coder:32b_17ec_tpusg_batch|efe7_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 16:58:58,175 | qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 16:59:31,289 | qwen2.5-coder:32b_17ec_tpusg_batch|50fe_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 17:01:36,771 | qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 17:02:07,800 | qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 17:02:43,744 | qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 17:03:21,931 | qwen2.5-coder:32b_17ec_tpusg_batch|3a62_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 17:05:30,398 | qwen2.5-coder:32b_17ec_tpusg_batch|a42e_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 17:08:49,375 | qwen2.5-coder:32b_17ec_tpusg_batch|011b_tpusg    | Python Runtime Error         | Axis or index out of bounds      | out of bounds, axis , index 
+2025-08-04 17:12:21,549 | qwen2.5-coder:32b_17ec_tpusg_batch|8705_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 17:15:36,944 | qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 17:16:10,126 | qwen2.5-coder:32b_17ec_tpusg_batch|e38f_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 17:18:21,524 | qwen2.5-coder:32b_17ec_tpusg_batch|8fa5_tpusg    | Library API Error            | Library attribute unavailable    | has no attribute
+2025-08-04 17:23:10,548 | qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 17:23:42,145 | qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 17:24:20,200 | qwen2.5-coder:32b_17ec_tpusg_batch|ed97_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 02:21:51,179 | qwen2.5-coder:32b_5f8b_tpusg_batch|eb6a_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 02:23:52,037 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 02:24:26,075 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 02:25:05,347 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 02:25:43,719 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 02:26:24,385 | qwen2.5-coder:32b_5f8b_tpusg_batch|b307_tpusg    | Python Runtime Error         | TypeError general                | typeerror
+2025-08-04 02:28:32,158 | qwen2.5-coder:32b_5f8b_tpusg_batch|174b_tpusg    | Library API Error            | Library attribute unavailable    | has no attribute
+2025-08-04 02:30:26,682 | qwen2.5-coder:32b_5f8b_tpusg_batch|b80d_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 02:32:21,243 | qwen2.5-coder:32b_5f8b_tpusg_batch|abc6_tpusg    | Python Runtime Error         | Axis or index out of bounds      | out of bounds, axis , index 
+2025-08-04 02:35:49,636 | qwen2.5-coder:32b_5f8b_tpusg_batch|fbb0_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 02:39:12,926 | qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg    | Python Runtime Error         | Axis or index out of bounds      | out of bounds, axis , index 
+2025-08-04 02:39:44,956 | qwen2.5-coder:32b_5f8b_tpusg_batch|26f3_tpusg    | Python Runtime Error         | Axis or index out of bounds      | out of bounds, axis , index 
+2025-08-04 02:44:49,277 | qwen2.5-coder:32b_5f8b_tpusg_batch|09da_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 02:48:18,765 | qwen2.5-coder:32b_5f8b_tpusg_batch|632e_tpusg    | Library API Error            | Library attribute unavailable    | has no attribute
 2025-08-04 02:54:29,499 | qwen2.5-coder:32b_5f8b_tpusg_batch|38f5_tpusg    | —                            | —                                | 
-2025-08-04 02:56:27,152 | qwen2.5-coder:32b_5f8b_tpusg_batch|2047_tpusg    | —                            | —                                | 
-2025-08-04 02:57:46,844 | qwen2.5-coder:32b_5f8b_tpusg_batch|dbbd_tpusg    | —                            | —                                | 
-2025-08-04 03:05:17,176 | qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg    | —                            | —                                | 
-2025-08-04 03:05:48,427 | qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg    | —                            | —                                | 
-2025-08-04 03:06:28,171 | qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg    | —                            | —                                | 
-2025-08-04 03:10:04,870 | qwen2.5-coder:32b_5f8b_tpusg_batch|b306_tpusg    | —                            | —                                | 
+2025-08-04 02:56:27,152 | qwen2.5-coder:32b_5f8b_tpusg_batch|2047_tpusg    | Library API Error            | Library attribute unavailable    | has no attribute
+2025-08-04 02:57:46,844 | qwen2.5-coder:32b_5f8b_tpusg_batch|dbbd_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 03:05:17,176 | qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 03:05:48,427 | qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 03:06:28,171 | qwen2.5-coder:32b_5f8b_tpusg_batch|4bf7_tpusg    | Python Runtime Error         | ValueError general               | valueerror
+2025-08-04 03:10:04,870 | qwen2.5-coder:32b_5f8b_tpusg_batch|b306_tpusg    | Library API Error            | Library attribute unavailable    | has no attribute

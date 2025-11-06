@@ -10,13 +10,80 @@
       }
     }
   },
+  "Library Import Error": {
+    "count": 68,
+    "extended": {
+      "Missing Import": {
+        "count": 53,
+        "refined": {
+          "Module not found": 53
+        }
+      },
+      "Symbol Not Defined": {
+        "count": 15,
+        "refined": {
+          "NameError library symbol": 15
+        }
+      }
+    }
+  },
+  "Code Generation Error": {
+    "count": 40,
+    "extended": {
+      "Generated Script Issues": {
+        "count": 40,
+        "refined": {
+          "Generated script incomplete/invalid": 40
+        }
+      }
+    }
+  },
+  "Library API Error": {
+    "count": 1,
+    "extended": {
+      "Attribute Missing": {
+        "count": 1,
+        "refined": {
+          "Library attribute unavailable": 1
+        }
+      }
+    }
+  },
+  "Filesystem Error": {
+    "count": 13,
+    "extended": {
+      "Missing Path": {
+        "count": 13,
+        "refined": {
+          "Missing file or directory": 13
+        }
+      }
+    }
+  },
   "Unclassified": {
-    "count": 140,
+    "count": 5,
     "extended": {
       "Unclassified": {
-        "count": 140,
+        "count": 5,
         "refined": {
-          "Unclassified": 140
+          "Unclassified": 5
+        }
+      }
+    }
+  },
+  "Python Runtime Error": {
+    "count": 13,
+    "extended": {
+      "Type Handling": {
+        "count": 7,
+        "refined": {
+          "TypeError general": 7
+        }
+      },
+      "Value Consistency": {
+        "count": 6,
+        "refined": {
+          "ValueError general": 6
         }
       }
     }

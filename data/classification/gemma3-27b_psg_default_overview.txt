@@ -8,107 +8,107 @@ timestamp               | trace                                            | met
 2025-08-13 07:12:34,225 | gemma3:27b_04fd_psg_batch|9791_psg               | —                            | —                                | 
 2025-08-13 07:13:03,663 | gemma3:27b_04fd_psg_batch|9791_psg               | —                            | —                                | 
 2025-08-13 07:13:33,266 | gemma3:27b_04fd_psg_batch|9791_psg               | —                            | —                                | 
-2025-08-13 07:14:10,052 | gemma3:27b_04fd_psg_batch|1155_psg               | —                            | —                                | 
-2025-08-13 07:14:31,756 | gemma3:27b_04fd_psg_batch|1155_psg               | —                            | —                                | 
-2025-08-13 07:14:59,141 | gemma3:27b_04fd_psg_batch|1155_psg               | —                            | —                                | 
-2025-08-13 07:15:24,392 | gemma3:27b_04fd_psg_batch|1155_psg               | —                            | —                                | 
-2025-08-13 07:15:51,396 | gemma3:27b_04fd_psg_batch|1155_psg               | —                            | —                                | 
-2025-08-13 07:16:54,352 | gemma3:27b_04fd_psg_batch|7d4e_psg               | —                            | —                                | 
-2025-08-13 07:17:15,875 | gemma3:27b_04fd_psg_batch|7d4e_psg               | —                            | —                                | 
-2025-08-13 07:17:40,929 | gemma3:27b_04fd_psg_batch|7d4e_psg               | —                            | —                                | 
-2025-08-13 07:18:07,722 | gemma3:27b_04fd_psg_batch|7d4e_psg               | —                            | —                                | 
-2025-08-13 07:18:34,835 | gemma3:27b_04fd_psg_batch|7d4e_psg               | —                            | —                                | 
-2025-08-13 07:19:35,812 | gemma3:27b_04fd_psg_batch|fc20_psg               | —                            | —                                | 
-2025-08-13 07:19:58,350 | gemma3:27b_04fd_psg_batch|fc20_psg               | —                            | —                                | 
-2025-08-13 07:20:24,421 | gemma3:27b_04fd_psg_batch|fc20_psg               | —                            | —                                | 
+2025-08-13 07:14:10,052 | gemma3:27b_04fd_psg_batch|1155_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:14:31,756 | gemma3:27b_04fd_psg_batch|1155_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:14:59,141 | gemma3:27b_04fd_psg_batch|1155_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:15:24,392 | gemma3:27b_04fd_psg_batch|1155_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:15:51,396 | gemma3:27b_04fd_psg_batch|1155_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:16:54,352 | gemma3:27b_04fd_psg_batch|7d4e_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:17:15,875 | gemma3:27b_04fd_psg_batch|7d4e_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:17:40,929 | gemma3:27b_04fd_psg_batch|7d4e_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:18:07,722 | gemma3:27b_04fd_psg_batch|7d4e_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:18:34,835 | gemma3:27b_04fd_psg_batch|7d4e_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:19:35,812 | gemma3:27b_04fd_psg_batch|fc20_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:19:58,350 | gemma3:27b_04fd_psg_batch|fc20_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:20:24,421 | gemma3:27b_04fd_psg_batch|fc20_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
 2025-08-13 07:20:54,039 | gemma3:27b_04fd_psg_batch|fc20_psg               | Backend/Infrastructure Error | Backend connection lost          | connectionerror
-2025-08-13 07:21:20,366 | gemma3:27b_04fd_psg_batch|fc20_psg               | —                            | —                                | 
+2025-08-13 07:21:20,366 | gemma3:27b_04fd_psg_batch|fc20_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
 2025-08-13 07:22:27,637 | gemma3:27b_04fd_psg_batch|445e_psg               | —                            | —                                | 
 2025-08-13 07:22:49,108 | gemma3:27b_04fd_psg_batch|445e_psg               | —                            | —                                | 
 2025-08-13 07:23:15,157 | gemma3:27b_04fd_psg_batch|445e_psg               | —                            | —                                | 
 2025-08-13 07:23:45,473 | gemma3:27b_04fd_psg_batch|445e_psg               | —                            | —                                | 
 2025-08-13 07:24:12,860 | gemma3:27b_04fd_psg_batch|445e_psg               | —                            | —                                | 
-2025-08-13 07:24:44,386 | gemma3:27b_04fd_psg_batch|8c2a_psg               | —                            | —                                | 
-2025-08-13 07:25:05,711 | gemma3:27b_04fd_psg_batch|8c2a_psg               | —                            | —                                | 
-2025-08-13 07:25:35,197 | gemma3:27b_04fd_psg_batch|8c2a_psg               | —                            | —                                | 
-2025-08-13 07:26:02,763 | gemma3:27b_04fd_psg_batch|8c2a_psg               | —                            | —                                | 
-2025-08-13 07:26:28,708 | gemma3:27b_04fd_psg_batch|8c2a_psg               | —                            | —                                | 
-2025-08-13 07:26:59,374 | gemma3:27b_04fd_psg_batch|0c44_psg               | —                            | —                                | 
-2025-08-13 07:27:23,183 | gemma3:27b_04fd_psg_batch|0c44_psg               | —                            | —                                | 
-2025-08-13 07:27:53,015 | gemma3:27b_04fd_psg_batch|0c44_psg               | —                            | —                                | 
-2025-08-13 07:29:03,327 | gemma3:27b_04fd_psg_batch|dd6b_psg               | —                            | —                                | 
-2025-08-13 07:29:26,284 | gemma3:27b_04fd_psg_batch|dd6b_psg               | —                            | —                                | 
-2025-08-13 07:29:53,868 | gemma3:27b_04fd_psg_batch|dd6b_psg               | —                            | —                                | 
-2025-08-13 07:30:23,330 | gemma3:27b_04fd_psg_batch|dd6b_psg               | —                            | —                                | 
-2025-08-13 07:30:51,612 | gemma3:27b_04fd_psg_batch|dd6b_psg               | —                            | —                                | 
-2025-08-13 07:31:59,876 | gemma3:27b_04fd_psg_batch|3339_psg               | —                            | —                                | 
+2025-08-13 07:24:44,386 | gemma3:27b_04fd_psg_batch|8c2a_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:25:05,711 | gemma3:27b_04fd_psg_batch|8c2a_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:25:35,197 | gemma3:27b_04fd_psg_batch|8c2a_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:26:02,763 | gemma3:27b_04fd_psg_batch|8c2a_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:26:28,708 | gemma3:27b_04fd_psg_batch|8c2a_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:26:59,374 | gemma3:27b_04fd_psg_batch|0c44_psg               | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-13 07:27:23,183 | gemma3:27b_04fd_psg_batch|0c44_psg               | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-13 07:27:53,015 | gemma3:27b_04fd_psg_batch|0c44_psg               | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 07:29:03,327 | gemma3:27b_04fd_psg_batch|dd6b_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:29:26,284 | gemma3:27b_04fd_psg_batch|dd6b_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:29:53,868 | gemma3:27b_04fd_psg_batch|dd6b_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:30:23,330 | gemma3:27b_04fd_psg_batch|dd6b_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:30:51,612 | gemma3:27b_04fd_psg_batch|dd6b_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:31:59,876 | gemma3:27b_04fd_psg_batch|3339_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
 2025-08-13 07:32:19,822 | gemma3:27b_04fd_psg_batch|3339_psg               | —                            | —                                | 
 2025-08-13 07:32:46,061 | gemma3:27b_04fd_psg_batch|3339_psg               | —                            | —                                | 
 2025-08-13 07:33:19,619 | gemma3:27b_04fd_psg_batch|3339_psg               | —                            | —                                | 
 2025-08-13 07:33:48,377 | gemma3:27b_04fd_psg_batch|3339_psg               | —                            | —                                | 
-2025-08-13 07:34:23,450 | gemma3:27b_04fd_psg_batch|db17_psg               | —                            | —                                | 
-2025-08-13 07:34:44,759 | gemma3:27b_04fd_psg_batch|db17_psg               | —                            | —                                | 
-2025-08-13 07:35:12,259 | gemma3:27b_04fd_psg_batch|db17_psg               | —                            | —                                | 
-2025-08-13 07:35:40,123 | gemma3:27b_04fd_psg_batch|db17_psg               | —                            | —                                | 
-2025-08-13 07:36:04,844 | gemma3:27b_04fd_psg_batch|db17_psg               | —                            | —                                | 
+2025-08-13 07:34:23,450 | gemma3:27b_04fd_psg_batch|db17_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:34:44,759 | gemma3:27b_04fd_psg_batch|db17_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:35:12,259 | gemma3:27b_04fd_psg_batch|db17_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:35:40,123 | gemma3:27b_04fd_psg_batch|db17_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:36:04,844 | gemma3:27b_04fd_psg_batch|db17_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
 2025-08-13 07:36:37,377 | gemma3:27b_04fd_psg_batch|4680_psg               | —                            | —                                | 
 2025-08-13 07:36:59,427 | gemma3:27b_04fd_psg_batch|4680_psg               | —                            | —                                | 
 2025-08-13 07:37:27,474 | gemma3:27b_04fd_psg_batch|4680_psg               | —                            | —                                | 
 2025-08-13 07:37:56,594 | gemma3:27b_04fd_psg_batch|4680_psg               | —                            | —                                | 
 2025-08-13 07:38:24,153 | gemma3:27b_04fd_psg_batch|4680_psg               | —                            | —                                | 
-2025-08-13 07:38:59,015 | gemma3:27b_04fd_psg_batch|713d_psg               | —                            | —                                | 
-2025-08-13 07:39:20,533 | gemma3:27b_04fd_psg_batch|713d_psg               | —                            | —                                | 
-2025-08-13 07:39:45,859 | gemma3:27b_04fd_psg_batch|713d_psg               | —                            | —                                | 
-2025-08-13 07:40:13,953 | gemma3:27b_04fd_psg_batch|713d_psg               | —                            | —                                | 
-2025-08-13 07:40:40,559 | gemma3:27b_04fd_psg_batch|713d_psg               | —                            | —                                | 
-2025-08-13 07:41:14,579 | gemma3:27b_04fd_psg_batch|078c_psg               | —                            | —                                | 
-2025-08-13 07:41:34,760 | gemma3:27b_04fd_psg_batch|078c_psg               | —                            | —                                | 
-2025-08-13 07:41:57,307 | gemma3:27b_04fd_psg_batch|078c_psg               | —                            | —                                | 
-2025-08-13 07:42:26,809 | gemma3:27b_04fd_psg_batch|078c_psg               | —                            | —                                | 
-2025-08-13 07:42:53,603 | gemma3:27b_04fd_psg_batch|078c_psg               | —                            | —                                | 
-2025-08-13 07:43:26,214 | gemma3:27b_04fd_psg_batch|3643_psg               | —                            | —                                | 
-2025-08-13 07:43:47,814 | gemma3:27b_04fd_psg_batch|3643_psg               | —                            | —                                | 
-2025-08-13 07:44:16,578 | gemma3:27b_04fd_psg_batch|3643_psg               | —                            | —                                | 
-2025-08-13 07:44:44,211 | gemma3:27b_04fd_psg_batch|3643_psg               | —                            | —                                | 
-2025-08-13 07:45:13,534 | gemma3:27b_04fd_psg_batch|3643_psg               | —                            | —                                | 
+2025-08-13 07:38:59,015 | gemma3:27b_04fd_psg_batch|713d_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:39:20,533 | gemma3:27b_04fd_psg_batch|713d_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:39:45,859 | gemma3:27b_04fd_psg_batch|713d_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:40:13,953 | gemma3:27b_04fd_psg_batch|713d_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:40:40,559 | gemma3:27b_04fd_psg_batch|713d_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:41:14,579 | gemma3:27b_04fd_psg_batch|078c_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:41:34,760 | gemma3:27b_04fd_psg_batch|078c_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:41:57,307 | gemma3:27b_04fd_psg_batch|078c_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:42:26,809 | gemma3:27b_04fd_psg_batch|078c_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:42:53,603 | gemma3:27b_04fd_psg_batch|078c_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:43:26,214 | gemma3:27b_04fd_psg_batch|3643_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:43:47,814 | gemma3:27b_04fd_psg_batch|3643_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:44:16,578 | gemma3:27b_04fd_psg_batch|3643_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:44:44,211 | gemma3:27b_04fd_psg_batch|3643_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:45:13,534 | gemma3:27b_04fd_psg_batch|3643_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
 2025-08-13 07:45:47,087 | gemma3:27b_04fd_psg_batch|154f_psg               | —                            | —                                | 
 2025-08-13 07:46:12,952 | gemma3:27b_04fd_psg_batch|154f_psg               | —                            | —                                | 
 2025-08-13 07:46:41,889 | gemma3:27b_04fd_psg_batch|154f_psg               | —                            | —                                | 
 2025-08-13 07:47:13,230 | gemma3:27b_04fd_psg_batch|154f_psg               | —                            | —                                | 
 2025-08-13 07:47:45,049 | gemma3:27b_04fd_psg_batch|154f_psg               | —                            | —                                | 
 2025-08-13 07:48:22,008 | gemma3:27b_04fd_psg_batch|555e_psg               | —                            | —                                | 
-2025-08-13 07:48:50,898 | gemma3:27b_04fd_psg_batch|68bc_psg               | —                            | —                                | 
-2025-08-13 07:49:14,592 | gemma3:27b_04fd_psg_batch|68bc_psg               | —                            | —                                | 
-2025-08-13 07:49:44,159 | gemma3:27b_04fd_psg_batch|68bc_psg               | —                            | —                                | 
-2025-08-13 07:50:17,210 | gemma3:27b_04fd_psg_batch|68bc_psg               | —                            | —                                | 
-2025-08-13 07:50:50,272 | gemma3:27b_04fd_psg_batch|68bc_psg               | —                            | —                                | 
-2025-08-13 07:51:29,575 | gemma3:27b_04fd_psg_batch|1744_psg               | —                            | —                                | 
-2025-08-13 07:51:55,706 | gemma3:27b_04fd_psg_batch|1744_psg               | —                            | —                                | 
-2025-08-13 07:52:27,316 | gemma3:27b_04fd_psg_batch|1744_psg               | —                            | —                                | 
-2025-08-13 07:52:57,805 | gemma3:27b_04fd_psg_batch|1744_psg               | —                            | —                                | 
-2025-08-13 07:53:28,484 | gemma3:27b_04fd_psg_batch|1744_psg               | —                            | —                                | 
-2025-08-13 07:54:06,343 | gemma3:27b_04fd_psg_batch|438c_psg               | —                            | —                                | 
-2025-08-13 07:55:08,364 | gemma3:27b_04fd_psg_batch|4725_psg               | —                            | —                                | 
-2025-08-13 07:55:29,734 | gemma3:27b_04fd_psg_batch|4725_psg               | —                            | —                                | 
-2025-08-13 07:55:57,909 | gemma3:27b_04fd_psg_batch|4725_psg               | —                            | —                                | 
-2025-08-13 07:56:23,846 | gemma3:27b_04fd_psg_batch|4725_psg               | —                            | —                                | 
+2025-08-13 07:48:50,898 | gemma3:27b_04fd_psg_batch|68bc_psg               | Library Import Error         | NameError library symbol         | is not defined
+2025-08-13 07:49:14,592 | gemma3:27b_04fd_psg_batch|68bc_psg               | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-13 07:49:44,159 | gemma3:27b_04fd_psg_batch|68bc_psg               | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 07:50:17,210 | gemma3:27b_04fd_psg_batch|68bc_psg               | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 07:50:50,272 | gemma3:27b_04fd_psg_batch|68bc_psg               | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 07:51:29,575 | gemma3:27b_04fd_psg_batch|1744_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:51:55,706 | gemma3:27b_04fd_psg_batch|1744_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:52:27,316 | gemma3:27b_04fd_psg_batch|1744_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:52:57,805 | gemma3:27b_04fd_psg_batch|1744_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:53:28,484 | gemma3:27b_04fd_psg_batch|1744_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:54:06,343 | gemma3:27b_04fd_psg_batch|438c_psg               | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 07:55:08,364 | gemma3:27b_04fd_psg_batch|4725_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:55:29,734 | gemma3:27b_04fd_psg_batch|4725_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:55:57,909 | gemma3:27b_04fd_psg_batch|4725_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:56:23,846 | gemma3:27b_04fd_psg_batch|4725_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
 2025-08-13 07:56:50,284 | gemma3:27b_04fd_psg_batch|4725_psg               | —                            | —                                | 
-2025-08-13 07:57:23,129 | gemma3:27b_04fd_psg_batch|0f5b_psg               | —                            | —                                | 
-2025-08-13 07:57:44,764 | gemma3:27b_04fd_psg_batch|0f5b_psg               | —                            | —                                | 
-2025-08-13 07:58:25,438 | gemma3:27b_04fd_psg_batch|0f5b_psg               | —                            | —                                | 
-2025-08-13 07:59:00,904 | gemma3:27b_04fd_psg_batch|0f5b_psg               | —                            | —                                | 
-2025-08-13 07:59:34,866 | gemma3:27b_04fd_psg_batch|0f5b_psg               | —                            | —                                | 
-2025-08-13 08:00:17,779 | gemma3:27b_04fd_psg_batch|2481_psg               | —                            | —                                | 
-2025-08-13 08:00:42,588 | gemma3:27b_04fd_psg_batch|2481_psg               | —                            | —                                | 
-2025-08-13 08:01:13,922 | gemma3:27b_04fd_psg_batch|2481_psg               | —                            | —                                | 
-2025-08-13 08:01:44,776 | gemma3:27b_04fd_psg_batch|2481_psg               | —                            | —                                | 
-2025-08-13 08:02:16,153 | gemma3:27b_04fd_psg_batch|2481_psg               | —                            | —                                | 
+2025-08-13 07:57:23,129 | gemma3:27b_04fd_psg_batch|0f5b_psg               | Hardware Inference Error     | OpenCV DNN inference error       | opencv(, dnn
+2025-08-13 07:57:44,764 | gemma3:27b_04fd_psg_batch|0f5b_psg               | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 07:58:25,438 | gemma3:27b_04fd_psg_batch|0f5b_psg               | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 07:59:00,904 | gemma3:27b_04fd_psg_batch|0f5b_psg               | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 07:59:34,866 | gemma3:27b_04fd_psg_batch|0f5b_psg               | Python Runtime Error         | ValueError general               | valueerror
+2025-08-13 08:00:17,779 | gemma3:27b_04fd_psg_batch|2481_psg               | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-13 08:00:42,588 | gemma3:27b_04fd_psg_batch|2481_psg               | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-13 08:01:13,922 | gemma3:27b_04fd_psg_batch|2481_psg               | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-13 08:01:44,776 | gemma3:27b_04fd_psg_batch|2481_psg               | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
+2025-08-13 08:02:16,153 | gemma3:27b_04fd_psg_batch|2481_psg               | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-08-13 08:02:51,631 | gemma3:27b_04fd_psg_batch|e234_psg               | —                            | —                                | 
 2025-08-13 08:03:19,581 | gemma3:27b_04fd_psg_batch|e234_psg               | —                            | —                                | 
 2025-08-13 08:03:52,190 | gemma3:27b_04fd_psg_batch|e234_psg               | —                            | —                                | 
 2025-08-13 08:04:23,208 | gemma3:27b_04fd_psg_batch|e234_psg               | —                            | —                                | 
 2025-08-13 08:04:51,800 | gemma3:27b_04fd_psg_batch|e234_psg               | —                            | —                                | 
-2025-08-13 08:05:31,262 | gemma3:27b_04fd_psg_batch|4835_psg               | —                            | —                                | 
+2025-08-13 08:05:31,262 | gemma3:27b_04fd_psg_batch|4835_psg               | TensorFlow Lite Error        | Input tensor dtype mismatch      | set tensor, expected type, got value of type
 2025-08-13 08:05:54,812 | gemma3:27b_04fd_psg_batch|4835_psg               | —                            | —                                | 
 2025-08-13 08:07:01,880 | gemma3:27b_04fd_psg_batch|c2cf_psg               | —                            | —                                | 
 2025-08-13 08:07:24,849 | gemma3:27b_04fd_psg_batch|c2cf_psg               | —                            | —                                | 

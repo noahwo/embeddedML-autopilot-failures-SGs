@@ -10,13 +10,63 @@
       }
     }
   },
+  "TensorFlow Lite Error": {
+    "count": 45,
+    "extended": {
+      "Tensor Type Mismatch": {
+        "count": 45,
+        "refined": {
+          "Input tensor dtype mismatch": 45
+        }
+      }
+    }
+  },
   "Unclassified": {
-    "count": 132,
+    "count": 7,
     "extended": {
       "Unclassified": {
-        "count": 132,
+        "count": 7,
         "refined": {
-          "Unclassified": 132
+          "Unclassified": 7
+        }
+      }
+    }
+  },
+  "Library Import Error": {
+    "count": 37,
+    "extended": {
+      "Symbol Not Defined": {
+        "count": 37,
+        "refined": {
+          "NameError library symbol": 37
+        }
+      }
+    }
+  },
+  "Hardware Inference Error": {
+    "count": 7,
+    "extended": {
+      "OpenCV DNN Failure": {
+        "count": 7,
+        "refined": {
+          "OpenCV DNN inference error": 7
+        }
+      }
+    }
+  },
+  "Python Runtime Error": {
+    "count": 36,
+    "extended": {
+      "Type Handling": {
+        "count": 4,
+        "refined": {
+          "TypeError general": 4
+        }
+      },
+      "Value Consistency": {
+        "count": 32,
+        "refined": {
+          "ValueError general": 32
         }
       }
     }

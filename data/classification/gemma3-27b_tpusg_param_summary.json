@@ -11,12 +11,23 @@
     }
   },
   "Unclassified": {
-    "count": 245,
+    "count": 30,
     "extended": {
       "Unclassified": {
-        "count": 245,
+        "count": 30,
         "refined": {
-          "Unclassified": 245
+          "Unclassified": 30
+        }
+      }
+    }
+  },
+  "Python Runtime Error": {
+    "count": 215,
+    "extended": {
+      "Value Consistency": {
+        "count": 215,
+        "refined": {
+          "ValueError general": 215
         }
       }
     }

@@ -575,218 +575,218 @@ timestamp               | trace                                            | met
 2025-08-05 14:00:17,695 | gemma3:27b_d558_tpusg_batch|9ade_tpusg           | Backend/Infrastructure Error | Backend connection lost          | connectionerror
 2025-08-05 14:00:22,899 | gemma3:27b_d558_tpusg_batch|9ade_tpusg           | Backend/Infrastructure Error | Backend connection lost          | connectionerror
 2025-08-05 14:00:28,198 | gemma3:27b_d558_tpusg_batch|9ade_tpusg           | Backend/Infrastructure Error | Backend connection lost          | connectionerror
-2025-08-05 14:00:40,463 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | —                            | —                                | 
-2025-08-05 14:01:39,455 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | —                            | —                                | 
-2025-08-05 14:02:28,531 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | —                            | —                                | 
-2025-08-05 14:03:16,379 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | —                            | —                                | 
-2025-08-05 14:04:04,599 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | —                            | —                                | 
-2025-08-05 14:04:59,120 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | —                            | —                                | 
-2025-08-05 14:05:41,027 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | —                            | —                                | 
-2025-08-05 14:06:30,056 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | —                            | —                                | 
-2025-08-05 14:07:17,269 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | —                            | —                                | 
-2025-08-05 14:08:05,624 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | —                            | —                                | 
-2025-08-05 14:08:58,877 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | —                            | —                                | 
-2025-08-05 14:09:40,835 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | —                            | —                                | 
-2025-08-05 14:10:29,920 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | —                            | —                                | 
-2025-08-05 14:11:17,288 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | —                            | —                                | 
-2025-08-05 14:12:04,990 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | —                            | —                                | 
-2025-08-05 14:12:58,527 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | —                            | —                                | 
-2025-08-05 14:13:40,399 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | —                            | —                                | 
-2025-08-05 14:14:27,758 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | —                            | —                                | 
-2025-08-05 14:15:15,643 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | —                            | —                                | 
-2025-08-05 14:16:03,091 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | —                            | —                                | 
-2025-08-05 14:16:56,079 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | —                            | —                                | 
-2025-08-05 14:17:38,339 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | —                            | —                                | 
-2025-08-05 14:18:27,628 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | —                            | —                                | 
-2025-08-05 14:19:15,144 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | —                            | —                                | 
-2025-08-05 14:20:02,185 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | —                            | —                                | 
-2025-08-05 14:20:55,688 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | —                            | —                                | 
-2025-08-05 14:21:37,762 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | —                            | —                                | 
-2025-08-05 14:22:25,097 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | —                            | —                                | 
-2025-08-05 14:23:12,490 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | —                            | —                                | 
-2025-08-05 14:24:00,408 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | —                            | —                                | 
-2025-08-05 14:24:56,800 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | —                            | —                                | 
-2025-08-05 14:25:39,003 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | —                            | —                                | 
-2025-08-05 14:26:26,225 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | —                            | —                                | 
-2025-08-05 14:27:13,850 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | —                            | —                                | 
-2025-08-05 14:28:01,302 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | —                            | —                                | 
-2025-08-05 14:28:56,709 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | —                            | —                                | 
-2025-08-05 14:29:38,705 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | —                            | —                                | 
-2025-08-05 14:30:26,082 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | —                            | —                                | 
-2025-08-05 14:31:14,242 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | —                            | —                                | 
-2025-08-05 14:32:03,137 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | —                            | —                                | 
-2025-08-05 14:32:56,290 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | —                            | —                                | 
-2025-08-05 14:33:38,267 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | —                            | —                                | 
-2025-08-05 14:34:27,398 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | —                            | —                                | 
-2025-08-05 14:35:15,277 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | —                            | —                                | 
-2025-08-05 14:36:02,654 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | —                            | —                                | 
-2025-08-05 14:36:55,956 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | —                            | —                                | 
-2025-08-05 14:37:38,023 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | —                            | —                                | 
-2025-08-05 14:38:25,193 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | —                            | —                                | 
-2025-08-05 14:39:14,780 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | —                            | —                                | 
-2025-08-05 14:40:02,339 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | —                            | —                                | 
-2025-08-05 14:40:56,783 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | —                            | —                                | 
-2025-08-05 14:41:38,672 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | —                            | —                                | 
-2025-08-05 14:42:27,698 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | —                            | —                                | 
-2025-08-05 14:43:14,929 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | —                            | —                                | 
-2025-08-05 14:44:02,493 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | —                            | —                                | 
-2025-08-05 14:44:56,621 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | —                            | —                                | 
-2025-08-05 14:45:38,592 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | —                            | —                                | 
-2025-08-05 14:46:28,027 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | —                            | —                                | 
-2025-08-05 14:47:17,650 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | —                            | —                                | 
-2025-08-05 14:48:05,101 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | —                            | —                                | 
-2025-08-05 14:48:59,789 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | —                            | —                                | 
-2025-08-05 14:49:41,777 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | —                            | —                                | 
-2025-08-05 14:50:28,998 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | —                            | —                                | 
-2025-08-05 14:51:16,519 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | —                            | —                                | 
-2025-08-05 14:52:03,795 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | —                            | —                                | 
-2025-08-12 19:17:44,735 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | —                            | —                                | 
-2025-08-12 19:18:48,936 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | —                            | —                                | 
-2025-08-12 19:19:27,867 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | —                            | —                                | 
-2025-08-12 19:20:07,398 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | —                            | —                                | 
-2025-08-12 19:20:44,468 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | —                            | —                                | 
-2025-08-12 19:21:30,332 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | —                            | —                                | 
-2025-08-12 19:22:03,424 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | —                            | —                                | 
-2025-08-12 19:22:41,940 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | —                            | —                                | 
-2025-08-12 19:23:18,969 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | —                            | —                                | 
-2025-08-12 19:23:55,892 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | —                            | —                                | 
-2025-08-12 19:24:40,905 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | —                            | —                                | 
-2025-08-12 19:25:14,322 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | —                            | —                                | 
-2025-08-12 19:25:51,639 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | —                            | —                                | 
-2025-08-12 19:26:28,587 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | —                            | —                                | 
-2025-08-12 19:27:05,721 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | —                            | —                                | 
-2025-08-12 19:27:48,566 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | —                            | —                                | 
-2025-08-12 19:28:22,178 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | —                            | —                                | 
-2025-08-12 19:29:00,369 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | —                            | —                                | 
-2025-08-12 19:29:38,901 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | —                            | —                                | 
-2025-08-12 19:30:16,106 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | —                            | —                                | 
-2025-08-12 19:31:00,132 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | —                            | —                                | 
-2025-08-12 19:31:33,202 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | —                            | —                                | 
-2025-08-12 19:32:11,427 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | —                            | —                                | 
-2025-08-12 19:32:49,789 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | —                            | —                                | 
-2025-08-12 19:33:28,445 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | —                            | —                                | 
-2025-08-12 19:34:13,062 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | —                            | —                                | 
-2025-08-12 19:34:45,894 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | —                            | —                                | 
-2025-08-12 19:35:24,823 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | —                            | —                                | 
-2025-08-12 19:36:03,296 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | —                            | —                                | 
-2025-08-12 19:36:40,018 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | —                            | —                                | 
-2025-08-12 19:37:25,020 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | —                            | —                                | 
-2025-08-12 19:37:57,873 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | —                            | —                                | 
-2025-08-12 19:38:36,254 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | —                            | —                                | 
-2025-08-12 19:39:13,304 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | —                            | —                                | 
-2025-08-12 19:39:50,088 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | —                            | —                                | 
-2025-08-12 19:40:34,625 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | —                            | —                                | 
-2025-08-12 19:41:07,790 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | —                            | —                                | 
-2025-08-12 19:41:44,532 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | —                            | —                                | 
-2025-08-12 19:42:23,568 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | —                            | —                                | 
-2025-08-12 19:43:00,849 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | —                            | —                                | 
-2025-08-12 19:43:44,279 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | —                            | —                                | 
-2025-08-12 19:44:17,518 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | —                            | —                                | 
-2025-08-12 19:44:54,542 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | —                            | —                                | 
-2025-08-12 19:45:31,920 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | —                            | —                                | 
-2025-08-12 19:46:09,505 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | —                            | —                                | 
-2025-08-12 19:46:52,845 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | —                            | —                                | 
-2025-08-12 19:47:26,656 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | —                            | —                                | 
-2025-08-12 19:48:03,750 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | —                            | —                                | 
-2025-08-12 19:48:40,588 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | —                            | —                                | 
-2025-08-12 19:49:17,893 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | —                            | —                                | 
-2025-08-12 19:50:01,827 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | —                            | —                                | 
-2025-08-12 19:50:34,678 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | —                            | —                                | 
-2025-08-12 19:51:11,622 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | —                            | —                                | 
-2025-08-12 19:51:49,968 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | —                            | —                                | 
-2025-08-12 19:52:27,363 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | —                            | —                                | 
-2025-08-12 19:53:11,437 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | —                            | —                                | 
-2025-08-12 19:53:44,311 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | —                            | —                                | 
-2025-08-12 19:54:23,529 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | —                            | —                                | 
-2025-08-12 19:55:00,343 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | —                            | —                                | 
-2025-08-12 19:55:37,506 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | —                            | —                                | 
-2025-08-12 19:56:24,946 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | —                            | —                                | 
-2025-08-12 19:56:57,775 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | —                            | —                                | 
-2025-08-12 19:57:34,436 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | —                            | —                                | 
-2025-08-12 19:58:11,210 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | —                            | —                                | 
-2025-08-12 19:58:49,153 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | —                            | —                                | 
-2025-08-12 19:59:32,529 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | —                            | —                                | 
-2025-08-12 20:00:05,689 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | —                            | —                                | 
-2025-08-12 20:00:43,912 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | —                            | —                                | 
-2025-08-12 20:01:23,140 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | —                            | —                                | 
-2025-08-12 20:02:00,300 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | —                            | —                                | 
-2025-08-12 20:02:44,126 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | —                            | —                                | 
-2025-08-12 20:03:17,117 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | —                            | —                                | 
-2025-08-12 20:03:53,873 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | —                            | —                                | 
-2025-08-12 20:04:30,738 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | —                            | —                                | 
-2025-08-12 20:05:08,012 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | —                            | —                                | 
-2025-08-12 20:05:50,681 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | —                            | —                                | 
-2025-08-12 20:06:23,853 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | —                            | —                                | 
-2025-08-12 20:07:00,934 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | —                            | —                                | 
-2025-08-12 20:07:39,006 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | —                            | —                                | 
-2025-08-12 20:08:16,165 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | —                            | —                                | 
-2025-08-12 20:08:59,262 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | —                            | —                                | 
-2025-08-12 20:09:32,103 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | —                            | —                                | 
-2025-08-12 20:10:09,131 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | —                            | —                                | 
-2025-08-12 20:10:45,784 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | —                            | —                                | 
-2025-08-12 20:11:23,249 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | —                            | —                                | 
-2025-08-12 20:12:05,817 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | —                            | —                                | 
-2025-08-12 20:12:38,731 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | —                            | —                                | 
-2025-08-12 20:13:15,602 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | —                            | —                                | 
-2025-08-12 20:13:52,487 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | —                            | —                                | 
-2025-08-12 20:14:30,383 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | —                            | —                                | 
-2025-08-12 20:15:15,081 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | —                            | —                                | 
-2025-08-12 20:15:47,878 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | —                            | —                                | 
-2025-08-12 20:16:26,211 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | —                            | —                                | 
-2025-08-12 20:17:04,591 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | —                            | —                                | 
-2025-08-12 20:17:41,630 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | —                            | —                                | 
-2025-08-12 20:18:26,666 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | —                            | —                                | 
-2025-08-12 20:18:59,699 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | —                            | —                                | 
-2025-08-12 20:19:37,685 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | —                            | —                                | 
-2025-08-12 20:20:14,166 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | —                            | —                                | 
-2025-08-12 20:20:51,695 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | —                            | —                                | 
-2025-08-12 20:21:36,339 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | —                            | —                                | 
-2025-08-12 20:22:09,176 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | —                            | —                                | 
-2025-08-12 20:22:45,936 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | —                            | —                                | 
-2025-08-12 20:23:23,151 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | —                            | —                                | 
-2025-08-12 20:24:00,161 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | —                            | —                                | 
-2025-08-12 20:24:43,966 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | —                            | —                                | 
-2025-08-12 20:25:17,132 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | —                            | —                                | 
-2025-08-12 20:25:55,128 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | —                            | —                                | 
-2025-08-12 20:26:32,333 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | —                            | —                                | 
-2025-08-12 20:27:10,045 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | —                            | —                                | 
-2025-08-12 20:27:52,572 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | —                            | —                                | 
-2025-08-12 20:28:25,740 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | —                            | —                                | 
-2025-08-12 20:29:02,583 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | —                            | —                                | 
-2025-08-12 20:29:39,011 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | —                            | —                                | 
-2025-08-12 20:30:15,954 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | —                            | —                                | 
-2025-08-12 20:31:00,168 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | —                            | —                                | 
-2025-08-12 20:31:33,158 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | —                            | —                                | 
-2025-08-12 20:32:11,131 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | —                            | —                                | 
-2025-08-12 20:32:49,414 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | —                            | —                                | 
-2025-08-12 20:33:27,372 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | —                            | —                                | 
-2025-08-12 20:34:10,804 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | —                            | —                                | 
-2025-08-12 20:34:43,691 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | —                            | —                                | 
-2025-08-12 20:35:20,794 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | —                            | —                                | 
-2025-08-12 20:35:57,997 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | —                            | —                                | 
-2025-08-12 20:36:35,036 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | —                            | —                                | 
-2025-08-12 20:37:18,866 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | —                            | —                                | 
-2025-08-12 20:37:51,728 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | —                            | —                                | 
-2025-08-12 20:38:29,663 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | —                            | —                                | 
-2025-08-12 20:39:07,838 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | —                            | —                                | 
-2025-08-12 20:39:45,375 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | —                            | —                                | 
-2025-08-12 20:40:29,479 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | —                            | —                                | 
-2025-08-12 20:41:02,439 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | —                            | —                                | 
-2025-08-12 20:41:39,181 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | —                            | —                                | 
-2025-08-12 20:42:17,697 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | —                            | —                                | 
-2025-08-12 20:42:54,755 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | —                            | —                                | 
-2025-08-12 20:43:38,045 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | —                            | —                                | 
-2025-08-12 20:44:10,843 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | —                            | —                                | 
-2025-08-12 20:44:48,996 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | —                            | —                                | 
-2025-08-12 20:45:27,717 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | —                            | —                                | 
-2025-08-12 20:46:04,894 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | —                            | —                                | 
-2025-08-12 20:46:47,597 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | —                            | —                                | 
-2025-08-12 20:47:20,581 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | —                            | —                                | 
-2025-08-12 20:48:01,171 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | —                            | —                                | 
-2025-08-12 20:48:39,450 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | —                            | —                                | 
-2025-08-12 20:49:16,620 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | —                            | —                                | 
-2025-08-12 20:50:02,180 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | —                            | —                                | 
-2025-08-12 20:50:35,024 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | —                            | —                                | 
-2025-08-12 20:51:12,913 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | —                            | —                                | 
-2025-08-12 20:51:51,140 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | —                            | —                                | 
-2025-08-12 20:52:28,644 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | —                            | —                                | 
+2025-08-05 14:00:40,463 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:01:39,455 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:02:28,531 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:03:16,379 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:04:04,599 | gemma3:27b_d558_tpusg_batch|aea7_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:04:59,120 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:05:41,027 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:06:30,056 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:07:17,269 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:08:05,624 | gemma3:27b_d558_tpusg_batch|94b0_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:08:58,877 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:09:40,835 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:10:29,920 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:11:17,288 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:12:04,990 | gemma3:27b_d558_tpusg_batch|2a6c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:12:58,527 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:13:40,399 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:14:27,758 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:15:15,643 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:16:03,091 | gemma3:27b_d558_tpusg_batch|f92f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:16:56,079 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:17:38,339 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:18:27,628 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:19:15,144 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:20:02,185 | gemma3:27b_d558_tpusg_batch|b185_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:20:55,688 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:21:37,762 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:22:25,097 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:23:12,490 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:24:00,408 | gemma3:27b_d558_tpusg_batch|879c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:24:56,800 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:25:39,003 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:26:26,225 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:27:13,850 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:28:01,302 | gemma3:27b_d558_tpusg_batch|7387_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:28:56,709 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:29:38,705 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:30:26,082 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:31:14,242 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:32:03,137 | gemma3:27b_d558_tpusg_batch|3b0b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:32:56,290 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:33:38,267 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:34:27,398 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:35:15,277 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:36:02,654 | gemma3:27b_d558_tpusg_batch|36f5_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:36:55,956 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:37:38,023 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:38:25,193 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:39:14,780 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:40:02,339 | gemma3:27b_d558_tpusg_batch|225a_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:40:56,783 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:41:38,672 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:42:27,698 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:43:14,929 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:44:02,493 | gemma3:27b_d558_tpusg_batch|56cd_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:44:56,621 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:45:38,592 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:46:28,027 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:47:17,650 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:48:05,101 | gemma3:27b_d558_tpusg_batch|f329_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:48:59,789 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:49:41,777 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:50:28,998 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:51:16,519 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-05 14:52:03,795 | gemma3:27b_d558_tpusg_batch|a838_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:17:44,735 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:18:48,936 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:19:27,867 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:20:07,398 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:20:44,468 | gemma3:27b_3888_tpusg_batch|b59f_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:21:30,332 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:22:03,424 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:22:41,940 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:23:18,969 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:23:55,892 | gemma3:27b_3888_tpusg_batch|d91d_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:24:40,905 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:25:14,322 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:25:51,639 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:26:28,587 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:27:05,721 | gemma3:27b_3888_tpusg_batch|60b3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:27:48,566 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:28:22,178 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:29:00,369 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:29:38,901 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:30:16,106 | gemma3:27b_3888_tpusg_batch|f202_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:31:00,132 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:31:33,202 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:32:11,427 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:32:49,789 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:33:28,445 | gemma3:27b_3888_tpusg_batch|6a6b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:34:13,062 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:34:45,894 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:35:24,823 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:36:03,296 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:36:40,018 | gemma3:27b_3888_tpusg_batch|217c_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:37:25,020 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:37:57,873 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:38:36,254 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:39:13,304 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:39:50,088 | gemma3:27b_3888_tpusg_batch|e4a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:40:34,625 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:41:07,790 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:41:44,532 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:42:23,568 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:43:00,849 | gemma3:27b_3888_tpusg_batch|6037_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:43:44,279 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:44:17,518 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:44:54,542 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:45:31,920 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:46:09,505 | gemma3:27b_3888_tpusg_batch|eea8_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:46:52,845 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:47:26,656 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:48:03,750 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:48:40,588 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:49:17,893 | gemma3:27b_3888_tpusg_batch|32a4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:50:01,827 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:50:34,678 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:51:11,622 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:51:49,968 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:52:27,363 | gemma3:27b_3888_tpusg_batch|84d9_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:53:11,437 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:53:44,311 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:54:23,529 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:55:00,343 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:55:37,506 | gemma3:27b_3888_tpusg_batch|29d4_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:56:24,946 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:56:57,775 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:57:34,436 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:58:11,210 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:58:49,153 | gemma3:27b_3888_tpusg_batch|97bf_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 19:59:32,529 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:00:05,689 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:00:43,912 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:01:23,140 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:02:00,300 | gemma3:27b_3888_tpusg_batch|d790_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:02:44,126 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:03:17,117 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:03:53,873 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:04:30,738 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:05:08,012 | gemma3:27b_3888_tpusg_batch|4b56_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:05:50,681 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:06:23,853 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:07:00,934 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:07:39,006 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:08:16,165 | gemma3:27b_3888_tpusg_batch|cc53_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:08:59,262 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:09:32,103 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:10:09,131 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:10:45,784 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:11:23,249 | gemma3:27b_3888_tpusg_batch|e1a3_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:12:05,817 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:12:38,731 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:13:15,602 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:13:52,487 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:14:30,383 | gemma3:27b_3888_tpusg_batch|e708_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:15:15,081 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:15:47,878 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:16:26,211 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:17:04,591 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:17:41,630 | gemma3:27b_3888_tpusg_batch|f327_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:18:26,666 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:18:59,699 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:19:37,685 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:20:14,166 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:20:51,695 | gemma3:27b_3888_tpusg_batch|3214_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:21:36,339 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:22:09,176 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:22:45,936 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:23:23,151 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:24:00,161 | gemma3:27b_3888_tpusg_batch|776b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:24:43,966 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:25:17,132 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:25:55,128 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:26:32,333 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:27:10,045 | gemma3:27b_3888_tpusg_batch|3606_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:27:52,572 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:28:25,740 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:29:02,583 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:29:39,011 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:30:15,954 | gemma3:27b_3888_tpusg_batch|5389_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:31:00,168 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:31:33,158 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:32:11,131 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:32:49,414 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:33:27,372 | gemma3:27b_3888_tpusg_batch|b85b_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:34:10,804 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:34:43,691 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:35:20,794 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:35:57,997 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:36:35,036 | gemma3:27b_3888_tpusg_batch|cff6_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:37:18,866 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:37:51,728 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:38:29,663 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:39:07,838 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:39:45,375 | gemma3:27b_3888_tpusg_batch|3ac2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:40:29,479 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:41:02,439 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:41:39,181 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:42:17,697 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:42:54,755 | gemma3:27b_3888_tpusg_batch|b8cb_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:43:38,045 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:44:10,843 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:44:48,996 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:45:27,717 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:46:04,894 | gemma3:27b_3888_tpusg_batch|0ce2_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:46:47,597 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:47:20,581 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:48:01,171 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:48:39,450 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:49:16,620 | gemma3:27b_3888_tpusg_batch|4258_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:50:02,180 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:50:35,024 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:51:12,913 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:51:51,140 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | Python Runtime Error         | ValueError general               | valueerror
+2025-08-12 20:52:28,644 | gemma3:27b_3888_tpusg_batch|118a_tpusg           | Python Runtime Error         | ValueError general               | valueerror

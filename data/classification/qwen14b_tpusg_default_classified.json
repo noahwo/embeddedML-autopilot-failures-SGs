@@ -1266,12 +1266,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_6e15f283_1753888793.py\", line 68, in <module>\n    boxes = interpreter.get_tensor(output_details['detection_boxes'][0]['index'])\nTypeError: list indices must be integers or slices, not str\n2025-07-30 18:20:00,509 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|4ce1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:20:01,691",
@@ -1280,12 +1284,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_8cc611e3_1753888827.py\", line 75, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:20:34,330 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|4ce1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:21:58,184",
@@ -1308,12 +1316,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_dcd86d0d_1753889017.py\", line 67, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:23:44,527 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|b5f1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:23:45,683",
@@ -1322,12 +1334,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_42d66f31_1753889046.py\", line 61, in <module>\n    boxes = interpreter.get_tensor(output_details['detection_boxes'][0])\nTypeError: list indices must be integers or slices, not str\n2025-07-30 18:24:13,858 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|b5f1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:24:15,033",
@@ -1336,12 +1352,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_115c21c4_1753889077.py\", line 67, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:24:44,140 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|b5f1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:24:45,341",
@@ -1350,12 +1370,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_0c48822c_1753889108.py\", line 72, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:25:15,685 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|b5f1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:25:16,817",
@@ -1364,12 +1388,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_6b23d452_1753889139.py\", line 72, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:25:46,898 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|b5f1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-07-30 18:25:48,046 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|b5f1_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 18:25:48,046 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|b5f1_tpusg: Failed to generate valid Python sketch. Last error: OpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"script_6b23d452_1753889139.py\", line 72, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:25:48,047 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|b5f1_tpusg: TPUSketchGenerator run finished with failure.\n2025-07-30 18:25:54,256 INFO qwen2.5-coder:14b_85a9_tpusg_batch|a3bd_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Hardware Inference Error",
+    "extended": "OpenCV Capture Failure",
+    "refined": "Video device unavailable",
+    "priority": 100,
+    "matched_keywords": [
+      "opencv:"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:25:54,257",
@@ -1378,12 +1406,18 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_00f718f3_1753889175.py\", line 66, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 18:26:22,663 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|a3bd_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "TensorFlow Lite Error",
+    "extended": "Tensor Type Mismatch",
+    "refined": "Input tensor dtype mismatch",
+    "priority": 100,
+    "matched_keywords": [
+      "set tensor",
+      "expected type",
+      "got value of type"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:26:24,108",
@@ -1434,12 +1468,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_e2841a19_1753889519.py\", line 17, in <module>\n    key, value = line.strip().split()\nValueError: not enough values to unpack (expected 2, got 1)\n2025-07-30 18:32:03,178 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|513d_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:32:04,361",
@@ -1448,12 +1486,18 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_f1cf8604_1753889552.py\", line 64, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 18:32:39,952 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|513d_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "TensorFlow Lite Error",
+    "extended": "Tensor Type Mismatch",
+    "refined": "Input tensor dtype mismatch",
+    "priority": 100,
+    "matched_keywords": [
+      "set tensor",
+      "expected type",
+      "got value of type"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:32:41,113",
@@ -1462,11 +1506,14 @@
     "attempt_total": 5,
     "message": "ERROR: 14b_85a9_tpusg_batch|513d_tpusg: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: 14b_85a9_tpusg_batch|513d_tpusg: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -1476,12 +1523,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_d7e76583_1753889610.py\", line 18, in <module>\n    interpreter = Interpreter(model_path=model_path,\nNameError: name 'Interpreter' is not defined\nDuring handling of the above exception, another exception occurred:\nFile \"script_d7e76583_1753889610.py\", line 21, in <module>\n    interpreter = Interpreter(model_path=model_path,\nNameError: name 'Interpreter' is not defined\n2025-07-30 18:33:36,614 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|513d_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:33:37,811",
@@ -1490,12 +1541,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_13ea7ccf_1753889639.py\", line 66, in <module>\n    if scores[i] > 0.5:  # Confidence threshold\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:34:06,876 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|513d_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-07-30 18:34:08,073 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|513d_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-07-30 18:34:08,073 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|513d_tpusg: Failed to generate valid Python sketch. Last error: OpenCV: FFMPEG: tag 0x44495658/'XVID' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'\nOpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'\nFile \"script_13ea7ccf_1753889639.py\", line 66, in <module>\n    if scores[i] > 0.5:  # Confidence threshold\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:34:08,074 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|513d_tpusg: TPUSketchGenerator run finished with failure.\n2025-07-30 18:34:14,378 INFO qwen2.5-coder:14b_85a9_tpusg_batch|1901_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Hardware Inference Error",
+    "extended": "OpenCV Capture Failure",
+    "refined": "Video device unavailable",
+    "priority": 100,
+    "matched_keywords": [
+      "opencv:"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:34:14,379",
@@ -1504,12 +1559,18 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_a8ad61ef_1753889674.py\", line 62, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 18:34:41,615 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|1901_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "TensorFlow Lite Error",
+    "extended": "Tensor Type Mismatch",
+    "refined": "Input tensor dtype mismatch",
+    "priority": 100,
+    "matched_keywords": [
+      "set tensor",
+      "expected type",
+      "got value of type"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:34:42,820",
@@ -1532,12 +1593,18 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_bc419973_1753889784.py\", line 57, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 572, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor\n2025-07-30 18:36:31,728 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|ec76_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "TensorFlow Lite Error",
+    "extended": "Tensor Type Mismatch",
+    "refined": "Input tensor dtype mismatch",
+    "priority": 100,
+    "matched_keywords": [
+      "set tensor",
+      "expected type",
+      "got value of type"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:36:32,883",
@@ -1560,12 +1627,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_0a5a88ac_1753889971.py\", line 67, in <module>\n    classes = interpreter.get_tensor(output_details[1]['index'])[0] + label_offset\nNameError: name 'label_offset' is not defined\n2025-07-30 18:39:39,011 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|a382_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:39:40,177",
@@ -1588,12 +1659,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_fa95fe3f_1753890080.py\", line 8, in <module>\n    interpreter = Interpreter(model_path=model_path,\nNameError: name 'model_path' is not defined\nDuring handling of the above exception, another exception occurred:\nFile \"script_fa95fe3f_1753890080.py\", line 11, in <module>\n    interpreter = Interpreter(model_path=model_path,\nNameError: name 'model_path' is not defined\n2025-07-30 18:41:26,941 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|4c6a_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:41:28,109",
@@ -1602,12 +1677,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_7e98c392_1753890110.py\", line 71, in <module>\n    if scores[i] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-07-30 18:41:57,559 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|4c6a_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:41:58,709",
@@ -1644,12 +1723,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_0ce65914_1753890297.py\", line 64, in <module>\n    boxes = interpreter.get_tensor(output_details['detection_boxes'][0].index)\nTypeError: list indices must be integers or slices, not str\n2025-07-30 18:45:04,316 ERROR qwen2.5-coder:14b_85a9_tpusg_batch|1c24_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-07-30 18:46:29,691",

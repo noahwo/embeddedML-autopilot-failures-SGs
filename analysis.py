@@ -12,7 +12,7 @@
 # %%
 # Core dependencies for log parsing, typing support, and JSON serialisation utilities.
 from __future__ import annotations
-
+ 
 import ast
 import os
 import json
@@ -21,11 +21,11 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable, List, Optional, Union, TypeAlias, cast
 import sys
-
+import pandas as pd
 # import RAW_RULES from scripts/rules.py
 sys.path.append(os.path.abspath("."))
 
-from scripts.rules import RAW_RULES
+from rules import RAW_RULES
 
 
 

@@ -2616,12 +2616,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_6a21d21e_1754402373.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-05 16:59:39,727 ERROR codestral_3adb_tpusg_batch|47ec_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-05 16:59:40,843",
@@ -2630,11 +2634,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -2644,12 +2651,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_26b78d21_1754402410.py\", line 8, in <module>\n    labels = dataset_utils.load_label_file('coco_labels.txt')\nAttributeError: module 'edgetpu.utils.dataset_utils' has no attribute 'load_label_file'\n2025-08-05 17:00:17,600 ERROR codestral_3adb_tpusg_batch|47ec_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library API Error",
+    "extended": "Attribute Missing",
+    "refined": "Library attribute unavailable",
+    "priority": 100,
+    "matched_keywords": [
+      "has no attribute"
+    ],
+    "matched_labels": [
+      "attributeerror"
+    ]
   },
   {
     "timestamp": "2025-08-05 17:00:18,776",
@@ -2658,12 +2669,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_e2875742_1754402439.py\", line 11, in <module>\n    labels = load_labels('coco_labels.txt')\n  File \"script_e2875742_1754402439.py\", line 8, in load_labels\n    with open(path, 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'coco_labels.txt'\n2025-08-05 17:00:46,764 ERROR codestral_3adb_tpusg_batch|47ec_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-05 17:00:47,931",
@@ -2672,11 +2688,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-05 17:00:54,866 ERROR codestral_3adb_tpusg_batch|47ec_tpusg: Max retries reached with exception: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.. Failed to generate valid Python sketch.\n2025-08-05 17:00:54,866 ERROR codestral_3adb_tpusg_batch|47ec_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-05 17:00:54,870 ERROR codestral_3adb_tpusg_batch|47ec_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:14:34,718 INFO codestral_e6d3_tpusg_batch|f470_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2686,12 +2704,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_fe405f2e_1755040513.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:15:19,920 ERROR codestral_e6d3_tpusg_batch|f470_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:15:21,182",
@@ -2700,12 +2722,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_c0ad8650_1755040537.py\", line 2, in <module>\n    from tensorflow import lite\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:15:40,929 ERROR codestral_e6d3_tpusg_batch|f470_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:15:42,233",
@@ -2714,12 +2740,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_4c7ee597_1755040556.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter, load_delegate\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:16:02,736 ERROR codestral_e6d3_tpusg_batch|f470_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:16:03,981",
@@ -2728,12 +2758,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_6e386a21_1755040578.py\", line 8, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:16:25,178 ERROR codestral_e6d3_tpusg_batch|f470_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:16:26,410",
@@ -2742,11 +2776,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:16:31,440 ERROR codestral_e6d3_tpusg_batch|f470_tpusg: Max retries reached with exception: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.. Failed to generate valid Python sketch.\n2025-08-13 02:16:31,440 ERROR codestral_e6d3_tpusg_batch|f470_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:16:31,441 ERROR codestral_e6d3_tpusg_batch|f470_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:16:38,324 INFO codestral_e6d3_tpusg_batch|eaa9_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2756,12 +2792,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_26af0673_1755040617.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:17:04,188 ERROR codestral_e6d3_tpusg_batch|eaa9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:17:05,441",
@@ -2770,11 +2810,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2784,11 +2826,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2798,11 +2842,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2812,11 +2858,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:17:31,466 ERROR codestral_e6d3_tpusg_batch|eaa9_tpusg: Max retries reached with exception: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.. Failed to generate valid Python sketch.\n2025-08-13 02:17:31,466 ERROR codestral_e6d3_tpusg_batch|eaa9_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:17:31,466 ERROR codestral_e6d3_tpusg_batch|eaa9_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:17:37,848 INFO codestral_e6d3_tpusg_batch|f0d2_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2826,12 +2874,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_fa289265_1755040676.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:18:03,783 ERROR codestral_e6d3_tpusg_batch|f0d2_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:18:05,041",
@@ -2840,12 +2892,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_5314afd0_1755040701.py\", line 2, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:18:24,757 ERROR codestral_e6d3_tpusg_batch|f0d2_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:18:25,984",
@@ -2854,11 +2910,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -2868,12 +2927,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_2590404f_1755040730.py\", line 13, in <module>\n    with open('/path/to/your/labels.txt', 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: '/path/to/your/labels.txt'\n2025-08-13 02:18:58,149 ERROR codestral_e6d3_tpusg_batch|f0d2_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:18:59,409",
@@ -2896,12 +2960,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_ebf0a2c4_1755040791.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:19:58,534 ERROR codestral_e6d3_tpusg_batch|2fb2_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:19:59,851",
@@ -2910,11 +2978,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2924,11 +2994,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2938,11 +3010,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2952,11 +3026,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:20:25,881 ERROR codestral_e6d3_tpusg_batch|2fb2_tpusg: Max retries reached with exception: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.. Failed to generate valid Python sketch.\n2025-08-13 02:20:25,881 ERROR codestral_e6d3_tpusg_batch|2fb2_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:20:25,881 ERROR codestral_e6d3_tpusg_batch|2fb2_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:20:32,980 INFO codestral_e6d3_tpusg_batch|2c16_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -2966,12 +3042,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_770cc60e_1755040852.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:20:58,650 ERROR codestral_e6d3_tpusg_batch|2c16_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:21:00,021",
@@ -2980,12 +3060,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_3a413981_1755040877.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:21:23,788 ERROR codestral_e6d3_tpusg_batch|2c16_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:21:25,174",
@@ -2994,12 +3078,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_21804761_1755040901.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:21:47,756 ERROR codestral_e6d3_tpusg_batch|2c16_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:21:49,083",
@@ -3008,12 +3096,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_e571cb36_1755040923.py\", line 7, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:22:10,721 ERROR codestral_e6d3_tpusg_batch|2c16_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:22:12,121",
@@ -3022,11 +3114,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:22:16,283 ERROR codestral_e6d3_tpusg_batch|2c16_tpusg: Max retries reached with exception: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.. Failed to generate valid Python sketch.\n2025-08-13 02:22:16,283 ERROR codestral_e6d3_tpusg_batch|2c16_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:22:16,284 ERROR codestral_e6d3_tpusg_batch|2c16_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:22:22,980 INFO codestral_e6d3_tpusg_batch|44ce_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3036,12 +3131,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_65fdb561_1755040962.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:22:48,587 ERROR codestral_e6d3_tpusg_batch|44ce_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:22:49,916",
@@ -3050,12 +3149,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_f241f87c_1755040983.py\", line 5, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:23:09,598 ERROR codestral_e6d3_tpusg_batch|44ce_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:23:11,069",
@@ -3064,12 +3167,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_d571bf98_1755041008.py\", line 52, in <module>\n    boxes = interpreter.get_tensor(output_details[0]['index'])[0]\nTypeError: string indices must be integers\n2025-08-13 02:23:35,527 ERROR codestral_e6d3_tpusg_batch|44ce_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:23:36,867",
@@ -3078,12 +3185,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_c5d19ddb_1755041033.py\", line 52, in <module>\n    boxes = interpreter.get_tensor(output_details[0]['index'])[0]\nTypeError: string indices must be integers\n2025-08-13 02:24:00,357 ERROR codestral_e6d3_tpusg_batch|44ce_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:24:01,806",
@@ -3092,12 +3203,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_b46d84b0_1755041058.py\", line 52, in <module>\n    boxes = interpreter.get_tensor(output_details[0]['index'])[0]\nTypeError: string indices must be integers\n2025-08-13 02:24:25,516 ERROR codestral_e6d3_tpusg_batch|44ce_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-08-13 02:24:26,923 ERROR codestral_e6d3_tpusg_batch|44ce_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 02:24:26,923 ERROR codestral_e6d3_tpusg_batch|44ce_tpusg: Failed to generate valid Python sketch. Last error: File \"script_b46d84b0_1755041058.py\", line 52, in <module>\n    boxes = interpreter.get_tensor(output_details[0]['index'])[0]\nTypeError: string indices must be integers\n2025-08-13 02:24:26,926 ERROR codestral_e6d3_tpusg_batch|44ce_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:24:32,890 INFO codestral_e6d3_tpusg_batch|9939_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:24:32,891",
@@ -3106,12 +3221,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_fdc4d99c_1755041091.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:24:58,241 ERROR codestral_e6d3_tpusg_batch|9939_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:24:59,614",
@@ -3120,11 +3239,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3134,12 +3256,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_e38ed22b_1755041128.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:25:35,148 ERROR codestral_e6d3_tpusg_batch|9939_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:25:36,390",
@@ -3148,12 +3274,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_30bfc923_1755041157.py\", line 7, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:26:03,876 ERROR codestral_e6d3_tpusg_batch|9939_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:26:05,285",
@@ -3162,12 +3292,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_f8d9fcaa_1755041185.py\", line 2, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:26:28,697 ERROR codestral_e6d3_tpusg_batch|9939_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-08-13 02:26:30,073 ERROR codestral_e6d3_tpusg_batch|9939_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 02:26:30,073 ERROR codestral_e6d3_tpusg_batch|9939_tpusg: Failed to generate valid Python sketch. Last error: File \"script_f8d9fcaa_1755041185.py\", line 2, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:26:30,074 ERROR codestral_e6d3_tpusg_batch|9939_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:26:37,138 INFO codestral_e6d3_tpusg_batch|4ef9_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:26:37,139",
@@ -3176,12 +3310,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_4a5a4105_1755041216.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:27:02,494 ERROR codestral_e6d3_tpusg_batch|4ef9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:27:04,015",
@@ -3190,12 +3328,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_87002110_1755041238.py\", line 2, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:27:22,248 ERROR codestral_e6d3_tpusg_batch|4ef9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:27:23,613",
@@ -3204,12 +3346,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_d8c243f6_1755041260.py\", line 7, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:27:46,360 ERROR codestral_e6d3_tpusg_batch|4ef9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:27:47,698",
@@ -3218,12 +3364,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_893a9e36_1755041282.py\", line 13, in <module>\n    height = input_details[0]['shape'][1]\nTypeError: string indices must be integers\n2025-08-13 02:28:08,578 ERROR codestral_e6d3_tpusg_batch|4ef9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:28:09,932",
@@ -3232,12 +3382,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_2b6b681f_1755041306.py\", line 13, in <module>\n    height = input_details[0]['shape'][1]\nTypeError: string indices must be integers\n2025-08-13 02:28:33,009 ERROR codestral_e6d3_tpusg_batch|4ef9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-08-13 02:28:34,372 ERROR codestral_e6d3_tpusg_batch|4ef9_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 02:28:34,372 ERROR codestral_e6d3_tpusg_batch|4ef9_tpusg: Failed to generate valid Python sketch. Last error: File \"script_2b6b681f_1755041306.py\", line 13, in <module>\n    height = input_details[0]['shape'][1]\nTypeError: string indices must be integers\n2025-08-13 02:28:34,373 ERROR codestral_e6d3_tpusg_batch|4ef9_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:28:40,715 INFO codestral_e6d3_tpusg_batch|1dca_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:28:40,716",
@@ -3246,12 +3400,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_d7753b11_1755041340.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:29:06,628 ERROR codestral_e6d3_tpusg_batch|1dca_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:29:07,994",
@@ -3260,12 +3418,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_857902cd_1755041369.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:29:35,799 ERROR codestral_e6d3_tpusg_batch|1dca_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:29:37,191",
@@ -3274,12 +3436,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_8f466d36_1755041399.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:30:05,373 ERROR codestral_e6d3_tpusg_batch|1dca_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:30:06,865",
@@ -3288,11 +3454,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -3302,11 +3470,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:30:16,017 ERROR codestral_e6d3_tpusg_batch|1dca_tpusg: Max retries reached with exception: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.. Failed to generate valid Python sketch.\n2025-08-13 02:30:16,017 ERROR codestral_e6d3_tpusg_batch|1dca_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:30:16,017 ERROR codestral_e6d3_tpusg_batch|1dca_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:30:22,272 INFO codestral_e6d3_tpusg_batch|a6f0_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -3316,12 +3486,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_2aab8e01_1755041441.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:30:47,936 ERROR codestral_e6d3_tpusg_batch|a6f0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:30:49,286",
@@ -3330,11 +3504,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3344,12 +3521,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_d10e2935_1755041477.py\", line 9, in <module>\n    experimental_delegates=[load_delegate('libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'your_model.tflite'.\nDuring handling of the above exception, another exception occurred:\nFile \"script_d10e2935_1755041477.py\", line 12, in <module>\n    experimental_delegates=[load_delegate('/usr/lib/aarch64-linux-gnu/libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'your_model.tflite'.\n2025-08-13 02:31:24,337 ERROR codestral_e6d3_tpusg_batch|a6f0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:31:25,651",
@@ -3358,12 +3539,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_69d5ba35_1755041507.py\", line 4, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter, load_delegate\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:31:53,805 ERROR codestral_e6d3_tpusg_batch|a6f0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:31:55,211",
@@ -3372,12 +3557,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_b1c3be98_1755041527.py\", line 3, in <module>\n    interpreter = Interpreter(model_path='your_model.tflite',\nNameError: name 'Interpreter' is not defined\n2025-08-13 02:32:10,514 ERROR codestral_e6d3_tpusg_batch|a6f0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-08-13 02:32:11,900 ERROR codestral_e6d3_tpusg_batch|a6f0_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 02:32:11,901 ERROR codestral_e6d3_tpusg_batch|a6f0_tpusg: Failed to generate valid Python sketch. Last error: File \"script_b1c3be98_1755041527.py\", line 3, in <module>\n    interpreter = Interpreter(model_path='your_model.tflite',\nNameError: name 'Interpreter' is not defined\n2025-08-13 02:32:11,902 ERROR codestral_e6d3_tpusg_batch|a6f0_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:32:22,413 INFO codestral_e6d3_tpusg_batch|9586_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:32:22,415",
@@ -3386,12 +3575,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_fbbab863_1755041561.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:32:48,070 ERROR codestral_e6d3_tpusg_batch|9586_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:32:49,381",
@@ -3400,11 +3593,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3414,12 +3610,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_c7240dd5_1755041585.py\", line 8, in <module>\n    with open('labels.txt', 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'labels.txt'\n2025-08-13 02:33:12,348 ERROR codestral_e6d3_tpusg_batch|9586_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:33:13,728",
@@ -3428,12 +3629,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_f2f44288_1755041608.py\", line 9, in <module>\n    experimental_delegates=[load_delegate('libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\nDuring handling of the above exception, another exception occurred:\nFile \"script_f2f44288_1755041608.py\", line 11, in <module>\n    interpreter = Interpreter(model_path='model.tflite')\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\n2025-08-13 02:33:34,644 ERROR codestral_e6d3_tpusg_batch|9586_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:33:35,938",
@@ -3456,12 +3661,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_c519aed0_1755041661.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:34:28,449 ERROR codestral_e6d3_tpusg_batch|eff1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:34:29,853",
@@ -3470,12 +3679,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_1763e5b4_1755041689.py\", line 5, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:34:57,281 ERROR codestral_e6d3_tpusg_batch|eff1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:34:58,736",
@@ -3498,12 +3711,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_5e1e7f1f_1755041799.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:36:46,032 ERROR codestral_e6d3_tpusg_batch|4865_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:36:47,427",
@@ -3512,11 +3729,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -3526,11 +3745,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -3540,11 +3761,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -3554,11 +3777,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:37:06,703 ERROR codestral_e6d3_tpusg_batch|4865_tpusg: Max retries reached with exception: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.. Failed to generate valid Python sketch.\n2025-08-13 02:37:06,703 ERROR codestral_e6d3_tpusg_batch|4865_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:37:06,703 ERROR codestral_e6d3_tpusg_batch|4865_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:37:13,130 INFO codestral_e6d3_tpusg_batch|ea5f_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -3568,12 +3793,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_5ff734df_1755041852.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:37:38,479 ERROR codestral_e6d3_tpusg_batch|ea5f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:37:39,857",
@@ -3582,12 +3811,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_c194efed_1755041884.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:38:11,095 ERROR codestral_e6d3_tpusg_batch|ea5f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:38:12,546",
@@ -3596,12 +3829,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_4609ed36_1755041912.py\", line 2, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:38:35,282 ERROR codestral_e6d3_tpusg_batch|ea5f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:38:36,673",
@@ -3624,12 +3861,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_ca239620_1755042012.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:40:19,137 ERROR codestral_e6d3_tpusg_batch|7b24_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:40:20,523",
@@ -3638,11 +3879,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3652,12 +3896,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_7985d94e_1755042039.py\", line 8, in <module>\n    with open('labels.txt', 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'labels.txt'\n2025-08-13 02:40:45,412 ERROR codestral_e6d3_tpusg_batch|7b24_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:40:46,796",
@@ -3666,12 +3915,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_45249395_1755042065.py\", line 8, in <module>\n    with open('labels.txt', 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'labels.txt'\n2025-08-13 02:41:12,228 ERROR codestral_e6d3_tpusg_batch|7b24_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:41:13,590",
@@ -3680,11 +3934,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:41:20,513 ERROR codestral_e6d3_tpusg_batch|7b24_tpusg: Max retries reached with exception: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.. Failed to generate valid Python sketch.\n2025-08-13 02:41:20,514 ERROR codestral_e6d3_tpusg_batch|7b24_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:41:20,514 ERROR codestral_e6d3_tpusg_batch|7b24_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:41:27,282 INFO codestral_e6d3_tpusg_batch|dc7b_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3694,12 +3951,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_12c7780c_1755042106.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:41:53,237 ERROR codestral_e6d3_tpusg_batch|dc7b_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:41:54,634",
@@ -3708,11 +3969,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3722,12 +3986,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_d7f8c94c_1755042144.py\", line 7, in <module>\n    with open('labels.txt', 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'labels.txt'\n2025-08-13 02:42:31,040 ERROR codestral_e6d3_tpusg_batch|dc7b_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:42:32,419",
@@ -3736,12 +4005,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_1d67eddc_1755042173.py\", line 7, in <module>\n    with open('labels.txt', 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'labels.txt'\n2025-08-13 02:43:00,120 ERROR codestral_e6d3_tpusg_batch|dc7b_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:43:01,520",
@@ -3750,11 +4024,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:43:06,260 ERROR codestral_e6d3_tpusg_batch|dc7b_tpusg: Max retries reached with exception: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.. Failed to generate valid Python sketch.\n2025-08-13 02:43:06,263 ERROR codestral_e6d3_tpusg_batch|dc7b_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:43:06,264 ERROR codestral_e6d3_tpusg_batch|dc7b_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:43:12,950 INFO codestral_e6d3_tpusg_batch|ac20_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3764,12 +4041,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_e87d2a41_1755042212.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:43:38,550 ERROR codestral_e6d3_tpusg_batch|ac20_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:43:39,875",
@@ -3778,11 +4059,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3792,12 +4076,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_d6d4e105_1755042239.py\", line 10, in <module>\n    with open(labels_path, 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: '<your_labels_path>'\n2025-08-13 02:44:06,103 ERROR codestral_e6d3_tpusg_batch|ac20_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:44:07,570",
@@ -3806,12 +4095,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_a965329b_1755042260.py\", line 10, in <module>\n    with open(labels_path, 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: '<actual_path_to_your_labels_file>'\n2025-08-13 02:44:27,567 ERROR codestral_e6d3_tpusg_batch|ac20_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:44:28,877",
@@ -3820,12 +4114,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_8ebb3109_1755042281.py\", line 10, in <module>\n    with open(labels_path, 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: '<actual_path_to_your_labels_file>'\n2025-08-13 02:44:48,628 ERROR codestral_e6d3_tpusg_batch|ac20_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-08-13 02:44:49,969 ERROR codestral_e6d3_tpusg_batch|ac20_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 02:44:49,969 ERROR codestral_e6d3_tpusg_batch|ac20_tpusg: Failed to generate valid Python sketch. Last error: File \"script_8ebb3109_1755042281.py\", line 10, in <module>\n    with open(labels_path, 'r') as f:\nFileNotFoundError: [Errno 2] No such file or directory: '<actual_path_to_your_labels_file>'\n2025-08-13 02:44:49,969 ERROR codestral_e6d3_tpusg_batch|ac20_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:44:55,862 INFO codestral_e6d3_tpusg_batch|1fde_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:44:55,864",
@@ -3834,12 +4133,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_134a3c64_1755042315.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:45:21,508 ERROR codestral_e6d3_tpusg_batch|1fde_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:45:22,881",
@@ -3848,11 +4151,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3862,12 +4168,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_87c0dd74_1755042344.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:45:51,411 ERROR codestral_e6d3_tpusg_batch|1fde_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:45:52,843",
@@ -3876,12 +4186,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_ee8f5455_1755042369.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter, load_delegate\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:46:15,671 ERROR codestral_e6d3_tpusg_batch|1fde_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:46:17,143",
@@ -3890,12 +4204,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_ca92468f_1755042395.py\", line 7, in <module>\n    interpreter = Interpreter(model_path='model.tflite', experimental_delegates=[load_delegate('libedgetpu.so.1.0')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\nDuring handling of the above exception, another exception occurred:\nFile \"script_ca92468f_1755042395.py\", line 9, in <module>\n    interpreter = Interpreter(model_path='model.tflite', experimental_delegates=[load_delegate('/usr/lib/aarch64-linux-gnu/libedgetpu.so.1.0')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\n2025-08-13 02:46:41,964 ERROR codestral_e6d3_tpusg_batch|1fde_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-08-13 02:46:43,343 ERROR codestral_e6d3_tpusg_batch|1fde_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 02:46:43,347 ERROR codestral_e6d3_tpusg_batch|1fde_tpusg: Failed to generate valid Python sketch. Last error: File \"script_ca92468f_1755042395.py\", line 7, in <module>\n    interpreter = Interpreter(model_path='model.tflite', experimental_delegates=[load_delegate('libedgetpu.so.1.0')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\nDuring handling of the above exception, another exception occurred:\nFile \"script_ca92468f_1755042395.py\", line 9, in <module>\n    interpreter = Interpreter(model_path='model.tflite', experimental_delegates=[load_delegate('/usr/lib/aarch64-linux-gnu/libedgetpu.so.1.0')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\n2025-08-13 02:46:43,348 ERROR codestral_e6d3_tpusg_batch|1fde_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:46:49,460 INFO codestral_e6d3_tpusg_batch|1c1f_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:46:49,461",
@@ -3904,12 +4222,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_e52e4a39_1755042428.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:47:14,822 ERROR codestral_e6d3_tpusg_batch|1c1f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:47:16,428",
@@ -3918,12 +4240,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_2bf340c4_1755042452.py\", line 2, in <module>\n    from tensorflow import lite\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:47:35,932 ERROR codestral_e6d3_tpusg_batch|1c1f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:47:37,322",
@@ -3932,12 +4258,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_112d4f5a_1755042474.py\", line 44, in <module>\n    boxes = interpreter.get_tensor(output_details[0]['index'])[0]\nTypeError: string indices must be integers\n2025-08-13 02:48:01,285 ERROR codestral_e6d3_tpusg_batch|1c1f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:49:14,504",
@@ -3946,12 +4276,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_0750c2fa_1755042573.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:49:40,200 ERROR codestral_e6d3_tpusg_batch|a7d8_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:49:41,561",
@@ -3960,11 +4294,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -3974,12 +4311,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_c9f85d10_1755042605.py\", line 8, in <module>\n    experimental_delegates=[load_delegate('libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\nDuring handling of the above exception, another exception occurred:\nFile \"script_c9f85d10_1755042605.py\", line 11, in <module>\n    experimental_delegates=[load_delegate('/usr/lib/aarch64-linux-gnu/libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\n2025-08-13 02:50:12,071 ERROR codestral_e6d3_tpusg_batch|a7d8_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:50:13,459",
@@ -3988,12 +4329,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_67deed1c_1755042631.py\", line 8, in <module>\n    experimental_delegates=[load_delegate('libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\nDuring handling of the above exception, another exception occurred:\nFile \"script_67deed1c_1755042631.py\", line 11, in <module>\n    experimental_delegates=[load_delegate('/usr/lib/aarch64-linux-gnu/libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\n2025-08-13 02:50:38,105 ERROR codestral_e6d3_tpusg_batch|a7d8_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:50:39,496",
@@ -4002,12 +4347,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_044b793b_1755042657.py\", line 8, in <module>\n    experimental_delegates=[load_delegate('libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\nDuring handling of the above exception, another exception occurred:\nFile \"script_044b793b_1755042657.py\", line 11, in <module>\n    experimental_delegates=[load_delegate('/usr/lib/aarch64-linux-gnu/libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\n2025-08-13 02:51:03,994 ERROR codestral_e6d3_tpusg_batch|a7d8_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-08-13 02:51:05,633 ERROR codestral_e6d3_tpusg_batch|a7d8_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 02:51:05,633 ERROR codestral_e6d3_tpusg_batch|a7d8_tpusg: Failed to generate valid Python sketch. Last error: File \"script_044b793b_1755042657.py\", line 8, in <module>\n    experimental_delegates=[load_delegate('libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\nDuring handling of the above exception, another exception occurred:\nFile \"script_044b793b_1755042657.py\", line 11, in <module>\n    experimental_delegates=[load_delegate('/usr/lib/aarch64-linux-gnu/libedgetpu.so.1')])\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/tflite_runtime/interpreter.py\", line 351, in __init__\n    experimental_preserve_all_tensors))\nValueError: Could not open 'model.tflite'.\n2025-08-13 02:51:05,635 ERROR codestral_e6d3_tpusg_batch|a7d8_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:51:13,325 INFO codestral_e6d3_tpusg_batch|d1b7_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Value Consistency",
+    "refined": "ValueError general",
+    "priority": 100,
+    "matched_keywords": [
+      "valueerror"
+    ],
+    "matched_labels": [
+      "valueerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:51:13,327",
@@ -4016,12 +4365,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_ae9570e7_1755042692.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:51:38,753 ERROR codestral_e6d3_tpusg_batch|d1b7_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:51:40,158",
@@ -4030,12 +4383,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_51793a05_1755042716.py\", line 5, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:52:02,529 ERROR codestral_e6d3_tpusg_batch|d1b7_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:53:17,266",
@@ -4044,12 +4401,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_c5c36c4d_1755042816.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:53:42,911 ERROR codestral_e6d3_tpusg_batch|6cc9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:53:44,265",
@@ -4058,12 +4419,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_b68a0c62_1755042845.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:54:11,940 ERROR codestral_e6d3_tpusg_batch|6cc9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:54:13,339",
@@ -4072,12 +4437,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_efc2a538_1755042874.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:54:40,605 ERROR codestral_e6d3_tpusg_batch|6cc9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:54:41,979",
@@ -4086,12 +4455,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_104b5795_1755042904.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:55:10,333 ERROR codestral_e6d3_tpusg_batch|6cc9_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:55:11,699",
@@ -4100,11 +4473,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:55:33,766 ERROR codestral_e6d3_tpusg_batch|6cc9_tpusg: Max retries reached with exception: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.. Failed to generate valid Python sketch.\n2025-08-13 02:55:33,767 ERROR codestral_e6d3_tpusg_batch|6cc9_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:55:33,767 ERROR codestral_e6d3_tpusg_batch|6cc9_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:55:41,205 INFO codestral_e6d3_tpusg_batch|7aa0_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -4114,12 +4490,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_8661c493_1755042960.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:56:06,905 ERROR codestral_e6d3_tpusg_batch|7aa0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:56:08,290",
@@ -4128,12 +4508,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_19f43155_1755042981.py\", line 8, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:56:28,304 ERROR codestral_e6d3_tpusg_batch|7aa0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:56:29,658",
@@ -4142,12 +4526,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_b55ce9c4_1755043001.py\", line 8, in <module>\n    interpreter = make_interpreter(model_path)\nNameError: name 'model_path' is not defined\n2025-08-13 02:56:48,061 ERROR codestral_e6d3_tpusg_batch|7aa0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:56:49,474",
@@ -4156,12 +4544,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_1ca8bfef_1755043022.py\", line 43, in <module>\n    result = detect.get_objects(interpreter, confidence_threshold, scale=(width, height))\nTypeError: get_objects() got an unexpected keyword argument 'scale'\n2025-08-13 02:57:09,930 ERROR codestral_e6d3_tpusg_batch|7aa0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Python Runtime Error",
+    "extended": "Type Handling",
+    "refined": "TypeError general",
+    "priority": 100,
+    "matched_keywords": [
+      "typeerror"
+    ],
+    "matched_labels": [
+      "typeerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:57:11,328",
@@ -4170,11 +4562,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:57:25,631 ERROR codestral_e6d3_tpusg_batch|7aa0_tpusg: Max retries reached with exception: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.. Failed to generate valid Python sketch.\n2025-08-13 02:57:25,632 ERROR codestral_e6d3_tpusg_batch|7aa0_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.\n2025-08-13 02:57:25,632 ERROR codestral_e6d3_tpusg_batch|7aa0_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:57:32,798 INFO codestral_e6d3_tpusg_batch|6dc1_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -4184,12 +4579,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_7f80fbe3_1755043071.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:57:58,306 ERROR codestral_e6d3_tpusg_batch|6dc1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:57:59,652",
@@ -4198,11 +4597,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -4212,11 +4613,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -4226,11 +4629,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -4240,11 +4645,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:58:24,915 ERROR codestral_e6d3_tpusg_batch|6dc1_tpusg: Max retries reached with exception: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.. Failed to generate valid Python sketch.\n2025-08-13 02:58:24,919 ERROR codestral_e6d3_tpusg_batch|6dc1_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 02:58:24,919 ERROR codestral_e6d3_tpusg_batch|6dc1_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 02:58:31,348 INFO codestral_e6d3_tpusg_batch|77f0_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -4254,12 +4661,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_d5e23c28_1755043130.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 02:58:56,989 ERROR codestral_e6d3_tpusg_batch|77f0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:58:58,350",
@@ -4268,11 +4679,14 @@
     "attempt_total": 5,
     "message": "ERROR: Generated script is not complete. Please ensure to generate a complete Python script.\nERROR: Unexpected error during generation: Generated script is not complete. Please ensure to generate a complete Python script.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 266, in do_pysketch_generation\n    raise OSError(error_message)\nOSError: Generated script is not complete. Please ensure to generate a complete Python script.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "not complete",
+      "generated script is not"
+    ],
     "matched_labels": []
   },
   {
@@ -4282,12 +4696,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_2a5e3c05_1755043158.py\", line 8, in <module>\n    labels = read_label_file('path/to/labels.txt')\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/pycoral/utils/dataset.py\", line 36, in read_label_file\n    with open(file_path, 'r', encoding='utf-8') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'path/to/labels.txt'\n2025-08-13 02:59:25,466 ERROR codestral_e6d3_tpusg_batch|77f0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:59:26,883",
@@ -4296,12 +4715,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_6dfd5343_1755043182.py\", line 8, in <module>\n    labels = read_label_file('correct/path/to/labels.txt')\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/pycoral/utils/dataset.py\", line 36, in read_label_file\n    with open(file_path, 'r', encoding='utf-8') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'correct/path/to/labels.txt'\n2025-08-13 02:59:49,486 ERROR codestral_e6d3_tpusg_batch|77f0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 02:59:50,825",
@@ -4310,12 +4734,17 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_1eb423a4_1755043206.py\", line 8, in <module>\n    labels = read_label_file('path/to/your/labels.txt')\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/pycoral/utils/dataset.py\", line 36, in read_label_file\n    with open(file_path, 'r', encoding='utf-8') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'path/to/your/labels.txt'\n2025-08-13 03:00:12,884 ERROR codestral_e6d3_tpusg_batch|77f0_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-08-13 03:00:14,325 ERROR codestral_e6d3_tpusg_batch|77f0_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 03:00:14,325 ERROR codestral_e6d3_tpusg_batch|77f0_tpusg: Failed to generate valid Python sketch. Last error: File \"script_1eb423a4_1755043206.py\", line 8, in <module>\n    labels = read_label_file('path/to/your/labels.txt')\n  File \"/home/mendel/tinyml_autopilot/tinyml-env/lib/python3.7/site-packages/pycoral/utils/dataset.py\", line 36, in read_label_file\n    with open(file_path, 'r', encoding='utf-8') as f:\nFileNotFoundError: [Errno 2] No such file or directory: 'path/to/your/labels.txt'\n2025-08-13 03:00:14,328 ERROR codestral_e6d3_tpusg_batch|77f0_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 03:00:22,071 INFO codestral_e6d3_tpusg_batch|b42f_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Filesystem Error",
+    "extended": "Missing Path",
+    "refined": "Missing file or directory",
+    "priority": 100,
+    "matched_keywords": [
+      "no such file or directory",
+      "filenotfounderror"
+    ],
+    "matched_labels": [
+      "filenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:00:22,072",
@@ -4324,12 +4753,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_42c3eed2_1755043241.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 03:00:47,592 ERROR codestral_e6d3_tpusg_batch|b42f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:00:49,042",
@@ -4338,12 +4771,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_ba4aec8b_1755043264.py\", line 2, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 03:01:07,711 ERROR codestral_e6d3_tpusg_batch|b42f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:01:09,048",
@@ -4352,12 +4789,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_399195bf_1755043283.py\", line 3, in <module>\n    import tensorflow as tf\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 03:01:29,330 ERROR codestral_e6d3_tpusg_batch|b42f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:01:30,652",
@@ -4366,12 +4807,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_70d6c861_1755043302.py\", line 3, in <module>\n    import tensorflow.lite as tflite\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 03:01:49,154 ERROR codestral_e6d3_tpusg_batch|b42f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:01:50,532",
@@ -4380,12 +4825,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_d8568010_1755043323.py\", line 3, in <module>\n    import tflite\nModuleNotFoundError: No module named 'tflite'\n2025-08-13 03:02:09,486 ERROR codestral_e6d3_tpusg_batch|b42f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>\n2025-08-13 03:02:10,837 ERROR codestral_e6d3_tpusg_batch|b42f_tpusg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-13 03:02:10,837 ERROR codestral_e6d3_tpusg_batch|b42f_tpusg: Failed to generate valid Python sketch. Last error: File \"script_d8568010_1755043323.py\", line 3, in <module>\n    import tflite\nModuleNotFoundError: No module named 'tflite'\n2025-08-13 03:02:10,839 ERROR codestral_e6d3_tpusg_batch|b42f_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 03:02:18,713 INFO codestral_e6d3_tpusg_batch|1979_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:02:18,715",
@@ -4394,12 +4843,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_36a0fe9b_1755043357.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 03:02:44,418 ERROR codestral_e6d3_tpusg_batch|1979_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:02:45,860",
@@ -4408,11 +4861,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -4422,11 +4877,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -4436,11 +4893,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -4450,11 +4909,13 @@
     "attempt_total": 5,
     "message": "ERROR: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.",
     "traceback": "File \"/home/wuguangh/Projects/tinyml-autopilot/src/processors/tpusketch_generator.py\", line 257, in do_pysketch_generation\n    generated_code = self.extract_code(response_raw, language=\"python\")\n  File \"/home/wuguangh/Projects/tinyml-autopilot/src/base/base_processor.py\", line 1138, in extract_code\n    raise ValueError(\"The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\\n<generated_code>\\n``` block.\")\nValueError: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 03:03:12,132 ERROR codestral_e6d3_tpusg_batch|1979_tpusg: Max retries reached with exception: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.. Failed to generate valid Python sketch.\n2025-08-13 03:03:12,135 ERROR codestral_e6d3_tpusg_batch|1979_tpusg: Failed to generate valid Python sketch. Last error: Unexpected error during generation: The output is not a valid code block. Follow the instructions in the prompt return a complete, correct Python script enclosed in a single ```python\n<generated_code>\n``` block.\n2025-08-13 03:03:12,136 ERROR codestral_e6d3_tpusg_batch|1979_tpusg: TPUSketchGenerator run finished with failure.\n2025-08-13 03:03:19,158 INFO codestral_e6d3_tpusg_batch|3a97_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
+    "meta": "Code Generation Error",
+    "extended": "Generated Script Issues",
+    "refined": "Generated script incomplete/invalid",
+    "priority": 100,
+    "matched_keywords": [
+      "valid code block"
+    ],
     "matched_labels": []
   },
   {
@@ -4464,12 +4925,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_2ef9930e_1755043418.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 03:03:44,757 ERROR codestral_e6d3_tpusg_batch|3a97_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:03:46,133",
@@ -4478,12 +4943,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_23b6b2f1_1755043443.py\", line 3, in <module>\n    from tensorflow.lite.python.interpreter import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 03:04:09,603 ERROR codestral_e6d3_tpusg_batch|3a97_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:04:10,980",
@@ -4492,12 +4961,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_339fc365_1755043468.py\", line 7, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 03:04:35,060 ERROR codestral_e6d3_tpusg_batch|3a97_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:05:49,853",
@@ -4506,12 +4979,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_a05123e2_1755043569.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 03:06:15,557 ERROR codestral_e6d3_tpusg_batch|e6c6_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:06:17,124",
@@ -4520,12 +4997,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_7da5d2ad_1755043598.py\", line 7, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 03:06:45,249 ERROR codestral_e6d3_tpusg_batch|e6c6_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:06:46,643",
@@ -4548,12 +5029,16 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_4c691ccb_1755043703.py\", line 3, in <module>\n    from tensorflow.lite import Interpreter\nModuleNotFoundError: No module named 'tensorflow'\n2025-08-13 03:08:30,090 ERROR codestral_e6d3_tpusg_batch|604f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Missing Import",
+    "refined": "Module not found",
+    "priority": 100,
+    "matched_keywords": [
+      "no module named"
+    ],
+    "matched_labels": [
+      "modulenotfounderror"
+    ]
   },
   {
     "timestamp": "2025-08-13 03:08:31,400",
@@ -4562,11 +5047,15 @@
     "attempt_total": 5,
     "message": null,
     "traceback": "File \"script_88e2f7af_1755043728.py\", line 6, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 03:08:54,573 ERROR codestral_e6d3_tpusg_batch|604f_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>",
-    "meta": null,
-    "extended": null,
-    "refined": null,
-    "priority": null,
-    "matched_keywords": [],
-    "matched_labels": []
+    "meta": "Library Import Error",
+    "extended": "Symbol Not Defined",
+    "refined": "NameError library symbol",
+    "priority": 100,
+    "matched_keywords": [
+      "is not defined"
+    ],
+    "matched_labels": [
+      "nameerror"
+    ]
   }
 ]
