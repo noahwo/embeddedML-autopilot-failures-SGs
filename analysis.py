@@ -99,6 +99,27 @@ PATTERN_SPECS: dict[str, dict] = {
         "flags": re.IGNORECASE,
         "replacement": "\n<pt5>",
     },
+    "pattern6": {
+        "pattern": r"\n[^\n]*Starting[^\n]*...\n",
+        "flags": re.IGNORECASE,
+        "replacement": "\n<pt6>",
+    },
+    "pattern7": {
+        "pattern": "/home/wuguangh/Projects",
+        "flags": re.IGNORECASE,
+        "replacement": "\n<path7>",
+    },
+    "pattern8": {
+        "pattern": r"\n[^\n]* run finished with [^\n]*...\n",
+        "flags": re.IGNORECASE,
+        "replacement": "\n<pt8>",
+    },
+    "pattern9": {
+        "pattern": r"\n[^\n]*Failed to generate valid Python sketch[^\n]*...\n",
+        "flags": re.IGNORECASE,
+        "replacement": "\n<pt9>",
+    },
+    
 }
 
 # Compile patterns once and attach to the dict

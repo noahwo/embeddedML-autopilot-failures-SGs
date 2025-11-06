@@ -1,0 +1,52 @@
+!# psg
+!## codestral
+!### np
+CUDA error
+gdk_monitor
+litellm.APIConnectionError <> EOF
+not a valid code block
+Generated script is not complete
+assigned <> before global declaration 
+must be integers
+Assertion failed <> (size || empty)
+array with more than one element is ambiguous.
+ValueError: The truth value of an array with more than one element is ambiguous
+only integer scalar arrays
+cannot reshape array of size
+Dimension mismatch || Input data type is not || (array || dimension) || type UINT8 || (type <> (float32 || int8))
+open VIDEOIO
+NameError: name <> is not defined
+import <> No module named
+OpenCV: FFMPEG <> ValueError: The truth value of an 
+cannot identify image file
+(ileNotFoundError <> No such file or directory) || (NotADirectoryError <> Not a directory)
+cannot import name
+unexpected indent || IndentationError
+(could not || can not || can't || counldn't) <> path
+FileNotFoundError: <> not found
+SyntaxError: invalid syntax
+codec can't decode
+IndexError: index 
+object has no attribute
+object cannot be interpreted
+object is not iterable
+ValueError: not enough values to unpack
+containing pickled data
+
+!### p
+OpenCV <> resize
+
+maximum supported dimension
+must be a string
+ValueError: invalid literal
+
+!## phi4
+!### np
+module <> no attribute
+Qt platform
+netBinSize <> populateNet
+too many values to unpack
+Interpreter <> unexpected keyword argument
+Successfully generated and validated Python sketch <> OpenCV: FFMPEG
+
+ 
