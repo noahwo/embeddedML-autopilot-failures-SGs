@@ -1656,14 +1656,6 @@
     "traceback": "File \"script_1763e5b4_1755041689.py\", line 5, in <module>\n    with open(label_path, 'r') as f:\nNameError: name 'label_path' is not defined\n2025-08-13 02:34:57,281 ERROR codestral_e6d3_tpusg_batch|eff1_tpusg: \u274c Remote execution failed with exit code 1\n<pt1>\n<cleanup-0>\n<pt3>"
   },
   {
-    "timestamp": "2025-08-13 02:34:58,736",
-    "attempt": 3,
-    "trace": "codestral_e6d3_tpusg_batch|eff1_tpusg",
-    "attempt_total": 5,
-    "message": "WARNING: TPU Device owned by PID 13628, killing process\n2025-08-13 02:35:21,477 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Creating remote directory: /home/mendel/tinyml_autopilot/tmp\n2025-08-13 02:35:22,149 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Transferring script to remote: /home/mendel/tinyml_autopilot/tmp/script_c86d096d_1755041720.py\n2025-08-13 02:35:22,853 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Executing script remotely: script_c86d096d_1755041720.py\n2025-08-13 02:35:22,857 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: \ud83d\ude80 Remote execution started for script_c86d096d_1755041720\n<pt2><pt1>\n<cleanup-0>\n<pt2>2025-08-13 02:36:13,619 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Successfully generated and validated Python sketch.\n<pt2>2025-08-13 02:36:20,458 INFO codestral_e6d3_tpusg_batch|4865_tpusg: Starting TPUSketchGenerator run...\n<pt5>",
-    "traceback": null
-  },
-  {
     "timestamp": "2025-08-13 02:36:20,459",
     "attempt": 1,
     "trace": "codestral_e6d3_tpusg_batch|4865_tpusg",

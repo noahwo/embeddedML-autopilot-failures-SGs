@@ -6318,24 +6318,7 @@ NameError: name 'label_path' is not defined
 2025-08-13 02:34:57,281 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Cleaning up remote script: /home/mendel/tinyml_autopilot/tmp/script_1763e5b4_1755041689.py
 2025-08-13 02:34:57,976 WARNING codestral_e6d3_tpusg_batch|eff1_tpusg: Failed to kill leftover processes: CompletedProcess(args=['ssh', 'coral', 'pkill -f script_1763e5b4_1755041689 || true'], returncode=255, stdout='', stderr='')
 2025-08-13 02:34:58,736 WARNING codestral_e6d3_tpusg_batch|eff1_tpusg: Attempt 2 failed validation as reported above.
-2025-08-13 02:34:58,736 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Attempt 3 of 5...
-2025-08-13 02:34:58,736 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: invoking LLM: eff1_tpusg_gen_attempt#3
-2025-08-13 02:35:20,275 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: LLM response received for eff1_tpusg_gen_attempt#3. Extracting
-2025-08-13 02:35:20,275 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Extracted code from LLM response for eff1_tpusg_gen_attempt#3.
-2025-08-13 02:35:20,884 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: TPU Device owner PID: 13628
-2025-08-13 02:35:20,884 WARNING codestral_e6d3_tpusg_batch|eff1_tpusg: TPU Device owned by PID 13628, killing process
-2025-08-13 02:35:21,477 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Creating remote directory: /home/mendel/tinyml_autopilot/tmp
-2025-08-13 02:35:22,149 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Transferring script to remote: /home/mendel/tinyml_autopilot/tmp/script_c86d096d_1755041720.py
-2025-08-13 02:35:22,853 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Executing script remotely: script_c86d096d_1755041720.py
-2025-08-13 02:35:22,857 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: 🚀 Remote execution started for script_c86d096d_1755041720
-2025-08-13 02:36:12,393 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: ✅ Remote execution completed successfully for script_c86d096d_1755041720
-2025-08-13 02:36:12,394 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Cleaning up remote script: /home/mendel/tinyml_autopilot/tmp/script_c86d096d_1755041720.py
-2025-08-13 02:36:12,991 WARNING codestral_e6d3_tpusg_batch|eff1_tpusg: Failed to kill leftover processes: CompletedProcess(args=['ssh', 'coral', 'pkill -f script_c86d096d_1755041720 || true'], returncode=255, stdout='', stderr='')
-2025-08-13 02:36:13,619 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Successfully generated valid Python sketch on attempt 3.
-2025-08-13 02:36:13,619 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: Successfully generated and validated Python sketch.
-2025-08-13 02:36:13,619 INFO codestral_e6d3_tpusg_batch|eff1_tpusg: TPUSketchGenerator run finished successfully.
-2025-08-13 02:36:20,458 INFO codestral_e6d3_tpusg_batch|4865_tpusg: Starting TPUSketchGenerator run...
-2025-08-13 02:36:20,459 INFO codestral_e6d3_tpusg_batch|4865_tpusg: User input acquired for task: 'Object Detection via a video file with TPU'
+
 2025-08-13 02:36:20,459 INFO codestral_e6d3_tpusg_batch|4865_tpusg: Attempt 1 of 5...
 2025-08-13 02:36:20,459 INFO codestral_e6d3_tpusg_batch|4865_tpusg: invoking LLM: 4865_tpusg_gen_attempt#1
 2025-08-13 02:36:39,382 INFO codestral_e6d3_tpusg_batch|4865_tpusg: LLM response received for 4865_tpusg_gen_attempt#1. Extracting

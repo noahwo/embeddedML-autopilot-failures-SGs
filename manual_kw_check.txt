@@ -1,0 +1,48 @@
+# EVERY LINE STARTING WTH # IS IGNORED; 
+### STARTS A LINE COMMENT;
+#- COMMENTS OUT THE LINE.
+# logics: <> is AND, || is OR, !! is not, priority specified by parenthese
+
+##########################################
+### HPC AND CONNECTIONS
+
+#- CUDA error
+
+#- (litellm.exceptions.Timeout <> Read timed out )|| (Connection closed by remote) || Failed to establish a new connection  
+
+#- litellm.APIConnectionError <> EOF
+
+
+##########################################
+### TRY TO DISPLAY
+
+#- gdk_monitor
+
+
+### OUTPUT FORMAT
+
+#- not a valid code block || Generated script is not complete
+
+#- unexpected indent || IndentationError
+
+### SYNTAX ERROR
+
+#- assigned <> before global declaration 
+
+#- SyntaxError: invalid syntax || SyntaxError: EOL while scanning string literal || SyntaxError: unexpected EOF while parsing || SyntaxError: unterminated string literal
+
+
+
+### FILE IO, should be code gen error, used or assumed wrong path to resources
+ 
+#cannot identify image file
+#No such file or directory || (file <> not found)  || (NotADirectoryError <> Not a directory)  || 'labels.txt' not found || (could not || can not || can't || counldn't) <> path || Could not open 'model.tflite'
+
+### TENSOR Invalid Tensor / Array Shape Usage, TensorFlow
+
+ 
+# tensor <> IndexError
+
+### TPU USAGE
+# edgetpu <> failed to 
+py

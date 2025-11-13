@@ -89,11 +89,11 @@ PATTERN_SPECS: dict[str, dict] = {
         "replacement": "\n<pt3>",
     },
     
-    "info": {
-        "pattern": r'INFO:\s.*?\.',
-        "flags": re.IGNORECASE,
-        "replacement": "<pt4>",
-    },
+    # "info": {
+    #     "pattern": r'INFO:\s.*?\.',
+    #     "flags": re.IGNORECASE,
+    #     "replacement": "<pt4>",
+    # },
     "input": {
         "pattern": r"\n[^\n]*User input acquired[^\n]*'",
         "flags": re.IGNORECASE,

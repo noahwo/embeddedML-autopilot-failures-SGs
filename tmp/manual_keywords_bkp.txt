@@ -1,0 +1,136 @@
+# HPC and connections
+
+CUDA error
+
+Failed to establish a new connection
+
+(litellm.exceptions.Timeout <> Read timed out )|| (Connection closed by remote)
+
+litellm.APIConnectionError <> EOF
+
+# Try to display results
+
+gdk_monitor
+
+# tensor 
+
+tensor <> invalid index
+tensor <> IndexError
+
+
+# code generation
+
+not a valid code block || Generated script is not complete
+
+assigned <> before global declaration 
+
+unexpected indent || IndentationError
+
+SyntaxError: invalid syntax || SyntaxError: EOL while scanning string literal || SyntaxError: unexpected EOF while parsing
+
+SyntaxError: unterminated string literal
+
+# file io
+cannot identify image file
+No such file or directory || (file <> not found)  || (NotADirectoryError <> Not a directory)  || 'labels.txt' not found || (could not || can not || can't || counldn't) <> path
+
+
+# TPU usage
+edgetpu <> failed to 
+
+
+
+# unclassified
+
+
+# file io
+cannot identify image file
+
+(ileNotFoundError <> (No such file or directory || not found )) || (NotADirectoryError <> Not a directory)  || 'labels.txt' not found || (could not || can not || can't || counldn't) <> path
+
+
+# hardware io
+open VIDEOIO
+'VIDIOC_QUERYCTRL: No such device'
+
+
+
+must be integers || 'int' object is not subscriptable
+
+## (Assertion failed <> (size || empty) )
+
+
+
+array with more than one element is ambiguous. ||  (array || dimension)  || alueError: The truth value of an array with more than one element is ambiguous || only integer scalar arrays || cannot reshape array of size || attempt to get argmax of an empty sequence
+
+Dimension mismatch || Input data type is not|| type UINT8 || (type <> (float32 || int8))
+
+
+
+
+
+name <> is not defined
+
+import <> No module named
+
+OpenCV: FFMPEG <> not supported
+
+OpenCV <> resize
+
+cv2.error || cv2.resize
+
+((cv2 <> shape)|| detection) <> indexerror 
+
+AssertionError: Model should have only one output
+
+
+cannot import name
+
+
+
+codec can't decode
+
+(confidence <>  IndexError: index ) || (confidence <> invalid index to scalar variable)
+
+label <> keyerror
+
+output_data <> indexerror
+
+object has no attribute
+
+object cannot be interpreted
+
+object is not iterable
+
+ValueError: not enough values to unpack
+
+Not enough output details for detection scores
+
+containing pickled data
+
+ 
+
+
+maximum supported dimension
+
+must be a string
+
+ValueError: invalid literal
+
+ # tflite related
+module <> no attribute
+
+Qt platform
+
+netBinSize <> populateNet
+
+too many values to unpack
+
+Interpreter <> unexpected keyword argument
+
+Could not open <> tflite
+
+Successfully generated and validated Python sketch <> OpenCV: FFMPEG
+
+
+ 

@@ -125,7 +125,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|80ed_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|80ed_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184531_psg_qwen2.5-coder:14b/tmp_20250804184531_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184531_psg_qwen2.5-coder:14b/tmp_20250804184531_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:45:31,393",
@@ -133,7 +133,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|80ed_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|80ed_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
   },
   {
     "timestamp": "2025-08-04 18:45:40,312",
@@ -149,7 +149,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|80ed_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|80ed_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184555_psg_qwen2.5-coder:14b/tmp_20250804184555_psg_qwen2.5-coder:14b.py\", line 29, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/ai_edge_litert/interpreter.py\", line 764, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184555_psg_qwen2.5-coder:14b/tmp_20250804184555_psg_qwen2.5-coder:14b.py\", line 29, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/ai_edge_litert/interpreter.py\", line 764, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:46:13,633",
@@ -157,7 +157,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|e4d4_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|e4d4_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184624_psg_qwen2.5-coder:14b/tmp_20250804184624_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184624_psg_qwen2.5-coder:14b/tmp_20250804184624_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:46:24,711",
@@ -165,7 +165,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|e4d4_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|e4d4_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184632_psg_qwen2.5-coder:14b/tmp_20250804184632_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184632_psg_qwen2.5-coder:14b/tmp_20250804184632_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:46:32,230",
@@ -173,7 +173,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|e4d4_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|e4d4_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184640_psg_qwen2.5-coder:14b/tmp_20250804184640_psg_qwen2.5-coder:14b.py\", line 31, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184640_psg_qwen2.5-coder:14b/tmp_20250804184640_psg_qwen2.5-coder:14b.py\", line 31, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
   },
   {
     "timestamp": "2025-08-04 18:46:40,771",
@@ -189,7 +189,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|e4d4_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|e4d4_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184659_psg_qwen2.5-coder:14b/tmp_20250804184659_psg_qwen2.5-coder:14b.py\", line 38, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined\n2025-08-04 18:46:59,659 ERROR qwen2.5-coder:14b_d266_psg_batch|e4d4_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:46:59,659 ERROR qwen2.5-coder:14b_d266_psg_batch|e4d4_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184659_psg_qwen2.5-coder:14b/tmp_20250804184659_psg_qwen2.5-coder:14b.py\", line 38, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined\n2025-08-04 18:46:59,659 ERROR qwen2.5-coder:14b_d266_psg_batch|e4d4_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:47:06,639 INFO qwen2.5-coder:14b_d266_psg_batch|7e5c_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184659_psg_qwen2.5-coder:14b/tmp_20250804184659_psg_qwen2.5-coder:14b.py\", line 38, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined\n2025-08-04 18:46:59,659 ERROR qwen2.5-coder:14b_d266_psg_batch|e4d4_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:46:59,659 ERROR qwen2.5-coder:14b_d266_psg_batch|e4d4_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184659_psg_qwen2.5-coder:14b/tmp_20250804184659_psg_qwen2.5-coder:14b.py\", line 38, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined\n2025-08-04 18:46:59,659 ERROR qwen2.5-coder:14b_d266_psg_batch|e4d4_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:47:06,639 INFO qwen2.5-coder:14b_d266_psg_batch|7e5c_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:47:06,640",
@@ -197,7 +197,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|7e5c_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|7e5c_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184717_psg_qwen2.5-coder:14b/tmp_20250804184717_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184717_psg_qwen2.5-coder:14b/tmp_20250804184717_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:47:17,732",
@@ -205,7 +205,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|7e5c_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|7e5c_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184725_psg_qwen2.5-coder:14b/tmp_20250804184725_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184725_psg_qwen2.5-coder:14b/tmp_20250804184725_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:47:25,279",
@@ -221,7 +221,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|7e5c_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|7e5c_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184743_psg_qwen2.5-coder:14b/tmp_20250804184743_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184743_psg_qwen2.5-coder:14b/tmp_20250804184743_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:47:43,587",
@@ -229,7 +229,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|7e5c_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|7e5c_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184752_psg_qwen2.5-coder:14b/tmp_20250804184752_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:47:52,270 ERROR qwen2.5-coder:14b_d266_psg_batch|7e5c_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:47:52,271 ERROR qwen2.5-coder:14b_d266_psg_batch|7e5c_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184752_psg_qwen2.5-coder:14b/tmp_20250804184752_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:47:52,271 ERROR qwen2.5-coder:14b_d266_psg_batch|7e5c_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:47:59,170 INFO qwen2.5-coder:14b_d266_psg_batch|9a12_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184752_psg_qwen2.5-coder:14b/tmp_20250804184752_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:47:52,270 ERROR qwen2.5-coder:14b_d266_psg_batch|7e5c_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:47:52,271 ERROR qwen2.5-coder:14b_d266_psg_batch|7e5c_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184752_psg_qwen2.5-coder:14b/tmp_20250804184752_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:47:52,271 ERROR qwen2.5-coder:14b_d266_psg_batch|7e5c_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:47:59,170 INFO qwen2.5-coder:14b_d266_psg_batch|9a12_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:47:59,171",
@@ -237,7 +237,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|9a12_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|9a12_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184810_psg_qwen2.5-coder:14b/tmp_20250804184810_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184810_psg_qwen2.5-coder:14b/tmp_20250804184810_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:48:10,494",
@@ -245,7 +245,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|9a12_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|9a12_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184816_psg_qwen2.5-coder:14b/tmp_20250804184816_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184816_psg_qwen2.5-coder:14b/tmp_20250804184816_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:48:17,111",
@@ -253,7 +253,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|9a12_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|9a12_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184824_psg_qwen2.5-coder:14b/tmp_20250804184824_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184824_psg_qwen2.5-coder:14b/tmp_20250804184824_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:48:24,568",
@@ -261,7 +261,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|9a12_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|9a12_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184835_psg_qwen2.5-coder:14b/tmp_20250804184835_psg_qwen2.5-coder:14b.py\", line 41, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184835_psg_qwen2.5-coder:14b/tmp_20250804184835_psg_qwen2.5-coder:14b.py\", line 41, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:48:35,791",
@@ -277,7 +277,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|ed2f_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|ed2f_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184904_psg_qwen2.5-coder:14b/tmp_20250804184904_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184904_psg_qwen2.5-coder:14b/tmp_20250804184904_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:49:04,353",
@@ -285,7 +285,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|ed2f_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|ed2f_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184911_psg_qwen2.5-coder:14b/tmp_20250804184911_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])))\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184911_psg_qwen2.5-coder:14b/tmp_20250804184911_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])))\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:49:11,258",
@@ -293,7 +293,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|ed2f_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|ed2f_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184918_psg_qwen2.5-coder:14b/tmp_20250804184918_psg_qwen2.5-coder:14b.py\", line 35, in <module>\n    input_array = input_array.reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184918_psg_qwen2.5-coder:14b/tmp_20250804184918_psg_qwen2.5-coder:14b.py\", line 35, in <module>\n    input_array = input_array.reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:49:18,896",
@@ -301,7 +301,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|ed2f_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|ed2f_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184930_psg_qwen2.5-coder:14b/tmp_20250804184930_psg_qwen2.5-coder:14b.py\", line 40, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184930_psg_qwen2.5-coder:14b/tmp_20250804184930_psg_qwen2.5-coder:14b.py\", line 40, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:49:30,500",
@@ -317,7 +317,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|3af1_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|3af1_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184958_psg_qwen2.5-coder:14b/tmp_20250804184958_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804184958_psg_qwen2.5-coder:14b/tmp_20250804184958_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:49:58,971",
@@ -325,7 +325,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|3af1_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|3af1_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185006_psg_qwen2.5-coder:14b/tmp_20250804185006_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185006_psg_qwen2.5-coder:14b/tmp_20250804185006_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:50:06,490",
@@ -341,7 +341,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|3af1_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|3af1_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185024_psg_qwen2.5-coder:14b/tmp_20250804185024_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185024_psg_qwen2.5-coder:14b/tmp_20250804185024_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:50:24,806",
@@ -349,7 +349,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|3af1_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|3af1_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185034_psg_qwen2.5-coder:14b/tmp_20250804185034_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:50:34,650 ERROR qwen2.5-coder:14b_d266_psg_batch|3af1_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:50:34,650 ERROR qwen2.5-coder:14b_d266_psg_batch|3af1_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185034_psg_qwen2.5-coder:14b/tmp_20250804185034_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:50:34,651 ERROR qwen2.5-coder:14b_d266_psg_batch|3af1_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:50:41,403 INFO qwen2.5-coder:14b_d266_psg_batch|8440_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185034_psg_qwen2.5-coder:14b/tmp_20250804185034_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:50:34,650 ERROR qwen2.5-coder:14b_d266_psg_batch|3af1_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:50:34,650 ERROR qwen2.5-coder:14b_d266_psg_batch|3af1_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185034_psg_qwen2.5-coder:14b/tmp_20250804185034_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:50:34,651 ERROR qwen2.5-coder:14b_d266_psg_batch|3af1_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:50:41,403 INFO qwen2.5-coder:14b_d266_psg_batch|8440_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:50:41,404",
@@ -357,7 +357,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8440_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8440_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185052_psg_qwen2.5-coder:14b/tmp_20250804185052_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185052_psg_qwen2.5-coder:14b/tmp_20250804185052_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:50:52,698",
@@ -365,7 +365,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8440_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8440_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185059_psg_qwen2.5-coder:14b/tmp_20250804185059_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185059_psg_qwen2.5-coder:14b/tmp_20250804185059_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:50:59,310",
@@ -373,7 +373,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8440_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8440_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185106_psg_qwen2.5-coder:14b/tmp_20250804185106_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185106_psg_qwen2.5-coder:14b/tmp_20250804185106_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:51:06,462",
@@ -381,7 +381,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8440_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8440_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185113_psg_qwen2.5-coder:14b/tmp_20250804185113_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185113_psg_qwen2.5-coder:14b/tmp_20250804185113_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:51:13,507",
@@ -389,7 +389,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8440_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8440_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185120_psg_qwen2.5-coder:14b/tmp_20250804185120_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:51:20,583 ERROR qwen2.5-coder:14b_d266_psg_batch|8440_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:51:20,583 ERROR qwen2.5-coder:14b_d266_psg_batch|8440_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185120_psg_qwen2.5-coder:14b/tmp_20250804185120_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:51:20,583 ERROR qwen2.5-coder:14b_d266_psg_batch|8440_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:51:26,909 INFO qwen2.5-coder:14b_d266_psg_batch|0338_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185120_psg_qwen2.5-coder:14b/tmp_20250804185120_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:51:20,583 ERROR qwen2.5-coder:14b_d266_psg_batch|8440_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:51:20,583 ERROR qwen2.5-coder:14b_d266_psg_batch|8440_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185120_psg_qwen2.5-coder:14b/tmp_20250804185120_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:51:20,583 ERROR qwen2.5-coder:14b_d266_psg_batch|8440_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:51:26,909 INFO qwen2.5-coder:14b_d266_psg_batch|0338_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:51:26,909",
@@ -397,7 +397,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|0338_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|0338_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185138_psg_qwen2.5-coder:14b/tmp_20250804185138_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185138_psg_qwen2.5-coder:14b/tmp_20250804185138_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:51:38,201",
@@ -405,7 +405,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|0338_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|0338_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185144_psg_qwen2.5-coder:14b/tmp_20250804185144_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185144_psg_qwen2.5-coder:14b/tmp_20250804185144_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:51:44,828",
@@ -413,7 +413,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|0338_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|0338_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185151_psg_qwen2.5-coder:14b/tmp_20250804185151_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185151_psg_qwen2.5-coder:14b/tmp_20250804185151_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:51:51,792",
@@ -421,7 +421,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|0338_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|0338_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185158_psg_qwen2.5-coder:14b/tmp_20250804185158_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185158_psg_qwen2.5-coder:14b/tmp_20250804185158_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:51:58,928",
@@ -429,7 +429,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|0338_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|0338_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185205_psg_qwen2.5-coder:14b/tmp_20250804185205_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:52:06,017 ERROR qwen2.5-coder:14b_d266_psg_batch|0338_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:52:06,017 ERROR qwen2.5-coder:14b_d266_psg_batch|0338_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185205_psg_qwen2.5-coder:14b/tmp_20250804185205_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:52:06,017 ERROR qwen2.5-coder:14b_d266_psg_batch|0338_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:52:12,602 INFO qwen2.5-coder:14b_d266_psg_batch|c2a7_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185205_psg_qwen2.5-coder:14b/tmp_20250804185205_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:52:06,017 ERROR qwen2.5-coder:14b_d266_psg_batch|0338_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:52:06,017 ERROR qwen2.5-coder:14b_d266_psg_batch|0338_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185205_psg_qwen2.5-coder:14b/tmp_20250804185205_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:52:06,017 ERROR qwen2.5-coder:14b_d266_psg_batch|0338_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:52:12,602 INFO qwen2.5-coder:14b_d266_psg_batch|c2a7_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:52:12,602",
@@ -437,7 +437,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c2a7_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c2a7_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185223_psg_qwen2.5-coder:14b/tmp_20250804185223_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185223_psg_qwen2.5-coder:14b/tmp_20250804185223_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:52:23,685",
@@ -445,7 +445,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c2a7_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c2a7_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185232_psg_qwen2.5-coder:14b/tmp_20250804185232_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185232_psg_qwen2.5-coder:14b/tmp_20250804185232_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:52:32,582",
@@ -453,7 +453,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c2a7_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c2a7_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185239_psg_qwen2.5-coder:14b/tmp_20250804185239_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185239_psg_qwen2.5-coder:14b/tmp_20250804185239_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:52:39,677",
@@ -461,7 +461,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c2a7_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c2a7_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185246_psg_qwen2.5-coder:14b/tmp_20250804185246_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185246_psg_qwen2.5-coder:14b/tmp_20250804185246_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:52:46,665",
@@ -469,7 +469,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c2a7_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c2a7_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185253_psg_qwen2.5-coder:14b/tmp_20250804185253_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:52:53,748 ERROR qwen2.5-coder:14b_d266_psg_batch|c2a7_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:52:53,748 ERROR qwen2.5-coder:14b_d266_psg_batch|c2a7_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185253_psg_qwen2.5-coder:14b/tmp_20250804185253_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:52:53,749 ERROR qwen2.5-coder:14b_d266_psg_batch|c2a7_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:53:00,141 INFO qwen2.5-coder:14b_d266_psg_batch|b136_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185253_psg_qwen2.5-coder:14b/tmp_20250804185253_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:52:53,748 ERROR qwen2.5-coder:14b_d266_psg_batch|c2a7_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:52:53,748 ERROR qwen2.5-coder:14b_d266_psg_batch|c2a7_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185253_psg_qwen2.5-coder:14b/tmp_20250804185253_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:52:53,749 ERROR qwen2.5-coder:14b_d266_psg_batch|c2a7_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:53:00,141 INFO qwen2.5-coder:14b_d266_psg_batch|b136_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:53:00,142",
@@ -477,7 +477,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|b136_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|b136_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185311_psg_qwen2.5-coder:14b/tmp_20250804185311_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185311_psg_qwen2.5-coder:14b/tmp_20250804185311_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:53:11,542",
@@ -485,7 +485,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|b136_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|b136_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185318_psg_qwen2.5-coder:14b/tmp_20250804185318_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185318_psg_qwen2.5-coder:14b/tmp_20250804185318_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:53:18,781",
@@ -493,7 +493,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|b136_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|b136_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185325_psg_qwen2.5-coder:14b/tmp_20250804185325_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185325_psg_qwen2.5-coder:14b/tmp_20250804185325_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:53:25,767",
@@ -501,7 +501,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|b136_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|b136_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185332_psg_qwen2.5-coder:14b/tmp_20250804185332_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185332_psg_qwen2.5-coder:14b/tmp_20250804185332_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:53:32,813",
@@ -509,7 +509,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|b136_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|b136_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185339_psg_qwen2.5-coder:14b/tmp_20250804185339_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:53:39,867 ERROR qwen2.5-coder:14b_d266_psg_batch|b136_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:53:39,867 ERROR qwen2.5-coder:14b_d266_psg_batch|b136_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185339_psg_qwen2.5-coder:14b/tmp_20250804185339_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:53:39,867 ERROR qwen2.5-coder:14b_d266_psg_batch|b136_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:53:46,688 INFO qwen2.5-coder:14b_d266_psg_batch|4f28_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185339_psg_qwen2.5-coder:14b/tmp_20250804185339_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:53:39,867 ERROR qwen2.5-coder:14b_d266_psg_batch|b136_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:53:39,867 ERROR qwen2.5-coder:14b_d266_psg_batch|b136_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185339_psg_qwen2.5-coder:14b/tmp_20250804185339_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:53:39,867 ERROR qwen2.5-coder:14b_d266_psg_batch|b136_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:53:46,688 INFO qwen2.5-coder:14b_d266_psg_batch|4f28_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:53:46,688",
@@ -517,7 +517,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4f28_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4f28_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185357_psg_qwen2.5-coder:14b/tmp_20250804185357_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185357_psg_qwen2.5-coder:14b/tmp_20250804185357_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:53:57,837",
@@ -525,7 +525,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4f28_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4f28_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
   },
   {
     "timestamp": "2025-08-04 18:54:06,878",
@@ -541,7 +541,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4f28_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4f28_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185421_psg_qwen2.5-coder:14b/tmp_20250804185421_psg_qwen2.5-coder:14b.py\", line 29, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/ai_edge_litert/interpreter.py\", line 764, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185421_psg_qwen2.5-coder:14b/tmp_20250804185421_psg_qwen2.5-coder:14b.py\", line 29, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/ai_edge_litert/interpreter.py\", line 764, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:54:21,779",
@@ -549,7 +549,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4f28_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4f28_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-08-04 18:54:29,860 ERROR qwen2.5-coder:14b_d266_psg_batch|4f28_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:54:29,860 ERROR qwen2.5-coder:14b_d266_psg_batch|4f28_psg: Failed to generate valid Python sketch. Last error: <pt4>\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-08-04 18:54:29,860 ERROR qwen2.5-coder:14b_d266_psg_batch|4f28_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:54:36,323 INFO qwen2.5-coder:14b_d266_psg_batch|c078_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-08-04 18:54:29,860 ERROR qwen2.5-coder:14b_d266_psg_batch|4f28_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:54:29,860 ERROR qwen2.5-coder:14b_d266_psg_batch|4f28_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-08-04 18:54:29,860 ERROR qwen2.5-coder:14b_d266_psg_batch|4f28_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:54:36,323 INFO qwen2.5-coder:14b_d266_psg_batch|c078_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:54:36,324",
@@ -557,7 +557,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c078_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c078_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185447_psg_qwen2.5-coder:14b/tmp_20250804185447_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185447_psg_qwen2.5-coder:14b/tmp_20250804185447_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:54:47,635",
@@ -565,7 +565,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c078_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c078_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185454_psg_qwen2.5-coder:14b/tmp_20250804185454_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185454_psg_qwen2.5-coder:14b/tmp_20250804185454_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:54:54,240",
@@ -573,7 +573,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c078_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c078_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185501_psg_qwen2.5-coder:14b/tmp_20250804185501_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185501_psg_qwen2.5-coder:14b/tmp_20250804185501_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:55:01,278",
@@ -581,7 +581,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c078_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c078_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185510_psg_qwen2.5-coder:14b/tmp_20250804185510_psg_qwen2.5-coder:14b.py\", line 60, in <module>\n    if output_data[0][idx] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185510_psg_qwen2.5-coder:14b/tmp_20250804185510_psg_qwen2.5-coder:14b.py\", line 60, in <module>\n    if output_data[0][idx] > confidence_threshold:\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()"
   },
   {
     "timestamp": "2025-08-04 18:55:11,250",
@@ -597,7 +597,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8738_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8738_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185539_psg_qwen2.5-coder:14b/tmp_20250804185539_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185539_psg_qwen2.5-coder:14b/tmp_20250804185539_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:55:39,954",
@@ -605,7 +605,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8738_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8738_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185547_psg_qwen2.5-coder:14b/tmp_20250804185547_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185547_psg_qwen2.5-coder:14b/tmp_20250804185547_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:55:47,471",
@@ -613,7 +613,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8738_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8738_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185555_psg_qwen2.5-coder:14b/tmp_20250804185555_psg_qwen2.5-coder:14b.py\", line 31, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185555_psg_qwen2.5-coder:14b/tmp_20250804185555_psg_qwen2.5-coder:14b.py\", line 31, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
   },
   {
     "timestamp": "2025-08-04 18:55:56,009",
@@ -629,7 +629,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8738_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8738_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-08-04 18:56:14,440 ERROR qwen2.5-coder:14b_d266_psg_batch|8738_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:56:14,440 ERROR qwen2.5-coder:14b_d266_psg_batch|8738_psg: Failed to generate valid Python sketch. Last error: <pt4>\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-08-04 18:56:14,440 ERROR qwen2.5-coder:14b_d266_psg_batch|8738_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:56:20,373 INFO qwen2.5-coder:14b_d266_psg_batch|5c89_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-08-04 18:56:14,440 ERROR qwen2.5-coder:14b_d266_psg_batch|8738_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:56:14,440 ERROR qwen2.5-coder:14b_d266_psg_batch|8738_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb.\n2025-08-04 18:56:14,440 ERROR qwen2.5-coder:14b_d266_psg_batch|8738_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:56:20,373 INFO qwen2.5-coder:14b_d266_psg_batch|5c89_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:56:20,373",
@@ -637,7 +637,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|5c89_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|5c89_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185631_psg_qwen2.5-coder:14b/tmp_20250804185631_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185631_psg_qwen2.5-coder:14b/tmp_20250804185631_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:56:31,468",
@@ -645,7 +645,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|5c89_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|5c89_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
   },
   {
     "timestamp": "2025-08-04 18:56:40,372",
@@ -661,7 +661,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|5c89_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|5c89_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185655_psg_qwen2.5-coder:14b/tmp_20250804185655_psg_qwen2.5-coder:14b.py\", line 29, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/ai_edge_litert/interpreter.py\", line 764, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185655_psg_qwen2.5-coder:14b/tmp_20250804185655_psg_qwen2.5-coder:14b.py\", line 29, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/ai_edge_litert/interpreter.py\", line 764, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:56:55,640",
@@ -669,7 +669,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|5c89_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|5c89_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185704_psg_qwen2.5-coder:14b/tmp_20250804185704_psg_qwen2.5-coder:14b.py\", line 52, in <module>\n    if score > 0.5:  # Threshold for confidence\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 18:57:04,511 ERROR qwen2.5-coder:14b_d266_psg_batch|5c89_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:57:04,511 ERROR qwen2.5-coder:14b_d266_psg_batch|5c89_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185704_psg_qwen2.5-coder:14b/tmp_20250804185704_psg_qwen2.5-coder:14b.py\", line 52, in <module>\n    if score > 0.5:  # Threshold for confidence\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 18:57:04,511 ERROR qwen2.5-coder:14b_d266_psg_batch|5c89_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:57:10,916 INFO qwen2.5-coder:14b_d266_psg_batch|4f78_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185704_psg_qwen2.5-coder:14b/tmp_20250804185704_psg_qwen2.5-coder:14b.py\", line 52, in <module>\n    if score > 0.5:  # Threshold for confidence\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 18:57:04,511 ERROR qwen2.5-coder:14b_d266_psg_batch|5c89_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:57:04,511 ERROR qwen2.5-coder:14b_d266_psg_batch|5c89_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185704_psg_qwen2.5-coder:14b/tmp_20250804185704_psg_qwen2.5-coder:14b.py\", line 52, in <module>\n    if score > 0.5:  # Threshold for confidence\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n2025-08-04 18:57:04,511 ERROR qwen2.5-coder:14b_d266_psg_batch|5c89_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:57:10,916 INFO qwen2.5-coder:14b_d266_psg_batch|4f78_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:57:10,916",
@@ -677,7 +677,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4f78_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4f78_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185721_psg_qwen2.5-coder:14b/tmp_20250804185721_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185721_psg_qwen2.5-coder:14b/tmp_20250804185721_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:57:21,996",
@@ -685,7 +685,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4f78_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4f78_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
   },
   {
     "timestamp": "2025-08-04 18:57:30,928",
@@ -701,7 +701,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4f78_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4f78_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185747_psg_qwen2.5-coder:14b/tmp_20250804185747_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    preprocessed_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185747_psg_qwen2.5-coder:14b/tmp_20250804185747_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    preprocessed_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
   },
   {
     "timestamp": "2025-08-04 18:57:47,421",
@@ -709,7 +709,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4f78_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4f78_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185758_psg_qwen2.5-coder:14b/tmp_20250804185758_psg_qwen2.5-coder:14b.py\", line 53, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:57:58,771 ERROR qwen2.5-coder:14b_d266_psg_batch|4f78_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:57:58,771 ERROR qwen2.5-coder:14b_d266_psg_batch|4f78_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185758_psg_qwen2.5-coder:14b/tmp_20250804185758_psg_qwen2.5-coder:14b.py\", line 53, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:57:58,772 ERROR qwen2.5-coder:14b_d266_psg_batch|4f78_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:58:05,482 INFO qwen2.5-coder:14b_d266_psg_batch|4a10_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185758_psg_qwen2.5-coder:14b/tmp_20250804185758_psg_qwen2.5-coder:14b.py\", line 53, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:57:58,771 ERROR qwen2.5-coder:14b_d266_psg_batch|4f78_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:57:58,771 ERROR qwen2.5-coder:14b_d266_psg_batch|4f78_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185758_psg_qwen2.5-coder:14b/tmp_20250804185758_psg_qwen2.5-coder:14b.py\", line 53, in <module>\n    score = float(detection[2])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 18:57:58,772 ERROR qwen2.5-coder:14b_d266_psg_batch|4f78_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:58:05,482 INFO qwen2.5-coder:14b_d266_psg_batch|4a10_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:58:05,483",
@@ -717,7 +717,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4a10_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4a10_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185816_psg_qwen2.5-coder:14b/tmp_20250804185816_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185816_psg_qwen2.5-coder:14b/tmp_20250804185816_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:58:16,791",
@@ -725,7 +725,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4a10_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4a10_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185823_psg_qwen2.5-coder:14b/tmp_20250804185823_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])))\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185823_psg_qwen2.5-coder:14b/tmp_20250804185823_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])))\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:58:23,678",
@@ -733,7 +733,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4a10_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4a10_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185830_psg_qwen2.5-coder:14b/tmp_20250804185830_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185830_psg_qwen2.5-coder:14b/tmp_20250804185830_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:58:30,655",
@@ -741,7 +741,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4a10_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4a10_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185837_psg_qwen2.5-coder:14b/tmp_20250804185837_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185837_psg_qwen2.5-coder:14b/tmp_20250804185837_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:58:37,800",
@@ -749,7 +749,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|4a10_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|4a10_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185844_psg_qwen2.5-coder:14b/tmp_20250804185844_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:58:44,937 ERROR qwen2.5-coder:14b_d266_psg_batch|4a10_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:58:44,937 ERROR qwen2.5-coder:14b_d266_psg_batch|4a10_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185844_psg_qwen2.5-coder:14b/tmp_20250804185844_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:58:44,937 ERROR qwen2.5-coder:14b_d266_psg_batch|4a10_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:58:52,060 INFO qwen2.5-coder:14b_d266_psg_batch|1d43_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185844_psg_qwen2.5-coder:14b/tmp_20250804185844_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:58:44,937 ERROR qwen2.5-coder:14b_d266_psg_batch|4a10_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 18:58:44,937 ERROR qwen2.5-coder:14b_d266_psg_batch|4a10_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185844_psg_qwen2.5-coder:14b/tmp_20250804185844_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 18:58:44,937 ERROR qwen2.5-coder:14b_d266_psg_batch|4a10_psg: PySketchGenerator run finished with failure.\n2025-08-04 18:58:52,060 INFO qwen2.5-coder:14b_d266_psg_batch|1d43_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 18:58:52,061",
@@ -757,7 +757,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|1d43_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|1d43_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185903_psg_qwen2.5-coder:14b/tmp_20250804185903_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185903_psg_qwen2.5-coder:14b/tmp_20250804185903_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:59:03,350",
@@ -765,7 +765,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|1d43_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|1d43_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185909_psg_qwen2.5-coder:14b/tmp_20250804185909_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185909_psg_qwen2.5-coder:14b/tmp_20250804185909_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 18:59:09,965",
@@ -773,7 +773,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|1d43_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|1d43_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185917_psg_qwen2.5-coder:14b/tmp_20250804185917_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185917_psg_qwen2.5-coder:14b/tmp_20250804185917_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 18:59:17,428",
@@ -781,7 +781,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|1d43_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|1d43_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185925_psg_qwen2.5-coder:14b/tmp_20250804185925_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185925_psg_qwen2.5-coder:14b/tmp_20250804185925_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:59:25,988",
@@ -797,7 +797,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|f735_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|f735_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185954_psg_qwen2.5-coder:14b/tmp_20250804185954_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804185954_psg_qwen2.5-coder:14b/tmp_20250804185954_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 18:59:55,006",
@@ -805,7 +805,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|f735_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|f735_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190001_psg_qwen2.5-coder:14b/tmp_20250804190001_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])))\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190001_psg_qwen2.5-coder:14b/tmp_20250804190001_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])))\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 19:00:01,927",
@@ -813,7 +813,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|f735_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|f735_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190009_psg_qwen2.5-coder:14b/tmp_20250804190009_psg_qwen2.5-coder:14b.py\", line 35, in <module>\n    input_array = input_array.reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190009_psg_qwen2.5-coder:14b/tmp_20250804190009_psg_qwen2.5-coder:14b.py\", line 35, in <module>\n    input_array = input_array.reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 19:00:09,563",
@@ -821,7 +821,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|f735_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|f735_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190020_psg_qwen2.5-coder:14b/tmp_20250804190020_psg_qwen2.5-coder:14b.py\", line 40, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190020_psg_qwen2.5-coder:14b/tmp_20250804190020_psg_qwen2.5-coder:14b.py\", line 40, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:00:20,472",
@@ -837,7 +837,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|7b1a_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|7b1a_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190048_psg_qwen2.5-coder:14b/tmp_20250804190048_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190048_psg_qwen2.5-coder:14b/tmp_20250804190048_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:00:48,171",
@@ -845,7 +845,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|7b1a_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|7b1a_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190055_psg_qwen2.5-coder:14b/tmp_20250804190055_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190055_psg_qwen2.5-coder:14b/tmp_20250804190055_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:00:55,682",
@@ -853,7 +853,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|7b1a_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|7b1a_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190104_psg_qwen2.5-coder:14b/tmp_20250804190104_psg_qwen2.5-coder:14b.py\", line 31, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190104_psg_qwen2.5-coder:14b/tmp_20250804190104_psg_qwen2.5-coder:14b.py\", line 31, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
   },
   {
     "timestamp": "2025-08-04 19:01:04,216",
@@ -869,7 +869,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|7b1a_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|7b1a_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190120_psg_qwen2.5-coder:14b/tmp_20250804190120_psg_qwen2.5-coder:14b.py\", line 33, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'\n2025-08-04 19:01:21,025 ERROR qwen2.5-coder:14b_d266_psg_batch|7b1a_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:01:21,025 ERROR qwen2.5-coder:14b_d266_psg_batch|7b1a_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190120_psg_qwen2.5-coder:14b/tmp_20250804190120_psg_qwen2.5-coder:14b.py\", line 33, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'\n2025-08-04 19:01:21,025 ERROR qwen2.5-coder:14b_d266_psg_batch|7b1a_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:01:27,902 INFO qwen2.5-coder:14b_d266_psg_batch|1d11_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190120_psg_qwen2.5-coder:14b/tmp_20250804190120_psg_qwen2.5-coder:14b.py\", line 33, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'\n2025-08-04 19:01:21,025 ERROR qwen2.5-coder:14b_d266_psg_batch|7b1a_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:01:21,025 ERROR qwen2.5-coder:14b_d266_psg_batch|7b1a_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190120_psg_qwen2.5-coder:14b/tmp_20250804190120_psg_qwen2.5-coder:14b.py\", line 33, in <module>\n    resized_image = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'\n2025-08-04 19:01:21,025 ERROR qwen2.5-coder:14b_d266_psg_batch|7b1a_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:01:27,902 INFO qwen2.5-coder:14b_d266_psg_batch|1d11_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 19:01:27,903",
@@ -877,7 +877,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|1d11_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|1d11_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190139_psg_qwen2.5-coder:14b/tmp_20250804190139_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190139_psg_qwen2.5-coder:14b/tmp_20250804190139_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:01:39,194",
@@ -885,7 +885,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|1d11_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|1d11_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190146_psg_qwen2.5-coder:14b/tmp_20250804190146_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190146_psg_qwen2.5-coder:14b/tmp_20250804190146_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:01:46,448",
@@ -893,7 +893,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|1d11_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|1d11_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190157_psg_qwen2.5-coder:14b/tmp_20250804190157_psg_qwen2.5-coder:14b.py\", line 40, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190157_psg_qwen2.5-coder:14b/tmp_20250804190157_psg_qwen2.5-coder:14b.py\", line 40, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:01:57,333",
@@ -909,7 +909,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|1d11_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|1d11_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190215_psg_qwen2.5-coder:14b/tmp_20250804190215_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined\n2025-08-04 19:02:15,446 ERROR qwen2.5-coder:14b_d266_psg_batch|1d11_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:02:15,446 ERROR qwen2.5-coder:14b_d266_psg_batch|1d11_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190215_psg_qwen2.5-coder:14b/tmp_20250804190215_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined\n2025-08-04 19:02:15,446 ERROR qwen2.5-coder:14b_d266_psg_batch|1d11_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:02:22,452 INFO qwen2.5-coder:14b_d266_psg_batch|0965_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190215_psg_qwen2.5-coder:14b/tmp_20250804190215_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined\n2025-08-04 19:02:15,446 ERROR qwen2.5-coder:14b_d266_psg_batch|1d11_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:02:15,446 ERROR qwen2.5-coder:14b_d266_psg_batch|1d11_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190215_psg_qwen2.5-coder:14b/tmp_20250804190215_psg_qwen2.5-coder:14b.py\", line 37, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined\n2025-08-04 19:02:15,446 ERROR qwen2.5-coder:14b_d266_psg_batch|1d11_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:02:22,452 INFO qwen2.5-coder:14b_d266_psg_batch|0965_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 19:02:22,453",
@@ -917,7 +917,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|0965_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|0965_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190233_psg_qwen2.5-coder:14b/tmp_20250804190233_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190233_psg_qwen2.5-coder:14b/tmp_20250804190233_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:02:33,538",
@@ -925,7 +925,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|0965_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|0965_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190240_psg_qwen2.5-coder:14b/tmp_20250804190240_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190240_psg_qwen2.5-coder:14b/tmp_20250804190240_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:02:41,049",
@@ -933,7 +933,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|0965_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|0965_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190249_psg_qwen2.5-coder:14b/tmp_20250804190249_psg_qwen2.5-coder:14b.py\", line 31, in <module>\n    input_data = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190249_psg_qwen2.5-coder:14b/tmp_20250804190249_psg_qwen2.5-coder:14b.py\", line 31, in <module>\n    input_data = cv2.resize(image, (input_shape[1], input_shape[2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'"
   },
   {
     "timestamp": "2025-08-04 19:02:49,628",
@@ -949,7 +949,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|0965_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|0965_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190307_psg_qwen2.5-coder:14b/tmp_20250804190307_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    raw_data = np.load(input_path)  # Example: loading data from a file\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/numpy/lib/npyio.py\", line 462, in load\n    raise ValueError(\"Cannot load file containing pickled data \"\nValueError: Cannot load file containing pickled data when allow_pickle=False\n2025-08-04 19:03:07,620 ERROR qwen2.5-coder:14b_d266_psg_batch|0965_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:03:07,620 ERROR qwen2.5-coder:14b_d266_psg_batch|0965_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190307_psg_qwen2.5-coder:14b/tmp_20250804190307_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    raw_data = np.load(input_path)  # Example: loading data from a file\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/numpy/lib/npyio.py\", line 462, in load\n    raise ValueError(\"Cannot load file containing pickled data \"\nValueError: Cannot load file containing pickled data when allow_pickle=False\n2025-08-04 19:03:07,620 ERROR qwen2.5-coder:14b_d266_psg_batch|0965_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:03:14,045 INFO qwen2.5-coder:14b_d266_psg_batch|dfd5_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190307_psg_qwen2.5-coder:14b/tmp_20250804190307_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    raw_data = np.load(input_path)  # Example: loading data from a file\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/numpy/lib/npyio.py\", line 462, in load\n    raise ValueError(\"Cannot load file containing pickled data \"\nValueError: Cannot load file containing pickled data when allow_pickle=False\n2025-08-04 19:03:07,620 ERROR qwen2.5-coder:14b_d266_psg_batch|0965_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:03:07,620 ERROR qwen2.5-coder:14b_d266_psg_batch|0965_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190307_psg_qwen2.5-coder:14b/tmp_20250804190307_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    raw_data = np.load(input_path)  # Example: loading data from a file\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/numpy/lib/npyio.py\", line 462, in load\n    raise ValueError(\"Cannot load file containing pickled data \"\nValueError: Cannot load file containing pickled data when allow_pickle=False\n2025-08-04 19:03:07,620 ERROR qwen2.5-coder:14b_d266_psg_batch|0965_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:03:14,045 INFO qwen2.5-coder:14b_d266_psg_batch|dfd5_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 19:03:14,046",
@@ -957,7 +957,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|dfd5_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|dfd5_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190324_psg_qwen2.5-coder:14b/tmp_20250804190324_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190324_psg_qwen2.5-coder:14b/tmp_20250804190324_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:03:25,139",
@@ -965,7 +965,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|dfd5_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|dfd5_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190332_psg_qwen2.5-coder:14b/tmp_20250804190332_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190332_psg_qwen2.5-coder:14b/tmp_20250804190332_psg_qwen2.5-coder:14b.py\", line 39, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:03:32,657",
@@ -981,7 +981,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|dfd5_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|dfd5_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190348_psg_qwen2.5-coder:14b/tmp_20250804190348_psg_qwen2.5-coder:14b.py\", line 35, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190348_psg_qwen2.5-coder:14b/tmp_20250804190348_psg_qwen2.5-coder:14b.py\", line 35, in <module>\n    input_data = np.expand_dims(input_data, axis=0)\nNameError: name 'np' is not defined"
   },
   {
     "timestamp": "2025-08-04 19:03:48,997",
@@ -989,7 +989,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|dfd5_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|dfd5_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190356_psg_qwen2.5-coder:14b/tmp_20250804190356_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    image = cv2.resize(image, (input_details[0]['shape'][1], input_details[0]['shape'][2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'\n2025-08-04 19:03:56,677 ERROR qwen2.5-coder:14b_d266_psg_batch|dfd5_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:03:56,677 ERROR qwen2.5-coder:14b_d266_psg_batch|dfd5_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190356_psg_qwen2.5-coder:14b/tmp_20250804190356_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    image = cv2.resize(image, (input_details[0]['shape'][1], input_details[0]['shape'][2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'\n2025-08-04 19:03:56,677 ERROR qwen2.5-coder:14b_d266_psg_batch|dfd5_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:04:03,583 INFO qwen2.5-coder:14b_d266_psg_batch|6209_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190356_psg_qwen2.5-coder:14b/tmp_20250804190356_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    image = cv2.resize(image, (input_details[0]['shape'][1], input_details[0]['shape'][2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'\n2025-08-04 19:03:56,677 ERROR qwen2.5-coder:14b_d266_psg_batch|dfd5_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:03:56,677 ERROR qwen2.5-coder:14b_d266_psg_batch|dfd5_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190356_psg_qwen2.5-coder:14b/tmp_20250804190356_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    image = cv2.resize(image, (input_details[0]['shape'][1], input_details[0]['shape'][2]))\ncv2.error: OpenCV(4.10.0) /io/opencv/modules/imgproc/src/resize.cpp:4152: error: (-215:Assertion failed) !ssize.empty() in function 'resize'\n2025-08-04 19:03:56,677 ERROR qwen2.5-coder:14b_d266_psg_batch|dfd5_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:04:03,583 INFO qwen2.5-coder:14b_d266_psg_batch|6209_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 19:04:03,583",
@@ -997,7 +997,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|6209_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|6209_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190415_psg_qwen2.5-coder:14b/tmp_20250804190415_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190415_psg_qwen2.5-coder:14b/tmp_20250804190415_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:04:15,416",
@@ -1005,7 +1005,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|6209_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|6209_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190422_psg_qwen2.5-coder:14b/tmp_20250804190422_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190422_psg_qwen2.5-coder:14b/tmp_20250804190422_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    img = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 19:04:22,741",
@@ -1013,7 +1013,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|6209_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|6209_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190429_psg_qwen2.5-coder:14b/tmp_20250804190429_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190429_psg_qwen2.5-coder:14b/tmp_20250804190429_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 19:04:29,718",
@@ -1021,7 +1021,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|6209_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|6209_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190436_psg_qwen2.5-coder:14b/tmp_20250804190436_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190436_psg_qwen2.5-coder:14b/tmp_20250804190436_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 19:04:36,758",
@@ -1029,7 +1029,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|6209_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|6209_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190443_psg_qwen2.5-coder:14b/tmp_20250804190443_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:04:43,836 ERROR qwen2.5-coder:14b_d266_psg_batch|6209_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:04:43,836 ERROR qwen2.5-coder:14b_d266_psg_batch|6209_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190443_psg_qwen2.5-coder:14b/tmp_20250804190443_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:04:43,836 ERROR qwen2.5-coder:14b_d266_psg_batch|6209_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:04:50,123 INFO qwen2.5-coder:14b_d266_psg_batch|22d6_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190443_psg_qwen2.5-coder:14b/tmp_20250804190443_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:04:43,836 ERROR qwen2.5-coder:14b_d266_psg_batch|6209_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:04:43,836 ERROR qwen2.5-coder:14b_d266_psg_batch|6209_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190443_psg_qwen2.5-coder:14b/tmp_20250804190443_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:04:43,836 ERROR qwen2.5-coder:14b_d266_psg_batch|6209_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:04:50,123 INFO qwen2.5-coder:14b_d266_psg_batch|22d6_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 19:04:50,124",
@@ -1037,7 +1037,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|22d6_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|22d6_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190501_psg_qwen2.5-coder:14b/tmp_20250804190501_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190501_psg_qwen2.5-coder:14b/tmp_20250804190501_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:05:01,239",
@@ -1045,7 +1045,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|22d6_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|22d6_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nqt.qpa.xcb: could not connect to display\nqt.qpa.plugin: Could not load the Qt platform plugin \"xcb\" in \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/cv2/qt/plugins\" even though it was found.\nThis application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.\nAvailable platform plugins are: xcb."
   },
   {
     "timestamp": "2025-08-04 19:05:10,169",
@@ -1061,7 +1061,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|22d6_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|22d6_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190524_psg_qwen2.5-coder:14b/tmp_20250804190524_psg_qwen2.5-coder:14b.py\", line 29, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/ai_edge_litert/interpreter.py\", line 764, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190524_psg_qwen2.5-coder:14b/tmp_20250804190524_psg_qwen2.5-coder:14b.py\", line 29, in <module>\n    interpreter.set_tensor(input_details[0]['index'], image_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/ai_edge_litert/interpreter.py\", line 764, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type STRING but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:05:25,075",
@@ -1069,7 +1069,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|22d6_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|22d6_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190535_psg_qwen2.5-coder:14b/tmp_20250804190535_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    class_id = int(detection[1])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 19:05:35,768 ERROR qwen2.5-coder:14b_d266_psg_batch|22d6_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:05:35,768 ERROR qwen2.5-coder:14b_d266_psg_batch|22d6_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190535_psg_qwen2.5-coder:14b/tmp_20250804190535_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    class_id = int(detection[1])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 19:05:35,768 ERROR qwen2.5-coder:14b_d266_psg_batch|22d6_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:05:42,623 INFO qwen2.5-coder:14b_d266_psg_batch|59dd_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190535_psg_qwen2.5-coder:14b/tmp_20250804190535_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    class_id = int(detection[1])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 19:05:35,768 ERROR qwen2.5-coder:14b_d266_psg_batch|22d6_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:05:35,768 ERROR qwen2.5-coder:14b_d266_psg_batch|22d6_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190535_psg_qwen2.5-coder:14b/tmp_20250804190535_psg_qwen2.5-coder:14b.py\", line 50, in <module>\n    class_id = int(detection[1])\nTypeError: only length-1 arrays can be converted to Python scalars\n2025-08-04 19:05:35,768 ERROR qwen2.5-coder:14b_d266_psg_batch|22d6_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:05:42,623 INFO qwen2.5-coder:14b_d266_psg_batch|59dd_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 19:05:42,623",
@@ -1077,7 +1077,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|59dd_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|59dd_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190553_psg_qwen2.5-coder:14b/tmp_20250804190553_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190553_psg_qwen2.5-coder:14b/tmp_20250804190553_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:05:53,919",
@@ -1085,7 +1085,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|59dd_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|59dd_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190600_psg_qwen2.5-coder:14b/tmp_20250804190600_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190600_psg_qwen2.5-coder:14b/tmp_20250804190600_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 19:06:00,538",
@@ -1093,7 +1093,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|59dd_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|59dd_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190607_psg_qwen2.5-coder:14b/tmp_20250804190607_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190607_psg_qwen2.5-coder:14b/tmp_20250804190607_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 19:06:22,138",
@@ -1101,7 +1101,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c810_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c810_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190633_psg_qwen2.5-coder:14b/tmp_20250804190633_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190633_psg_qwen2.5-coder:14b/tmp_20250804190633_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:06:33,230",
@@ -1109,7 +1109,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c810_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c810_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190639_psg_qwen2.5-coder:14b/tmp_20250804190639_psg_qwen2.5-coder:14b.py\", line 24, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190639_psg_qwen2.5-coder:14b/tmp_20250804190639_psg_qwen2.5-coder:14b.py\", line 24, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 19:06:39,731",
@@ -1117,7 +1117,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c810_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c810_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190646_psg_qwen2.5-coder:14b/tmp_20250804190646_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    input_data = np.load(input_path)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/numpy/lib/npyio.py\", line 462, in load\n    raise ValueError(\"Cannot load file containing pickled data \"\nValueError: Cannot load file containing pickled data when allow_pickle=False"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190646_psg_qwen2.5-coder:14b/tmp_20250804190646_psg_qwen2.5-coder:14b.py\", line 28, in <module>\n    input_data = np.load(input_path)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/numpy/lib/npyio.py\", line 462, in load\n    raise ValueError(\"Cannot load file containing pickled data \"\nValueError: Cannot load file containing pickled data when allow_pickle=False"
   },
   {
     "timestamp": "2025-08-04 19:06:46,180",
@@ -1125,7 +1125,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c810_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c810_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190653_psg_qwen2.5-coder:14b/tmp_20250804190653_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190653_psg_qwen2.5-coder:14b/tmp_20250804190653_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 19:06:53,140",
@@ -1133,7 +1133,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|c810_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|c810_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190700_psg_qwen2.5-coder:14b/tmp_20250804190700_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:07:00,191 ERROR qwen2.5-coder:14b_d266_psg_batch|c810_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:07:00,191 ERROR qwen2.5-coder:14b_d266_psg_batch|c810_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190700_psg_qwen2.5-coder:14b/tmp_20250804190700_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:07:00,191 ERROR qwen2.5-coder:14b_d266_psg_batch|c810_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:07:06,719 INFO qwen2.5-coder:14b_d266_psg_batch|8caf_psg: Starting PySketchGenerator run...\n<pt5>"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190700_psg_qwen2.5-coder:14b/tmp_20250804190700_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:07:00,191 ERROR qwen2.5-coder:14b_d266_psg_batch|c810_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:07:00,191 ERROR qwen2.5-coder:14b_d266_psg_batch|c810_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190700_psg_qwen2.5-coder:14b/tmp_20250804190700_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:07:00,191 ERROR qwen2.5-coder:14b_d266_psg_batch|c810_psg: PySketchGenerator run finished with failure.\n2025-08-04 19:07:06,719 INFO qwen2.5-coder:14b_d266_psg_batch|8caf_psg: Starting PySketchGenerator run...\n<pt5>"
   },
   {
     "timestamp": "2025-08-04 19:07:06,720",
@@ -1141,7 +1141,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8caf_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8caf_psg: Attempt 1 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190717_psg_qwen2.5-coder:14b/tmp_20250804190717_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190717_psg_qwen2.5-coder:14b/tmp_20250804190717_psg_qwen2.5-coder:14b.py\", line 45, in <module>\n    interpreter.set_tensor(input_details[0]['index'], input_data)\n  File \"/home/wuguangh/.conda/envs/tinyml/lib/python3.10/site-packages/tflite_runtime/interpreter.py\", line 720, in set_tensor\n    self._interpreter.SetTensor(tensor_index, value)\nValueError: Cannot set tensor: Got value of type FLOAT32 but expected type UINT8 for input 175, name: normalized_input_image_tensor"
   },
   {
     "timestamp": "2025-08-04 19:07:18,028",
@@ -1149,7 +1149,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8caf_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8caf_psg: Attempt 2 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190724_psg_qwen2.5-coder:14b/tmp_20250804190724_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190724_psg_qwen2.5-coder:14b/tmp_20250804190724_psg_qwen2.5-coder:14b.py\", line 26, in <module>\n    image_data = np.array(Image.open(input_path).resize((input_details[0]['shape'][1], input_details[0]['shape'][2])), dtype=np.float32)\nNameError: name 'Image' is not defined"
   },
   {
     "timestamp": "2025-08-04 19:07:24,636",
@@ -1157,7 +1157,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8caf_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8caf_psg: Attempt 3 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190731_psg_qwen2.5-coder:14b/tmp_20250804190731_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190731_psg_qwen2.5-coder:14b/tmp_20250804190731_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 19:07:31,809",
@@ -1165,7 +1165,7 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8caf_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8caf_psg: Attempt 4 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190738_psg_qwen2.5-coder:14b/tmp_20250804190738_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190738_psg_qwen2.5-coder:14b/tmp_20250804190738_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)"
   },
   {
     "timestamp": "2025-08-04 19:07:38,856",
@@ -1173,6 +1173,6 @@
     "trace": "qwen2.5-coder:14b_d266_psg_batch|8caf_psg",
     "attempt_total": 5,
     "message": "WARNING: 14b_d266_psg_batch|8caf_psg: Attempt 5 failed validation",
-    "traceback": "<pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190745_psg_qwen2.5-coder:14b/tmp_20250804190745_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:07:45,893 ERROR qwen2.5-coder:14b_d266_psg_batch|8caf_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:07:45,893 ERROR qwen2.5-coder:14b_d266_psg_batch|8caf_psg: Failed to generate valid Python sketch. Last error: <pt4>\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190745_psg_qwen2.5-coder:14b/tmp_20250804190745_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:07:45,893 ERROR qwen2.5-coder:14b_d266_psg_batch|8caf_psg: PySketchGenerator run finished with failure."
+    "traceback": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190745_psg_qwen2.5-coder:14b/tmp_20250804190745_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:07:45,893 ERROR qwen2.5-coder:14b_d266_psg_batch|8caf_psg: Max retries reached. Failed to generate valid Python sketch.\n2025-08-04 19:07:45,893 ERROR qwen2.5-coder:14b_d266_psg_batch|8caf_psg: Failed to generate valid Python sketch. Last error: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\nFile \"/home/wuguangh/Projects/tinyml-autopilot/results/object_detection/sketches/tmp_20250804190745_psg_qwen2.5-coder:14b/tmp_20250804190745_psg_qwen2.5-coder:14b.py\", line 32, in <module>\n    input_data = np.frombuffer(raw_data, dtype=input_dtype).reshape(input_shape)\nValueError: cannot reshape array of size 564314 into shape (1,300,300,3)\n2025-08-04 19:07:45,893 ERROR qwen2.5-coder:14b_d266_psg_batch|8caf_psg: PySketchGenerator run finished with failure."
   }
 ]

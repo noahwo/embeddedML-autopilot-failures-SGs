@@ -1,0 +1,231 @@
+# LLM Service
+## LLM Service Availability Error
+### Backend or Infrastructure Failure
+#: The LLM backend or its hardware process (e.g., Ollama) crashed or became unreachable during generation.
+llama runner process has terminated: cuda error
+unexpected eof
+connection refused
+read timed out
+
+## Output Format Error
+### Invalid Markdown or Code Block
+#: The LLM failed to return a valid markdown code block, preventing code extraction.
+the output is not a valid code block
+
+### Incomplete or Truncated Output
+#: The LLM produced a syntactically incomplete or truncated script that could not be executed.
+generated script is not complete
+
+# Code Synthesis
+## Code Syntax Error
+### Unterminated String Literal
+#: Improperly escaped quote or malformed string in the generated code.
+unterminated string literal
+
+### Global Declaration After Assignment
+#: A `global` variable was declared after being assigned in the local scope.
+assigned to before global declaration
+
+### General Python Syntax Error
+#: The generated code has a syntax error not covered by specific categories.
+syntaxerror:<> ( invalid syntax || scanning string literal)
+
+### Indentation Error
+#: The generated Python code has incorrect indentation.
+indentationerror:
+
+## Import and Name Resolution Error
+### Undefined Name or Missing Import
+#: A library or variable (e.g., `np`, `cv2`, `tf`) was used without being correctly imported/defined first.
+name <> is not defined
+
+### Missing or Invalid Module Import
+#: A library module was missing or a symbol was incorrectly imported from it.
+no module named
+cannot import name
+
+## Data Type Error
+### Wrong Argument Type
+#: Function called with incorrect data type for an argument.
+argument is not a tuple
+unexpected keyword argument
+Bad argument
+
+### Invalid Operation for Data Type
+#: Operation incompatible with operand type (e.g., `len()` on scalar).
+has no len() || string indices must be integers || cannot be interpreted as an integer
+
+### Placeholder or Ellipsis Object
+#: Unhandled `ellipsis` object or placeholder causing `TypeError`.
+ellipsis <> object is not
+
+### Non-Iterable or Buffer Error
+#: Operation expected an iterable or correctly sized buffer but received an incompatible object.
+argument of type <> not
+buffer size must be a multiple of element size
+
+### Unsupported Format or Conversion
+#: Invalid data type passed to formatting or conversion operation.
+unsupported format string passed
+invalid literal for int()
+
+### Wrong Unpacking or Non-Iterable
+#: Expected iterable object (e.g., array of 4 coords) but got scalar.
+cannot unpack non-iterable
+
+### Subscripted Invalid Type
+#: Subscript operation performed on non-subscriptable object.
+TypeError: <> object is not subscriptable
+
+## Data Shape or Index Error
+### Wrong Unpack Count
+#: Attempt to unpack sequence into wrong number of variables.
+not enough values to unpack || too many values to unpack
+
+### Index Out of Range
+#: Array or list element access beyond valid range.
+index <> out of <> ( bound || range)
+
+# Libraries & APIs
+## API Contract Error
+### Invalid Argument or Keyword
+#: Generated code calls a non-existent method or attribute on a library module.
+(module <> has no attribute) || did you mean:
+attributeerror: <> !!(nonetype || module has no attribute)
+
+
+### Invalid Image Depth
+#: OpenCV attempted to write or process an image with unsupported data depth.
+image.depth() == cv_8u
+
+## Object State Error
+### Empty or Invalid Image Object
+#: OpenCV received empty or invalid image/matrix for processing.
+(size.empty || _src.empty) <> in function <> cv2
+cv2 <> resize <> ssize
+scn <> cvtColor <> cv2
+
+### NoneType Attribute Access
+#: Accessed attribute (e.g., `.shape`) on `None` object from failed prior operation.
+nonetype <> object has no attribute
+
+## Array or Tensor Error
+### Reshape or Dimension Mismatch
+#: NumPy reshape or tensor operation failed due to element count or dimension mismatch.
+cannot reshape array of size
+maximum supported dimension for an ndarray
+
+### Ambiguous Boolean Array
+#: Multi-element array used in boolean context without `.any()` or `.all()`.
+truth value of an array <> is ambiguous
+
+### Scalar Conversion Failure
+#: Attempted to convert multi-element array into single scalar value.
+can <> only <> convert <> array
+
+## File and Resource Error
+### Missing or Invalid File Path
+#: Missing, placeholder, or malformed file path encountered.
+cannot identify image file || no such file or directory || Not a directory || path_to || path/to || model_path> || model-path> || <provided model path>
+txt <> not found
+(not read the image <> path ) || image not found
+
+
+### Unsupported File Extension
+#: Library cannot write/read data due to unsupported or invalid file format.
+specified extension
+
+### Wrong File Encoding
+#: Binary file (e.g., image) read as plain text, causing encoding decode failure.
+utf-8 <> codec <> (cant||can't ) decode byte
+
+## Hardware I/O Error
+### Unavailable Camera Device
+#: Attempt to open unavailable or invalid camera index.
+cant open camera by index
+
+## Framework or Library Compatibility Error
+### Unsupported Model or Operation
+#: Library or framework does not support invoked model or function.
+feature is not implemented) parse tensor || assertion failed) netbinsize
+Input data type is not float32
+must be <> TypeError
+cannot load file containing pickled data
+
+# Embedded ML / TensorFlow Lite
+## Model Load Error
+### Missing or Invalid Model Path
+#: Missing, malformed, or inaccessible `.tflite` file path.
+not open <> .tflite
+
+## Model Structure Error
+### Wrong Model Type or Output Count
+#: Model outputs differ from expected (e.g., expecting 1, got 4 outputs).
+assert len(output_details) == 1
+error <> populateNet
+Not enough output details for
+
+## Tensor Shape Error
+### Invalid Tensor Dimension or Index
+#: Indexed scalar as array, or provided tensor with incorrect rank.
+invalid index to scalar variable
+too many indices <> array
+valid indices
+
+### Mismatched Tensor Shape
+#: Input/output tensor shape does not match model expectations.
+dimension mismatch
+Unexpected output shape from model
+sizes of input arguments do not match
+
+## Tensor Type Error
+### Mismatched Tensor DType
+#: Tensor input data type (e.g., FLOAT32) mismatched with model expectation (e.g., UINT8).
+expected type
+
+## Inference Result Error
+### Empty Candidate Set
+#: No valid detections remained after filtering/postprocessing.
+argmax of an empty sequence
+
+### Label Lookup Failure
+#: Class index missing in label dictionary or list.
+keyerror: <> (labels[ || label_map[)
+
+## Interpreter Error
+### Initialization Failure
+#: Invalid arguments or malformed path when creating TFLite Interpreter.
+Could not open 'phi4:latest' || Could not open 'qwen2.5-coder:32b'
+
+### Unsupported Operation
+#: Interpreter failed due to unimplemented or custom operation not resolved.
+encountered unresolved custom op
+didnt find op for builtin opcode
+
+## Delegate or Accelerator Error
+### Missing EdgeTPU Delegate
+#: TPU delegate library (`libedgetpu.so`) missing or unloadable.
+cannot open shared object file
+
+# Execution Environment
+## Control or Timeout Error
+### Remote Timeout
+#: Remote script exceeded maximum allowed runtime and was terminated.
+remote execution timeout
+
+## Network or Connectivity Error
+### Lost Remote Connection
+#: SSH or network connection dropped during execution.
+connection closed by remote host
+
+## Display or GUI Error
+### Headless Environment
+#: GUI display calls made in environment without display server.
+could not load the qt platform plugin
+gdk_monitor
+
+# Ignored
+## Ignored
+### Ignored
+#: Neutral or successful log entries excluded from classification.
+successfully generated and validated
